@@ -4,11 +4,11 @@
 
 === Budget and Resources
 
-The template asks how we meet the \$100,000 budget "with the manpower provided (10 recent graduates of USF's CSE program)" (Licato).
+The project has to fit the \$100,000 budget "with the manpower provided (10 recent graduates of USF's CSE program)" (Licato).
 We read this as providing the team's labor, since paying 10 people Florida's \$15.00 minimum wage (Fla. Const. art. X, § 24) full time for 26 weeks would cost \$156,000.
-So the award pays for what the team cannot produce itself, and if labor must come from the award instead, the fallback below applies.
+The award therefore pays for what the team cannot produce itself.
 The 10 roles are one product manager, three backend engineers, one integrations engineer, one security and operations (DevOps) engineer, two frontend engineers, one data and evaluation researcher, and one user experience (UX) and accessibility researcher.
-The team lacks legal expertise, so the budget pays outside counsel, and USF faculty mentors advise in kind (see table 7).
+The team lacks legal expertise, which the budget buys from outside counsel, and USF faculty mentors advise in kind (see table 7).
 
 #figure(
   kind: table,
@@ -47,7 +47,7 @@ Neither budget includes V2, which would add per-check fees from \$0.33 ("Pricing
 
 === Timeline
 
-Table 8 shows the six months from an April 2027 start, each with a go or no-go gate.
+The six months run from an April 2027 start, and each month has a go or no-go gate (table 8).
 The live pilot runs from the start of month 5 (August) to a data cutoff in the middle of month 6.
 Analysis, the final report, and the handoff use the rest of month 6.
 
@@ -66,32 +66,31 @@ Analysis, the final report, and the handoff use the rest of month 6.
   ),
 )
 
-Four approvals take the longest, so we file all of them in month 1: USF IT's approval for single sign-on and the data release, the registrar's FERPA review, the IRB protocol, and counsel's engagement.
+We file the four approvals that take the longest in month 1: USF IT's approval for single sign-on and the data release, the registrar's FERPA review, the IRB protocol, and counsel's engagement.
 Without IRB approval and at least eight employers on two hiring systems by month 3, the live pilot becomes the first-year plan.
 
-The grant delivers something either way.
-It produces audited, open-source software (the token issuer, student app, and employer portal) and a participation agreement and legal analysis reviewed by counsel.
+Even if the live pilot cannot run, the grant produces audited, open-source software (the token issuer, student app, and employer portal) and a participation agreement and legal analysis reviewed by counsel.
 It also produces the audit reports, the simulation results, and either live pilot results or a usability study.
-Each depends on a USF office saying yes, so we will ask each office for a letter of support before the grant starts.
+Each depends on a USF office approving its part, so we will ask each office for a letter of support before the grant starts.
 
 === Continuing Support
 
 Signal is built to continue after the grant without charging applicants.
 Career Services and Bellini College would run it from their budgets plus grants.
 The National Science Foundation's Pathways to Enable Secure Open-Source Ecosystems program offers Track 1 awards of up to \$300,000, with a next deadline of 2 March 2027.
-But its principal investigator must hold a faculty, full-time research, or open-source program office role, and it funds organizations that manage open-source ecosystems (United States, National Science Foundation).
+Its principal investigator, however, must hold a faculty, full-time research, or open-source program office role, and it funds organizations that manage open-source ecosystems (United States, National Science Foundation).
 So it fits only once other universities use Signal's specification.
 If neither source comes through, employers pay a flat fee that covers operating costs and buys no visibility or data.
 Counsel re-reviews the FCRA position first, because a fee strengthens the reading that Signal is a reporting agency.
 
 Our own estimate for yearly maintenance is about \$23,750, built from the pilot's lines.
 It covers \$8,000 for hosting (twice the six-month cloud line), \$6,750 for 450 hours of student development at \$15.00 an hour, \$4,000 for a privacy audit, and \$5,000 for an evaluation report.
-Career Services owns the service, the advisory board continues, and coaching runs in kind through Career Services and tCAP.
+Career Services owns the service and, with tCAP, runs coaching in kind, while the advisory board continues.
 If coaching and the by-group reports cannot continue, Signal pauses instead of running without its safeguards.
 Security patches follow library changes, the ongoing support duty Rachum-Twaig proposes (1171).
-Phase 2 opens Signal to all USF students if the pilot meets its verification and usage targets, and a CareerSource route would need its own funding.
-If the pilot fails, we publish the specification and results so any hiring platform can build on what worked.
+Signal opens to all USF students in phase 2 if the pilot meets its verification and usage targets, and a CareerSource route would need its own funding.
+If the pilot fails, we still publish the specification and results for any hiring platform to use.
 
 === Individual Written Response
 
-Each member submits an individual written response separately, as the _Final Project Instructions_ require for the 20-point individual reflection, so this group report holds no individual text.
+This group report holds no individual text, because each member submits an individual written response separately, as the _Final Project Instructions_ require for the 20-point individual reflection.
