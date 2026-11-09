@@ -137,3 +137,93 @@
   set par(first-line-indent: 0pt, hanging-indent: 0.5in)
   body
 }
+
+// Figure 1: mock screens of the student app and the employer portal.
+// All labels come from the report; rates, dates, and codes are illustrative.
+#let ui-font = ("Helvetica Neue", "Helvetica", "Liberation Sans", "DejaVu Sans")
+#let ui-accent = rgb("#1a4f8b")
+#let ui-muted = luma(110)
+
+#let ui-chip(body, fill: luma(238)) = box(
+  fill: fill, inset: (x: 4pt, y: 2pt), radius: 6pt, text(size: 6.5pt, body),
+)
+
+#let mock-screens() = {
+
+  let phone = rect(
+    width: 100%, radius: 10pt, stroke: 1.2pt + luma(60), inset: 9pt,
+  )[
+    #align(center, text(weight: "bold", size: 9.5pt, fill: ui-accent)[Signal])
+    #v(2pt)
+    #text(fill: ui-muted)[September signals]
+    #h(1fr)
+    #text(weight: "bold", fill: ui-accent)[2 of 3 left]
+    #v(-2pt)
+    #line(length: 100%, stroke: 0.5pt + luma(200))
+    #text(weight: "bold")[Junior Software Engineer]\
+    #text(fill: ui-muted)[Employer A, Tampa]
+    #v(1pt)
+    #rect(width: 100%, fill: luma(245), stroke: 0.6pt + luma(190), radius: 4pt, inset: 5pt)[
+      One-time code for this job \
+      #align(center, text(font: ("DejaVu Sans Mono",), size: 10pt, weight: "bold", tracking: 1.5pt)[K7Q4M2XP9D])
+      #text(size: 6.5pt, fill: ui-muted)[Enter it in the "Signal code" question or the application email. It works once, for this job only.]
+    ]
+    #v(2pt)
+    #text(weight: "bold")[Participating employers]
+    #table(
+      columns: (1fr, auto, auto),
+      stroke: none, inset: (x: 2pt, y: 2.5pt), fill: none,
+      align: (left, right, right),
+      text(fill: ui-muted)[Employer], text(fill: ui-muted)[Reviewed], text(fill: ui-muted)[Median reply],
+      [Employer A #ui-chip(fill: rgb("#dcebf7"))[10-day pledge]], [86%], [5 days],
+      [Employer B], [71%], [9 days],
+    )
+    #v(1pt)
+    #text(size: 6.5pt, fill: ui-muted)[Unused signals expire at the end of the month. A job closed without review? Enter its voided code for a replacement.]
+    #v(1pt)
+    #text(size: 6.5pt, fill: ui-muted)[Signal does not check how an application was written. Each employer sets its own rules on AI use.]
+  ]
+
+  let portal = rect(
+    width: 100%, radius: 4pt, stroke: 1.2pt + luma(60), inset: 0pt,
+  )[
+    #block(width: 100%, fill: luma(232), inset: (x: 7pt, y: 5pt), below: 0pt)[
+      #text(weight: "bold")[Signal employer portal] #h(1fr) #text(fill: ui-muted)[Employer A]
+    ]
+    #block(inset: 8pt, above: 0pt)[
+      #text(weight: "bold")[Check codes]: Junior Software Engineer
+      #h(1fr) #ui-chip[Upload code column (.csv)]
+      #v(2pt)
+      #table(
+        columns: (auto, 1fr, auto),
+        stroke: (x, y) => (bottom: 0.4pt + luma(200)),
+        inset: (x: 3pt, y: 3pt), fill: none,
+        text(fill: ui-muted)[Code], text(fill: ui-muted)[Tag shown to the employer], text(fill: ui-muted)[Status],
+        text(font: ("DejaVu Sans Mono",))[K7Q4M2XP9D], [Top choice: eligible Bellini student or recent graduate (enrollment checked by USF)], [Marked used],
+        text(font: ("DejaVu Sans Mono",))[R2WD8HL5TN], [Top choice: eligible Bellini student or recent graduate (enrollment checked by USF)], [Marked used],
+        text(font: ("DejaVu Sans Mono",))[M9TC3FZ6QB], text(fill: ui-muted)[Not a valid code for this job], [Rejected],
+      )
+      #v(3pt)
+      #text(weight: "bold")[Outcome report] #h(1fr) #text(fill: ui-muted)[due every two weeks]
+      #v(1pt)
+      #text(size: 6.8pt)[Pre-filled from checked codes. For each code: reviewed by a person (yes or no), first response date, interview (yes or no). Totals for unsignaled applications. Codes, dates, and counts only, never names.]
+      #v(2pt)
+      #text(size: 6.8pt, fill: ui-muted)[Signal never labels an application as unsignaled. The participation agreement bars filtering out or skipping it.]
+    ]
+  ]
+
+  figure(
+    kind: image,
+    supplement: [Figure],
+    caption: [Mock screens of the student app (left) and the employer portal (right); rates, dates, and codes are illustrative],
+    block(width: 100%, breakable: false)[
+      #set text(font: ui-font, size: 7.5pt)
+      #set par(first-line-indent: 0pt, leading: 0.45em, spacing: 0.6em, justify: false)
+      #set align(left)
+      #show table: set text(size: 7pt)
+      #show table: set par(leading: 0.4em)
+      #show table.cell.where(y: 0): set text(weight: "regular")
+      #grid(columns: (1fr, 1.45fr), column-gutter: 12pt, align: top, phone, portal)
+    ],
+  )
+}

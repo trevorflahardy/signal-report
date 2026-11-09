@@ -13,8 +13,8 @@
   date: [4 December 2026],
   course: [CIS 4250-001, University of South Florida],
   instructor: [Dr. Karni Chagal-Feferkorn],
-  problem: [AI tools let anyone send hundreds of tailored applications at almost no cost, so an application shows less about real interest and employers struggle to find sincere candidates.],
-  solution: [Each eligible student or recent graduate, checked by the university, gets three free "top choice" signals a month to mark the jobs they want most, giving employers a credible sign of sincere interest.],
+  problem: [Because AI tools let anyone send hundreds of tailored applications at almost no cost, an application says less about whether the applicant wants the job, and employers have trouble finding the applicants who do.],
+  solution: [Each eligible student or recent graduate, checked by the university, gets three free "top choice" signals a month to mark the jobs they want most, and an employer that receives one sees that the applicant picked its job as one of at most three that month.],
   members: [Trevor Flahardy, Julia Brand, Jadon Orr, Westley Yarlott, Walid Elwafi, and Jordan Duncan],
   group: [Group 12 (LinkedIn Warriors)],
 )
