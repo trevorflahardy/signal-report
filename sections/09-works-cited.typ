@@ -59,7 +59,7 @@ California, Civil Rights Department. "Civil Rights Council Secures Approval for 
 
 "California Federal Court Clears Path for Software Developers' Potential Employment Discrimination Liability." _Cooley_, 24 July 2024, #link("https://www.cooley.com/news/insight/2024/2024-07-24-california-federal-court-clears-path-for-software-developers-potential-employment-discrimination-liability")[www.cooley.com/news/insight/2024/2024-07-24-california-federal-court-clears-path-for-software-developers-potential-employment-discrimination-liability]. Accessed 20 Oct. 2026.
 
-California, Privacy Protection Agency. "California Finalizes Regulations to Strengthen Consumers' Privacy." _California Privacy Protection Agency_, 23 Sept. 2025, #link("https://www.cppa.ca.gov/announcements/2025/20250923.html")[www.cppa.ca.gov/announcements/2025/20250923.html]. Accessed 20 Oct. 2026.
+California, Privacy Protection Agency. "California Finalizes Regulations to Strengthen Consumers' Privacy." _California Privacy Protection Agency_, 23 Sept. 2025, #link("https://www.cppa.ca.gov/announcements/2025/20250923.html")[www.cppa.ca.gov/announcements/2025/20250923.html]. Accessed 9 Nov. 2026.
 
 _CareerSource Tampa Bay_. careersourcetampabay.com. Accessed 20 Oct. 2026.
 
@@ -85,17 +85,21 @@ Chagal-Feferkorn, Karni. "Class 2: Intro (Cont')." CIS 4250: Ethical Issues and 
 
 \-\-\-. "Class 15: Encryption & Security." CIS 4250: Ethical Issues and Professional Conduct, 13 Oct. 2026, University of South Florida, online. Lecture.
 
-Claim-by-claim fact-check of research reports R1 to R8 against primary sources. _Claude_, \[team: add model name\], Anthropic, \[team: add date\] Oct. 2026, \[team: add share link, or claude.ai\].
+Chen, Siqi. _Humanizer_. Version 3.1.0, _GitHub_, 2026, #link("https://github.com/blader/humanizer")[github.com/blader/humanizer]. Accessed 9 Nov. 2026.
+
+Claim-by-claim fact-check of research reports R1 to R8 against primary sources. _Claude_, Claude Opus 5.5, Anthropic, 7-8 Oct. 2026, #link("https://drive.google.com/drive/folders/1-KtzWg6RXNEzHBEuN9mMx1Iim-smH_Oh")[drive.google.com/drive/folders/1-KtzWg6RXNEzHBEuN9mMx1Iim-smH\_Oh].
 
 Clark, Julia, et al. _ID4D Global Dataset 2021, Volume 1: Global ID Coverage Estimates_. World Bank, 2022, #link("https://hdl.handle.net/10986/38440")[hdl.handle.net/10986/38440]. Accessed 20 Oct. 2026.
 
-"The Class Action Weekly Wire, Episode 166: Job Applicants Seek Class Certification in _Mobley v. Workday_ AI Bias Suit." _Duane Morris Class Action Defense Blog_, 25 Sept. 2026, #link("https://blogs.duanemorris.com/classactiondefense/tag/mobley-v-workday/")[blogs.duanemorris.com/classactiondefense/tag/mobley-v-workday/]. Accessed 20 Oct. 2026.
+"The Class Action Weekly Wire, Episode 166: Job Applicants Seek Class Certification in _Mobley v. Workday_ AI Bias Suit." _Duane Morris Class Action Defense Blog_, 25 Sept. 2026, #link("https://blogs.duanemorris.com/classactiondefense/tag/mobley-v-workday/")[blogs.duanemorris.com/classactiondefense/tag/mobley-v-workday/]. Accessed 9 Nov. 2026.
+
+Closing open items, legal-status recheck, style review, and Typst typesetting for this report. _Claude_, Claude Opus 5.5, Anthropic, 9 Nov. 2026, #link("https://claude.ai/code/session_01CFicLEqyfw1dR262pSWJpi")[claude.ai/code/session\_01CFicLEqyfw1dR262pSWJpi].
 
 Coles, Peter, et al. "The Job Market for New Economists: A Market Design Perspective." _Journal of Economic Perspectives_, vol. 24, no. 4, 2010, pp. 187-206, #link("https://doi.org/10.1257/jep.24.4.187")[https:/\/doi.org/10.1257/jep.24.4.187].
 
 \-\-\-. "Preference Signaling in Matching Markets." _American Economic Journal: Microeconomics_, vol. 5, no. 2, 2013, pp. 99-134, #link("https://doi.org/10.1257/mic.5.2.99")[https:/\/doi.org/10.1257/mic.5.2.99].
 
-Colorado, Office of the Attorney General. "Colorado Automated Decision-Making Technology & Chatbot Safety Rulemaking." _Colorado Attorney General_, #link("https://coag.gov/ai/")[coag.gov/ai/]. Accessed 20 Oct. 2026.
+Colorado, Office of the Attorney General. "Colorado Automated Decision-Making Technology & Chatbot Safety Rulemaking." _Colorado Attorney General_, #link("https://coag.gov/ai/")[coag.gov/ai/]. Accessed 9 Nov. 2026.
 
 "CSE Students Attended Presentation about Computing Careers at Raymond James." _USF College of Engineering News_, University of South Florida, 2 Apr. 2024, #link("https://www.usf.edu/engineering/news/2024/cse/raymond_james_mar_19.aspx")[www.usf.edu/engineering/news/2024/cse/raymond\_james\_mar\_19.aspx]. Accessed 20 Oct. 2026.
 
@@ -119,9 +123,11 @@ Dwork, Cynthia, and Moni Naor. "Pricing via Processing or Combatting Junk Mail."
 
 European Union. Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 (Artificial Intelligence Act). _Official Journal of the European Union_, L series, 12 July 2024. _EUR-Lex_, #link("https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng")[eur-lex.europa.eu/eli/reg/2024/1689/oj/eng]. Accessed 20 Oct. 2026.
 
-\-\-\-. Regulation (EU) 2026/1744 of the European Parliament and of the Council of 8 July 2026 Amending Regulations (EU) 2024/1689, (EU) 2018/1139 and (EU) 2023/1230 (Digital Omnibus on AI). _Official Journal of the European Union_, L series, 24 July 2026. _EUR-Lex_, #link("https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng")[eur-lex.europa.eu/eli/reg/2026/1744/oj/eng]. Accessed 20 Oct. 2026.
+\-\-\-. Regulation (EU) 2026/1744 of the European Parliament and of the Council of 8 July 2026 Amending Regulations (EU) 2024/1689, (EU) 2018/1139 and (EU) 2023/1230 (Digital Omnibus on AI). _Official Journal of the European Union_, L series, 24 July 2026. _EUR-Lex_, #link("https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng")[eur-lex.europa.eu/eli/reg/2026/1744/oj/eng]. Accessed 9 Nov. 2026.
 
 Exec. Order No. 14,281, 90 Fed. Reg. 17,537 (Apr. 28, 2025). _GovInfo_, #link("https://www.govinfo.gov/content/pkg/FR-2025-04-28/html/2025-07378.htm")[www.govinfo.gov/content/pkg/FR-2025-04-28/html/2025-07378.htm]. Accessed 20 Oct. 2026.
+
+_Final Project Instructions_. CIS 4250: Ethical Issues and Professional Conduct, University of South Florida, 2026. PDF file.
 
 Fla. Const. art. X, § 24. _Florida Court Rules_, #link("https://floridacourtrules.com/florida-constitution/article-10-section-24/")[floridacourtrules.com/florida-constitution/article-10-section-24/]. Accessed 20 Oct. 2026.
 
@@ -129,13 +135,15 @@ Fla. Stat. § 119.011 (2026). _Online Sunshine_, Florida Legislature, #link("htt
 
 Fla. Stat. § 257.36 (2025). _The Florida Senate_, #link("https://www.flsenate.gov/Laws/Statutes/2025/257.36")[www.flsenate.gov/Laws/Statutes/2025/257.36]. Accessed 20 Oct. 2026.
 
-Fla. Stat. § 501.171 (2024). _The Florida Senate_, #link("https://www.flsenate.gov/Laws/Statutes/2024/501.171")[www.flsenate.gov/Laws/Statutes/2024/501.171]. Accessed 20 Oct. 2026.
+Fla. Stat. § 501.171 (2026). _The Florida Senate_, #link("https://www.flsenate.gov/Laws/Statutes/2026/501.171")[www.flsenate.gov/Laws/Statutes/2026/501.171]. Accessed 9 Nov. 2026.
 
-Fla. Stat. § 501.703 (2026). _Online Sunshine_, Florida Legislature, #link("https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.703.html")[www.leg.state.fl.us/statutes/index.cfm?App\_mode=Display\_Statute&URL=0500-0599/0501/Sections/0501.703.html]. Accessed 20 Oct. 2026.
+Fla. Stat. § 501.703 (2026). _Online Sunshine_, Florida Legislature, #link("https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.703.html")[www.leg.state.fl.us/statutes/index.cfm?App\_mode=Display\_Statute&URL=0500-0599/0501/Sections/0501.703.html]. Accessed 9 Nov. 2026.
 
 Fla. Stat. § 1006.52 (2026). _Online Sunshine_, Florida Legislature, #link("https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1006/Sections/1006.52.html")[www.leg.state.fl.us/statutes/index.cfm?App\_mode=Display\_Statute&URL=1000-1099/1006/Sections/1006.52.html]. Accessed 20 Oct. 2026.
 
-Florida, Senate. _CS/SB 482: Artificial Intelligence Bill of Rights_. 2026 Session, _The Florida Senate_, #link("https://www.flsenate.gov/Session/Bill/2026/482")[www.flsenate.gov/Session/Bill/2026/482]. Accessed 20 Oct. 2026.
+Florida, Senate. _CS/SB 482: Artificial Intelligence Bill of Rights_. 2026 Session, _The Florida Senate_, #link("https://www.flsenate.gov/Session/Bill/2026/482")[www.flsenate.gov/Session/Bill/2026/482]. Accessed 9 Nov. 2026.
+
+\-\-\-. _SB 2-D: Artificial Intelligence Bill of Rights_. 2026 Special Session D, _The Florida Senate_, #link("https://www.flsenate.gov/Session/Bill/2026D/2")[www.flsenate.gov/Session/Bill/2026D/2]. Accessed 9 Nov. 2026.
 
 Galdin, Anais, and Jesse Silbert. "Making Talk Cheap: Generative AI and Labor Market Signaling." _arXiv_, 11 Nov. 2025, #link("https://doi.org/10.48550/arXiv.2511.08785")[https:/\/doi.org/10.48550/arXiv.2511.08785]. Working paper. Accessed 20 Oct. 2026.
 
@@ -147,6 +155,8 @@ Galdin, Anais, and Jesse Silbert. "Making Talk Cheap: Generative AI and Labor Ma
 
 Grother, Patrick, et al. _Face Recognition Vendor Test (FRVT) Part 3: Demographic Effects_. NISTIR 8280, National Institute of Standards and Technology, Dec. 2019, #link("https://doi.org/10.6028/NIST.IR.8280")[https:/\/doi.org/10.6028/NIST.IR.8280].
 
+Haas, Lukas, and Srinivas Tadepalli. "Deep Research Max: A Step Change for Autonomous Research Agents." _The Keyword_, Google, 21 Apr. 2026, blog.google/innovation-and-ai/models-and-research/gemini-models/next-generation-gemini-deep-research/. Accessed 9 Nov. 2026.
+
 _The Hire Standard: Greenhouse Benchmark Report_. Greenhouse Software, Mar. 2026, #link("https://cdn.prod.website-files.com/6668a687e71e2722fccb8357/69c6a67c710b821d52b0d5d3_Greenhouse_Benchmark_Report_March2026_NorthAmerica.pdf")[cdn.prod.website-files.com/6668a687e71e2722fccb8357/69c6a67c710b821d52b0d5d3\_Greenhouse\_Benchmark\_Report\_March2026\_NorthAmerica.pdf]. Accessed 20 Oct. 2026.
 
 "How to Get a Job Faster with LinkedIn Premium." _LinkedIn Premium_, #link("https://premium.linkedin.com/careers/get-hired-faster")[premium.linkedin.com/careers/get-hired-faster]. Accessed 20 Oct. 2026.
@@ -155,13 +165,21 @@ Hutchinson, Andrew. "Sociable: LinkedIn Looks to Help Candidates Stand Out with 
 
 IETF Privacy Pass Working Group. _Privacy Pass Base Drafts_. _GitHub_, #link("https://github.com/ietf-wg-privacypass/base-drafts")[github.com/ietf-wg-privacypass/base-drafts]. Accessed 20 Oct. 2026.
 
-"Illinois Postpones Proposed Regulations on AI in Employment." _Ogletree Deakins_, 4 June 2026, #link("https://ogletree.com/insights-resources/blog-posts/illinois-postpones-proposed-regulations-on-ai-in-employment/")[ogletree.com/insights-resources/blog-posts/illinois-postpones-proposed-regulations-on-ai-in-employment/]. Accessed 20 Oct. 2026.
+"Illinois Postpones Proposed Regulations on AI in Employment." _Ogletree Deakins_, 4 June 2026, #link("https://ogletree.com/insights-resources/blog-posts/illinois-postpones-proposed-regulations-on-ai-in-employment/")[ogletree.com/insights-resources/blog-posts/illinois-postpones-proposed-regulations-on-ai-in-employment/]. Accessed 9 Nov. 2026.
 
 "Inside Colorado's Senate Bill 26-189: Impacts and Implications for Employers." _Epstein Becker Green Workforce Bulletin_, 26 May 2026, #link("https://www.ebglaw.com/workforce-bulletin/inside-colorados-senate-bill-26-189-impacts-and-implications-for-employers")[www.ebglaw.com/workforce-bulletin/inside-colorados-senate-bill-26-189-impacts-and-implications-for-employers]. Accessed 20 Oct. 2026.
+
+Johnson, Matt. "Workday Faces Class Bid Over AI Hiring Bias Claims." _Lawyer Monthly_, 21 Sept. 2026, #link("https://www.lawyer-monthly.com/2026/09/workday-faces-class-bid-over-ai-hiring-bias-claims/")[www.lawyer-monthly.com/2026/09/workday-faces-class-bid-over-ai-hiring-bias-claims/]. Accessed 9 Nov. 2026.
+
+Kelly, T. Scott, and Nonnie L. Shivers. "EEOC Sends OIRA Final Rule Rescinding Uniform Guidelines on Employee Selection Procedures." _Ogletree Deakins_, 21 Oct. 2026, #link("https://ogletree.com/insights-resources/blog-posts/eeoc-sends-oira-final-rule-rescinding-uniform-guidelines-on-employee-selection-procedures/")[ogletree.com/insights-resources/blog-posts/eeoc-sends-oira-final-rule-rescinding-uniform-guidelines-on-employee-selection-procedures/]. Accessed 9 Nov. 2026.
+
+"_Kistler v. Eightfold AI_ Lawsuit: FCRA Case Updates." _Azadian Law Group_, updated 20 Oct. 2026, #link("https://azadianlawgroup.com/ai-hiring-cases/kistler-et-al-v-eightfold-ai-inc-applicant-scores-and-consumer-reports/")[azadianlawgroup.com/ai-hiring-cases/kistler-et-al-v-eightfold-ai-inc-applicant-scores-and-consumer-reports/]. Accessed 9 Nov. 2026.
 
 Laschever, Ron A., and Russell Weinstein. _Preference Signaling and Worker-Firm Matching: Evidence from Interview Auctions_. IZA Discussion Paper 14622, IZA Institute of Labor Economics, July 2021, #link("https://docs.iza.org/dp14622.pdf")[docs.iza.org/dp14622.pdf].
 
 Laurie, Ben, and Richard Clayton. "'Proof-of-Work' Proves Not to Work." _Third Annual Workshop on the Economics of Information Security (WEIS 2004)_, May 2004, Minneapolis, #link("https://www.cl.cam.ac.uk/~rnc1/proofwork.pdf")[www.cl.cam.ac.uk/\~rnc1/proofwork.pdf].
+
+Lazzarotti, Joseph J., and Débora Avelino. "Colorado's AI Rules Come Into Focus: Draft Regulations Preview New Employer Duties." _Workplace Privacy, Data Management & Security Report_, Jackson Lewis, 3 Nov. 2026, #link("https://www.workplaceprivacyreport.com/2026/11/articles/artificial-intelligence/colorados-ai-rules-come-into-focus-draft-regulations-preview-new-employer-duties/")[www.workplaceprivacyreport.com/2026/11/articles/artificial-intelligence/colorados-ai-rules-come-into-focus-draft-regulations-preview-new-employer-duties/]. Accessed 9 Nov. 2026.
 
 Liang, Weixin, et al. "GPT Detectors Are Biased against Non-Native English Writers." _Patterns_, vol. 4, no. 7, 2023, article 100779, #link("https://doi.org/10.1016/j.patter.2023.100779")[https:/\/doi.org/10.1016/j.patter.2023.100779].
 
@@ -171,17 +189,21 @@ Maready, Jeremy. "Bellini College Launches Tech Career Advancement Program to Pr
 
 _Measuring Digital Development: Facts and Figures 2025_. International Telecommunication Union, 2025, #link("https://www.itu.int/itu-d/reports/statistics/facts-figures-2025/")[www.itu.int/itu-d/reports/statistics/facts-figures-2025/]. Accessed 20 Oct. 2026.
 
-_Mobley v. Workday, Inc._, No. 23-cv-00770-RFL (N.D. Cal. Mar. 6, 2026) (order granting in part and denying in part motion to dismiss). _Courthouse News Service_, #link("https://www.courthousenews.com/wp-content/uploads/2026/06/mobley-v-workday-dismissed-sac-in-part.pdf")[www.courthousenews.com/wp-content/uploads/2026/06/mobley-v-workday-dismissed-sac-in-part.pdf]. Accessed 20 Oct. 2026.
+_Mobley v. Workday, Inc._, No. 23-cv-00770-RFL (N.D. Cal. Mar. 6, 2026) (order granting in part and denying in part motion to dismiss). _Courthouse News Service_, #link("https://www.courthousenews.com/wp-content/uploads/2026/06/mobley-v-workday-dismissed-sac-in-part.pdf")[www.courthousenews.com/wp-content/uploads/2026/06/mobley-v-workday-dismissed-sac-in-part.pdf]. Accessed 9 Nov. 2026.
 
-New York City, Department of Consumer and Worker Protection. "Automated Employment Decision Tools (AEDT)." _NYC.gov_, #link("https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page")[www.nyc.gov/site/dca/about/automated-employment-decision-tools.page]. Accessed 20 Oct. 2026.
+New York City, Department of Consumer and Worker Protection. "Automated Employment Decision Tools (AEDT)." _NYC.gov_, #link("https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page")[www.nyc.gov/site/dca/about/automated-employment-decision-tools.page]. Accessed 9 Nov. 2026.
 
 Niderost, SJ. "Key Takeaways from the 2026 Recruiting Benchmarks Report." _Gem_, 1 Dec. 2025, #link("https://www.gem.com/blog/key-takeaways-from-the-2026-recruiting-benchmarks-report")[www.gem.com/blog/key-takeaways-from-the-2026-recruiting-benchmarks-report]. Accessed 20 Oct. 2026.
 
 Nussbaum, Martha C. _Creating Capabilities: The Human Development Approach_. Belknap Press of Harvard UP, 2013.
 
+Ochs, Danielle, and Zachary V. Zagger. "California Governor Signs 3 Bills Targeting AI and Workplace Surveillance." _Ogletree Deakins_, 1 Oct. 2026, #link("https://ogletree.com/insights-resources/blog-posts/california-governor-signs-3-bills-targeting-ai-and-workplace-surveillance/")[ogletree.com/insights-resources/blog-posts/california-governor-signs-3-bills-targeting-ai-and-workplace-surveillance/]. Accessed 9 Nov. 2026.
+
 Pakdaman, Sheila, et al. "Understanding the Ranking and Matching Behaviors During the 2023 and 2024 General Surgery Match Cycles: A Program Signaling Approach." _Journal of Surgical Education_, vol. 82, no. 9, 2025, article 103599, #link("https://doi.org/10.1016/j.jsurg.2025.103599")[https:/\/doi.org/10.1016/j.jsurg.2025.103599].
 
 Pauly, T., et al. _The Privacy Pass HTTP Authentication Scheme_. RFC 9577, Internet Engineering Task Force, June 2024, #link("https://doi.org/10.17487/RFC9577")[https:/\/doi.org/10.17487/RFC9577].
+
+Planning tabs and an early draft of Alternate Positions Considered in the team's "In Class Tasks" Google Doc. _Claude_, Claude Opus 5.5, Anthropic, 15 Oct. 2026, #link("https://claude.ai/chat/539213d7-e084-4b4f-97b9-7fc6baafe640")[claude.ai/chat/539213d7-e084-4b4f-97b9-7fc6baafe640].
 
 Pletcher, Steven D., et al. "The Otolaryngology Residency Program Preference Signaling Experience." _Academic Medicine_, vol. 97, no. 5, 2022, pp. 664-68. _eScholarship_, University of California, #link("https://escholarship.org/uc/item/4ng475nv")[escholarship.org/uc/item/4ng475nv]. Accessed 20 Oct. 2026.
 
@@ -195,7 +217,9 @@ Rawls, John. _Justice as Fairness: A Restatement_. Edited by Erin Kelly, Belknap
 
 "Release Notes February 2026." _Greenhouse Support_, Feb. 2026, #link("https://support.greenhouse.io/hc/en-us/articles/47028491519387-Release-notes-February-2026")[support.greenhouse.io/hc/en-us/articles/47028491519387-Release-notes-February-2026]. Accessed 20 Oct. 2026.
 
-Research reports R1 to R8 on the Signal proposal, generated from the prompts in the team's research folder. _Gemini Deep Research_, \[team: add model name\], Google, 7-8 Oct. 2026, \[team: add share link, or gemini.google.com\].
+Research on technology and the workforce in 2026 and a project brief ranking eight ideas. _Claude_, Claude Opus 5.5, Anthropic, 1 Oct. 2026, #link("https://claude.ai/chat/6ca4fb55-9358-4fd4-90af-bf3d8b49aa70")[claude.ai/chat/6ca4fb55-9358-4fd4-90af-bf3d8b49aa70].
+
+Research reports R1 to R8 on the Signal proposal, generated in the Gemini app from the prompts in the team's research folder. _Gemini Deep Research_, Google, 7-8 Oct. 2026, #link("https://drive.google.com/drive/folders/1-KtzWg6RXNEzHBEuN9mMx1Iim-smH_Oh")[drive.google.com/drive/folders/1-KtzWg6RXNEzHBEuN9mMx1Iim-smH\_Oh].
 
 Royle, Orianna Rosa. "CEO of the Top-Rated Hiring Platform Says the Job Market Is So Bad That Candidates Are Paying \$20 to Mass Apply and Driving Bosses Crazy with Spam." _Fortune_, 27 July 2026, #link("https://fortune.com/2026/07/27/greenhouse-ceo-daniel-chait-ai-doom-loop-job-seekers-spam-interview-applications-unemployment/")[fortune.com/2026/07/27/greenhouse-ceo-daniel-chait-ai-doom-loop-job-seekers-spam-interview-applications-unemployment/]. Accessed 20 Oct. 2026.
 
@@ -205,7 +229,7 @@ Selbst, Andrew D., et al. "Fairness and Abstraction in Sociotechnical Systems." 
 
 "Self-Serve Plans." _Veriff_, #link("https://www.veriff.com/plans/self-serve")[www.veriff.com/plans/self-serve]. Accessed 20 Oct. 2026.
 
-"Seventh Circuit Limits Potential Damages Under BIPA, Holds 2024 Amendment Applies Retroactively." _Data Matters_, Sidley Austin, 8 Apr. 2026, #link("https://datamatters.sidley.com/2026/04/08/seventh-circuit-limits-potential-damages-under-bipa-holds-2024-amendment-applies-retroactively/")[datamatters.sidley.com/2026/04/08/seventh-circuit-limits-potential-damages-under-bipa-holds-2024-amendment-applies-retroactively/]. Accessed 20 Oct. 2026.
+"Seventh Circuit Limits Potential Damages Under BIPA, Holds 2024 Amendment Applies Retroactively." _Data Matters_, Sidley Austin, 8 Apr. 2026, #link("https://datamatters.sidley.com/2026/04/08/seventh-circuit-limits-potential-damages-under-bipa-holds-2024-amendment-applies-retroactively/")[datamatters.sidley.com/2026/04/08/seventh-circuit-limits-potential-damages-under-bipa-holds-2024-amendment-applies-retroactively/]. Accessed 9 Nov. 2026.
 
 "Signaling for Interviews in the Economics Job Market." _Job Openings for Economists_, American Economic Association, #link("https://www.aeaweb.org/joe/signal")[www.aeaweb.org/joe/signal]. Accessed 20 Oct. 2026.
 
@@ -213,13 +237,13 @@ Sjouwerman, Stu. "How a North Korean Fake IT Worker Tried to Infiltrate Us." _Kn
 
 Smith, Donna. "USF Empowers First-Generation Students to Achieve Their Dreams." _USF News_, University of South Florida, 8 Nov. 2023, #link("https://www.usf.edu/news/2023/usf-empowers-first-generation-students-to-achieve-their-dreams.aspx")[www.usf.edu/news/2023/usf-empowers-first-generation-students-to-achieve-their-dreams.aspx]. Accessed 20 Oct. 2026.
 
-Source verification, report draft, and review rounds for this report. _Claude_, model claude-opus-5-5, Anthropic, 20 Oct. 2026, \[team: add share link, or claude.ai\].
+Source verification, report draft, and review rounds for this report. _Claude_, Claude Opus 5.5, Anthropic, 20-27 Oct. 2026, #link("https://claude.ai/chat/fab64f72-5271-42d8-bd69-2a413b07f857")[claude.ai/chat/fab64f72-5271-42d8-bd69-2a413b07f857].
 
 Strathern, Marilyn. "'Improving Ratings': Audit in the British University System." _European Review_, vol. 5, no. 3, 1997, pp. 305-21, #link("https://doi.org/10.1002/(SICI)1234-981X(199707)5:3<305::AID-EURO184>3.0.CO;2-4")[https:/\/doi.org/10.1002/(SICI)1234-981X(199707)5:3\<305::AID-EURO184>3.0.CO;2-4].
 
 Temoshok, David, et al. _Digital Identity Guidelines: Identity Proofing and Enrollment_. NIST Special Publication 800-63A-4, National Institute of Standards and Technology, July 2025, #link("https://doi.org/10.6028/NIST.SP.800-63a-4")[https:/\/doi.org/10.6028/NIST.SP.800-63a-4].
 
-"2026 Antitrust Year in Preview: Labor Markets." _Wilson Sonsini_, 22 Jan. 2026, #link("https://www.wsgr.com/en/insights/2026-antitrust-year-in-preview-labor-markets.html")[www.wsgr.com/en/insights/2026-antitrust-year-in-preview-labor-markets.html]. Accessed 20 Oct. 2026.
+"2026 Antitrust Year in Preview: Labor Markets." _Wilson Sonsini_, 22 Jan. 2026, #link("https://www.wsgr.com/en/insights/2026-antitrust-year-in-preview-labor-markets.html")[www.wsgr.com/en/insights/2026-antitrust-year-in-preview-labor-markets.html]. Accessed 9 Nov. 2026.
 
 United Nations. "\#Envision2030: 17 Goals to Transform the World for Persons with Disabilities." _Division for Inclusive Social Development_, Department of Economic and Social Affairs, #link("https://social.desa.un.org/issues/disability/envision-2030/17goals-pwds")[social.desa.un.org/issues/disability/envision-2030/17goals-pwds]. Accessed 20 Oct. 2026.
 
@@ -247,7 +271,7 @@ United States, Department of Justice. "Fourteen North Korean Nationals Indicted 
 
 \-\-\-. "Justice Department Announces Coordinated, Nationwide Actions to Combat North Korean Remote Information Technology Workers' Illicit Revenue Generation Schemes." _U.S. Department of Justice_, 30 June 2025, #link("https://www.justice.gov/opa/pr/justice-department-announces-coordinated-nationwide-actions-combat-north-korean-remote")[www.justice.gov/opa/pr/justice-department-announces-coordinated-nationwide-actions-combat-north-korean-remote]. Accessed 20 Oct. 2026.
 
-United States, Department of Justice and Federal Trade Commission. _Antitrust Guidelines for Business Activities Affecting Workers_. Jan. 2025. _Federal Trade Commission_, #link("https://www.ftc.gov/system/files/ftc_gov/pdf/p251201antitrustguidelinesbusinessactivitiesaffectingworkers2025.pdf")[www.ftc.gov/system/files/ftc\_gov/pdf/p251201antitrustguidelinesbusinessactivitiesaffectingworkers2025.pdf]. Accessed 20 Oct. 2026.
+United States, Department of Justice and Federal Trade Commission. _Antitrust Guidelines for Business Activities Affecting Workers_. Jan. 2025. _Federal Trade Commission_, #link("https://www.ftc.gov/system/files/ftc_gov/pdf/p251201antitrustguidelinesbusinessactivitiesaffectingworkers2025.pdf")[www.ftc.gov/system/files/ftc\_gov/pdf/p251201antitrustguidelinesbusinessactivitiesaffectingworkers2025.pdf]. Accessed 9 Nov. 2026.
 
 United States, Department of State, et al. _Guidance on the Democratic People's Republic of Korea Information Technology Workers_. 16 May 2022. _Office of Foreign Assets Control_, #link("https://ofac.treasury.gov/media/923126/download?inline")[ofac.treasury.gov/media/923126/download?inline]. Accessed 20 Oct. 2026.
 
@@ -255,7 +279,9 @@ United States, Federal Bureau of Investigation. "North Korean IT Workers Conduct
 
 United States, Federal Trade Commission. "FTC Order Requires Workado to Back Up Artificial Intelligence Detection Claims." _Federal Trade Commission_, 28 Apr. 2025, #link("https://www.ftc.gov/news-events/news/press-releases/2025/04/ftc-order-requires-workado-back-artificial-intelligence-detection-claims")[www.ftc.gov/news-events/news/press-releases/2025/04/ftc-order-requires-workado-back-artificial-intelligence-detection-claims]. Accessed 20 Oct. 2026.
 
-United States, National Science Foundation. _Pathways to Enable Secure Open-Source Ecosystems (PESOSE)_. Program solicitation NSF 26-506, 19 Feb. 2026, #link("https://www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/nsf26-506/solicitation")[www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/nsf26-506/solicitation]. Accessed 20 Oct. 2026.
+United States, National Science Foundation. _Pathways to Enable Secure Open-Source Ecosystems (PESOSE)_. Program solicitation NSF 26-506, 19 Feb. 2026, #link("https://www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/nsf26-506/solicitation")[www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/nsf26-506/solicitation]. Accessed 9 Nov. 2026.
+
+United States, Office of Information and Regulatory Affairs. "Pending EO 12866 Regulatory Review: Rescission of Uniform Guidelines on Employee Selection Procedures." _RegInfo.gov_, received 16 Oct. 2026, #link("https://www.reginfo.gov/public/do/eoDetails?rrid=1545969")[www.reginfo.gov/public/do/eoDetails?rrid=1545969]. Accessed 9 Nov. 2026.
 
 "USF Update on Hurricane Helene." _USF News_, University of South Florida, Sept. 2024, #link("https://usf.edu/news/2024/usf-weather-update-sept-2024.aspx")[usf.edu/news/2024/usf-weather-update-sept-2024.aspx]. Accessed 20 Oct. 2026.
 
@@ -268,8 +294,6 @@ _Villarreal v. R.J. Reynolds Tobacco Co._, 839 F.3d 958 (11th Cir. 2016) (en ban
 Wilson, Kyra, and Aylin Caliskan. "Gender, Race, and Intersectional Bias in Resume Screening via Language Model Retrieval." _Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society_, vol. 7, 2024, #link("https://doi.org/10.1609/aies.v7i1.31748")[https:/\/doi.org/10.1609/aies.v7i1.31748]. _arXiv_, revised 30 Aug. 2026, #link("https://arxiv.org/abs/2407.20371")[arxiv.org/abs/2407.20371]. Accessed 20 Oct. 2026.
 
 "Workforce." _Tampa Bay Partnership_, #link("https://www.tampabay.org/workforce/")[www.tampabay.org/workforce/]. Accessed 20 Oct. 2026.
-
-"Workplace AI Regulation in 2026: How Employers Can Navigate the Changing Legal Landscape." _Epstein Becker Green_, 1 Sept. 2026, #link("https://www.ebglaw.com/insights/publications/workplace-ai-regulation-in-2026-how-employers-can-navigate-the-changing-legal-landscape")[www.ebglaw.com/insights/publications/workplace-ai-regulation-in-2026-how-employers-can-navigate-the-changing-legal-landscape]. Accessed 20 Oct. 2026.
 
 Yona, Kit. "Proposed Class Action Lawsuit Targets Eightfold's AI Hiring Platform." _FindLaw_, 23 Jan. 2026, #link("https://www.findlaw.com/legalblogs/courtside/proposed-class-action-lawsuit-targets-eightfolds-ai-hiring-platform/")[www.findlaw.com/legalblogs/courtside/proposed-class-action-lawsuit-targets-eightfolds-ai-hiring-platform/]. Accessed 20 Oct. 2026.
 
