@@ -94,4 +94,4 @@ If the pilot fails, we publish the specification and results so any hiring platf
 
 === Individual Written Response
 
-\[TODO: Each member's individual reflection is submitted separately, as the Final Project Instructions require; if Dr. Chagal-Feferkorn asks for reflections here, each member adds their own text under their own name.\]
+Each member submits an individual written response separately, as the _Final Project Instructions_ require for the 20-point individual reflection, so this group report holds no individual text.
