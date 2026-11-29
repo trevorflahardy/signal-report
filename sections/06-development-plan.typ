@@ -5,8 +5,10 @@
 === Budget and Resources
 
 The project has to fit the \$100,000 budget "with the manpower provided (10 recent graduates of USF's CSE program)" (Licato).
-We read this as providing the team's labor, since paying 10 people Florida's \$15.00 minimum wage (Fla. Const. art. X, § 24) full time for 26 weeks would cost \$156,000.
-The award therefore pays for what the team cannot produce itself.
+We read this as providing the team's labor.
+The arithmetic supports that reading: paying 10 people Florida's \$15.00 minimum wage (Fla. Const. art. X, § 24) full time for 26 weeks would cost \$156,000, more than the whole award.
+So the award pays for what the team cannot produce itself.
+
 The 10 roles are one product manager, three backend engineers, one integrations engineer, one security and operations (DevOps) engineer, two frontend engineers, one data and evaluation researcher, and one user experience (UX) and accessibility researcher.
 The team lacks legal expertise, which the budget buys from outside counsel, and USF faculty mentors advise in kind (see table 7).
 
@@ -32,12 +34,13 @@ The team lacks legal expertise, which the budget buys from outside counsel, and 
     [Insurance], [\$2,500], [Cyber and general liability, if USF's coverage does not extend to the pilot],
     [Subtotal of direct lines], [\$82,000], [],
     [Contingency], [\$8,000], [About 10% of the direct lines],
-    [University indirect costs], [\$10,000], [Assumes a 10% cap on the award; confirm with USF Sponsored Research],
+    [University indirect costs], [\$10,000], [Assumes the funder caps indirect costs at 10% of the award; USF accepts a reduced rate when a solicitation requires one ("Research CCHIP \#021")],
     [Total], [\$100,000], [],
   ),
 )
 
-If labor must come from the award, we pay the 10 graduates as half-time fellows.
+We also priced the other reading, in case labor must come from the award.
+In that case we pay the 10 graduates as half-time fellows.
 At 20 hours a week for 26 weeks and \$15.00 an hour, that is \$78,000, plus roughly \$8,000 in payroll taxes.
 The remaining \$14,000 covers a smaller security review (\$5,000), legal review (\$4,000), hosting (\$2,000), incentives (\$2,000), and contingency (\$1,000).
 The accessibility audit, evaluation review, and coaching move to in-kind USF support, and 5,200 fellow hours suffice because the scope cuts removed live integrations and biometrics.
@@ -47,7 +50,7 @@ Neither budget includes V2, which would add per-check fees from \$0.33 ("Pricing
 
 === Timeline
 
-The six months run from an April 2027 start, and each month has a go or no-go gate (table 8).
+The six months run from an April 2027 start, and each month ends in a go or no-go gate (table 8).
 The live pilot runs from the start of month 5 (August) to a data cutoff in the middle of month 6.
 Analysis, the final report, and the handoff use the rest of month 6.
 
@@ -66,10 +69,12 @@ Analysis, the final report, and the handoff use the rest of month 6.
   ),
 )
 
+The schedule is built around the slowest steps, and none of them is code.
 We file the four approvals that take the longest in month 1: USF IT's approval for single sign-on and the data release, the registrar's FERPA review, the IRB protocol, and counsel's engagement.
 Without IRB approval and at least eight employers on two hiring systems by month 3, the live pilot becomes the first-year plan.
 
-Even if the live pilot cannot run, the grant produces audited, open-source software (the token issuer, student app, and employer portal) and a participation agreement and legal analysis reviewed by counsel.
+A funder gets something usable even in that case.
+If the live pilot cannot run, the grant still produces audited, open-source software (the token issuer, student app, and employer portal) and a participation agreement and legal analysis reviewed by counsel.
 It also produces the audit reports, the simulation results, and either live pilot results or a usability study.
 Each depends on a USF office approving its part, so we will ask each office for a letter of support before the grant starts.
 
@@ -77,6 +82,7 @@ Each depends on a USF office approving its part, so we will ask each office for 
 
 Signal is built to continue after the grant without charging applicants.
 Career Services and Bellini College would run it from their budgets plus grants.
+One grant fits, with conditions.
 The National Science Foundation's Pathways to Enable Secure Open-Source Ecosystems program offers Track 1 awards of up to \$300,000, with a next deadline of 2 March 2027.
 Its principal investigator, however, must hold a faculty, full-time research, or open-source program office role, and it funds organizations that manage open-source ecosystems (United States, National Science Foundation).
 So it fits only once other universities use Signal's specification.
@@ -88,6 +94,8 @@ It covers \$8,000 for hosting (twice the six-month cloud line), \$6,750 for 450 
 Career Services owns the service and, with tCAP, runs coaching in kind, while the advisory board continues.
 If coaching and the by-group reports cannot continue, Signal pauses instead of running without its safeguards.
 Security patches follow library changes, the ongoing support duty Rachum-Twaig proposes (1171).
+
+What happens next depends on the results.
 Signal opens to all USF students in phase 2 if the pilot meets its verification and usage targets, and a CareerSource route would need its own funding.
 If the pilot fails, we still publish the specification and results for any hiring platform to use.
 
