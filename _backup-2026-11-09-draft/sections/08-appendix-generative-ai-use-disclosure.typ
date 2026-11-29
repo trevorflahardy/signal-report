@@ -1,0 +1,75 @@
+#import "../template.typ": *
+
+= Appendix: Generative AI Use Disclosure
+
+We used generative AI six times during this project.
+For each use, in date order, we give the tool and version, what we gave it, what it produced, what we did with the output, and where to find the output.
+
+On 1 October 2026 we used Claude (Anthropic; model Claude Opus 5.5), in the Claude app, to research our topic and propose projects (Research on technology and the workforce).
+We asked Claude to find our group's topic on the professor's sign-up sheet, analyze what was happening on that topic in 2026, and propose five to ten well-developed project ideas, noting that another group had the same topic.
+Claude also read the _Final Project Instructions_ and the syllabus.
+It ran six research tracks (labor market disruption, employment AI law, hiring fraud and trust, algorithmic management, retraining policy, and Tampa Bay) and combined them into a 2026 workforce landscape report with 209 sources.
+From that report it wrote a project brief that ranked eight ideas, with Signal third, and a separate check of 21 of the brief's legal and factual claims corrected the draft.
+In this first research round we compared the eight ideas and chose Signal (see Alternate Positions Considered).
+The chat is at #link("https://claude.ai/chat/6ca4fb55-9358-4fd4-90af-bf3d8b49aa70")[claude.ai/chat/6ca4fb55-9358-4fd4-90af-bf3d8b49aa70].
+The brief and the report are in our final\_project folder in Google Drive (#link("https://drive.google.com/drive/folders/12FAOJJ0W946hmyY3nHQywdWB7qKIysyK")[drive.google.com/drive/folders/12FAOJJ0W946hmyY3nHQywdWB7qKIysyK]) as "Team 12 final project brief.md" and "research/2026 workforce landscape report.md."
+
+On 7 and 8 October 2026 we gave Gemini Deep Research (Google, Gemini app) eight prompts.
+Google's April 2026 announcement says its Deep Research agents for developers are built with Gemini 3.1 Pro (Haas and Tadepalli), but it does not say which model ran Deep Research in the Gemini app, so we give no model number.
+R1 asked for evidence on AI-generated application volume and fake candidates.
+R2 asked about signaling and scarcity theory, R3 about verification technology, and R4 about competing products.
+R5 asked which laws apply to a scarce-signal, identity-verification hiring tool.
+The last three prompts asked for ethics, alternate positions, the ACM Code, and a conflict register (R6), for local, global, environmental, economic, and societal impacts (R7), and for feasibility, budget, timeline, measurement, and sustainability (R8).
+Prompts R5 to R8 also listed the facts already verified from the first four reports, told Gemini to cite the originating document instead of a summary of it, and asked it to compare two verification designs and three ways of delivering Signal.
+Gemini returned one research report per prompt (Research reports R1 to R8).
+We did not cite these reports; we had Claude agents check every claim in them first.
+The prompts, the reports, and our verification notes (source.md) are in our shared project folder, ethics-final-project-reference-research (#link("https://drive.google.com/drive/folders/1-KtzWg6RXNEzHBEuN9mMx1Iim-smH_Oh")[drive.google.com/drive/folders/1-KtzWg6RXNEzHBEuN9mMx1Iim-smH\_Oh]).
+
+On 7 and 8 October 2026 we also used Claude (Anthropic; model Claude Opus 5.5) to check each claim in the eight reports against its primary source (Claim-by-claim fact-check).
+One Claude agent per report traced each claim to its original source and marked it confirmed, partial, disputed, or unverified, and a lead agent rechecked the two findings our decisions depended on most, Greenhouse's Dream Job and LinkedIn's Top Choice.
+The agents added their results to each report under the heading "Verification (Claude)," and source.md, last updated 8 October 2026, summarizes them, including a list of claims not to cite.
+Of the 297 claims (table 9), 104 were only partly right and 29 were disputed, often because a real number was attached to the wrong study or population.
+That is why this report cites only original sources.
+The verification notes are in the same shared project folder.
+
+#figure(
+  kind: table,
+  caption: [Results of Checking the Gemini Research Reports],
+  table(
+    columns: (1.9fr, 1.0fr, 1.0fr, 1.0fr, 1.0fr),
+    table.header([Report], [Confirmed], [Partial], [Disputed], [Unverified]),
+    [R1 Problem evidence], [6], [13], [3], [7],
+    [R2 Signaling theory], [17], [12], [7], [1],
+    [R3 Verification technology], [19], [13], [3], [0],
+    [R4 Competitors], [24], [11], [2], [6],
+    [R5 Legal], [18], [15], [5], [9],
+    [R6 Ethics], [9], [12], [2], [5],
+    [R7 Impacts], [11], [17], [3], [7],
+    [R8 Feasibility], [17], [11], [4], [8],
+  ),
+)
+#table-note[_Source_: our verification notes (source.md) in the shared project folder.]
+
+A week later, on 15 October 2026, we used Claude (Anthropic; model Claude Opus 5.5), in the Claude app, to organize our plan in the team's "In Class Tasks" Google Doc (Planning tabs).
+We gave it the research above and the decisions our group had made.
+It wrote the "Final Project Ideas" and "Signal" planning tabs, drafted an early version of Alternate Positions Considered from those decisions, and built a "Presentation Requirements" tab from the presentation rubric.
+The Signal tab, including the Alternate Positions draft, became our working plan and an input to the report draft.
+The chat is at #link("https://claude.ai/chat/539213d7-e084-4b4f-97b9-7fc6baafe640")[claude.ai/chat/539213d7-e084-4b4f-97b9-7fc6baafe640].
+
+From 20 to 27 October 2026, under our direction, AI agents running Claude (Anthropic; model Claude Opus 5.5, ID claude-opus-5-5) verified the sources for this report, drafted its text, and ran review rounds against the course template, the rubric, and a requirements specification (Source verification).
+The verification agents opened each cited source and recorded its status, safe wording, and caveats.
+Where a court docket or an original report could not be opened, we cite the news or law-firm report the agents read instead, as each Works Cited entry shows, and the note under table 4 lists those cases.
+The inputs were our working plan in the "In Class Tasks" Google Doc (#link("https://docs.google.com/document/d/1ftFDigPudDn_T_5XfFYlUs-RxGw_8_VHNrjkDUpo0Mc/edit")[docs.google.com/document/d/1ftFDigPudDn\_T\_5XfFYlUs-RxGw\_8\_VHNrjkDUpo0Mc/edit]), the professor's template, the lecture slides and readings, and the verified source lists.
+The prose of this report was written by AI from our research and decisions, and the body cites no AI output.
+Some design details were settled during drafting, among them the storm rule, refunds for jobs that close unreviewed, and the response to signal clustering.
+The draft went into its own tab of the same Google Doc, and the chat is at #link("https://claude.ai/chat/fab64f72-5271-42d8-bd69-2a413b07f857")[claude.ai/chat/fab64f72-5271-42d8-bd69-2a413b07f857].
+
+On 9 November 2026, under our direction, Claude agents (Anthropic; model Claude Opus 5.5) prepared the final text (Closing open items).
+We gave them the report as it stood in the Google Doc, the professor's template and rubric, our planning tabs, source.md with its list of claims not to cite, and rules for the text: no em or en dashes, an MLA citation for every outside fact, and only sources an agent had opened.
+The agents closed the report's remaining open items, including this appendix, and rechecked the legal statuses in table 4 and in the text against current sources; those statuses are current as of 9 November 2026.
+They then reviewed the whole text for patterns common in machine-generated prose, using the open-source humanizer checklist, version 3.1.0, which is based on Wikipedia's "Signs of AI writing" guide (Chen), and revised the passages it flagged.
+Last, they set the report in Typst, a typesetting system, for the final PDF.
+The session is at #link("https://claude.ai/code/session_01CFicLEqyfw1dR262pSWJpi")[claude.ai/code/session\_01CFicLEqyfw1dR262pSWJpi].
+All six members review and approve the final text before submission, and their edits are tracked in the report's version history, a git repository of the Typst source.
+
+#pagebreak(weak: true)

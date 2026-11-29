@@ -2,7 +2,7 @@
 
 = Appendix: Generative AI Use Disclosure
 
-We used generative AI six times during this project.
+We used generative AI seven times during this project.
 For each use, in date order, we give the tool and version, what we gave it, what it produced, what we did with the output, and where to find the output.
 
 On 1 October 2026 we used Claude (Anthropic; model Claude Opus 5.5), in the Claude app, to research our topic and propose projects (Research on technology and the workforce).
@@ -66,10 +66,22 @@ The draft went into its own tab of the same Google Doc, and the chat is at #link
 
 On 9 November 2026, under our direction, Claude agents (Anthropic; model Claude Opus 5.5) prepared the final text (Closing open items).
 We gave them the report as it stood in the Google Doc, the professor's template and rubric, our planning tabs, source.md with its list of claims not to cite, and rules for the text: no em or en dashes, an MLA citation for every outside fact, and only sources an agent had opened.
-The agents closed the report's remaining open items, including this appendix, and rechecked the legal statuses in table 4 and in the text against current sources; those statuses are current as of 9 November 2026.
+The agents closed the report's remaining open items, including this appendix, and rechecked the legal statuses in table 4 and in the text against current sources as of that date.
 They then reviewed the whole text for patterns common in machine-generated prose, using the open-source humanizer checklist, version 3.1.0, which is based on Wikipedia's "Signs of AI writing" guide (Chen), and revised the passages it flagged.
 Last, they set the report in Typst, a typesetting system, for the final PDF.
 The session is at #link("https://claude.ai/code/session_01CFicLEqyfw1dR262pSWJpi")[claude.ai/code/session\_01CFicLEqyfw1dR262pSWJpi].
+
+On 19 November 2026 we used Claude (Anthropic; model Claude Fable 5.2), in the Claude app with access to our course folder, to revise the report (Final revision).
+We gave it the report's Typst source, the professor's template, instructions, and rubric, the lecture slides and class notes, our research folder and planning tabs, and samples of a team member's earlier coursework as a reference for how we write.
+We asked it to check the report against the course material and the rubric, close anything still open, recheck the facts, and revise the prose so that it reads the way we write.
+It rewrote the body prose section by section and left the tables, the figure, and the citations in place.
+It confirmed that every link in Works Cited still opens and rechecked the time-sensitive statuses, which are current as of 19 November 2026.
+That recheck changed the text in a few places.
+The Tampa and national unemployment rates and the metro employment figures now use September 2026 data, and the unemployment-duration figure uses October 2026 data.
+The _Mobley_ row of table 4 adds Workday's November opposition to class certification, and the statuses of the EEOC rule, the Colorado rules, and the antitrust guidelines carry the new date.
+It also tied the report to the November lectures on risk analysis, ACM CARE, and RESOLVEDD, which the earlier draft predated, added page numbers to the Rawls and Nussbaum citations, corrected a count in Hardest Problems from seven to eight, and replaced a note to confirm USF's indirect-cost rate with the university's published policy.
+The session is at #link("https://claude.ai/code/session_01CFicLGZubDfaCvo33shece")[claude.ai/code/session\_01CFicLGZubDfaCvo33shece].
+
 All six members review and approve the final text before submission, and their edits are tracked in the report's version history, a git repository of the Typst source.
 
 #pagebreak(weak: true)

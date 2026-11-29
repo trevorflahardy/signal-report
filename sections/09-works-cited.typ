@@ -85,6 +85,12 @@ Chagal-Feferkorn, Karni. "Class 2: Intro (Cont')." CIS 4250: Ethical Issues and 
 
 \-\-\-. "Class 15: Encryption & Security." CIS 4250: Ethical Issues and Professional Conduct, 13 Oct. 2026, University of South Florida, online. Lecture.
 
+\-\-\-. "Class 21: Risk Analysis & Ethical Processes." CIS 4250: Ethical Issues and Professional Conduct, 3 Nov. 2026, University of South Florida, Tampa. Lecture.
+
+\-\-\-. "Class 22: Risk Analysis & Ethical Processes." CIS 4250: Ethical Issues and Professional Conduct, 5 Nov. 2026, University of South Florida, Tampa. Lecture.
+
+\-\-\-. "Class 23: Argumentation." CIS 4250: Ethical Issues and Professional Conduct, 10 Nov. 2026, University of South Florida, Tampa. Lecture.
+
 Chen, Siqi. _Humanizer_. Version 3.1.0, _GitHub_, 2026, #link("https://github.com/blader/humanizer")[github.com/blader/humanizer]. Accessed 9 Nov. 2026.
 
 Claim-by-claim fact-check of research reports R1 to R8 against primary sources. _Claude_, Claude Opus 5.5, Anthropic, 7-8 Oct. 2026, #link("https://drive.google.com/drive/folders/1-KtzWg6RXNEzHBEuN9mMx1Iim-smH_Oh")[drive.google.com/drive/folders/1-KtzWg6RXNEzHBEuN9mMx1Iim-smH\_Oh].
@@ -99,7 +105,7 @@ Coles, Peter, et al. "The Job Market for New Economists: A Market Design Perspec
 
 \-\-\-. "Preference Signaling in Matching Markets." _American Economic Journal: Microeconomics_, vol. 5, no. 2, 2013, pp. 99-134, #link("https://doi.org/10.1257/mic.5.2.99")[https:/\/doi.org/10.1257/mic.5.2.99].
 
-Colorado, Office of the Attorney General. "Colorado Automated Decision-Making Technology & Chatbot Safety Rulemaking." _Colorado Attorney General_, #link("https://coag.gov/ai/")[coag.gov/ai/]. Accessed 9 Nov. 2026.
+Colorado, Office of the Attorney General. "Colorado Automated Decision-Making Technology & Chatbot Safety Rulemaking." _Colorado Attorney General_, #link("https://coag.gov/ai/")[coag.gov/ai/]. Accessed 19 Nov. 2026.
 
 "CSE Students Attended Presentation about Computing Careers at Raymond James." _USF College of Engineering News_, University of South Florida, 2 Apr. 2024, #link("https://www.usf.edu/engineering/news/2024/cse/raymond_james_mar_19.aspx")[www.usf.edu/engineering/news/2024/cse/raymond\_james\_mar\_19.aspx]. Accessed 20 Oct. 2026.
 
@@ -128,6 +134,8 @@ European Union. Regulation (EU) 2024/1689 of the European Parliament and of the 
 Exec. Order No. 14,281, 90 Fed. Reg. 17,537 (Apr. 28, 2025). _GovInfo_, #link("https://www.govinfo.gov/content/pkg/FR-2025-04-28/html/2025-07378.htm")[www.govinfo.gov/content/pkg/FR-2025-04-28/html/2025-07378.htm]. Accessed 20 Oct. 2026.
 
 _Final Project Instructions_. CIS 4250: Ethical Issues and Professional Conduct, University of South Florida, 2026. PDF file.
+
+Final revision of this report against the course material and the rubric, with a recheck of sources and statuses. _Claude_, Claude Fable 5.2, Anthropic, 19 Nov. 2026, #link("https://claude.ai/code/session_01CFicLGZubDfaCvo33shece")[claude.ai/code/session\_01CFicLGZubDfaCvo33shece].
 
 Fla. Const. art. X, § 24. _Florida Court Rules_, #link("https://floridacourtrules.com/florida-constitution/article-10-section-24/")[floridacourtrules.com/florida-constitution/article-10-section-24/]. Accessed 20 Oct. 2026.
 
@@ -217,6 +225,8 @@ Rawls, John. _Justice as Fairness: A Restatement_. Edited by Erin Kelly, Belknap
 
 "Release Notes February 2026." _Greenhouse Support_, Feb. 2026, #link("https://support.greenhouse.io/hc/en-us/articles/47028491519387-Release-notes-February-2026")[support.greenhouse.io/hc/en-us/articles/47028491519387-Release-notes-February-2026]. Accessed 20 Oct. 2026.
 
+"Research CCHIP \#021: Assignment of Indirect Costs (F&A) Rates." _USF Research & Innovation_, University of South Florida, revised 17 Aug. 2021, #link("https://www.usf.edu/research-innovation/research-support/sponsored-research/cchip-021.aspx")[www.usf.edu/research-innovation/research-support/sponsored-research/cchip-021.aspx]. Accessed 19 Nov. 2026.
+
 Research on technology and the workforce in 2026 and a project brief ranking eight ideas. _Claude_, Claude Opus 5.5, Anthropic, 1 Oct. 2026, #link("https://claude.ai/chat/6ca4fb55-9358-4fd4-90af-bf3d8b49aa70")[claude.ai/chat/6ca4fb55-9358-4fd4-90af-bf3d8b49aa70].
 
 Research reports R1 to R8 on the Signal proposal, generated in the Gemini app from the prompts in the team's research folder. _Gemini Deep Research_, Google, 7-8 Oct. 2026, #link("https://drive.google.com/drive/folders/1-KtzWg6RXNEzHBEuN9mMx1Iim-smH_Oh")[drive.google.com/drive/folders/1-KtzWg6RXNEzHBEuN9mMx1Iim-smH\_Oh].
@@ -251,13 +261,13 @@ United Nations. "\#Envision2030: 17 Goals to Transform the World for Persons wit
 
 \-\-\-. "Goal 10." _Sustainable Development_, Department of Economic and Social Affairs, #link("https://sdgs.un.org/goals/goal10")[sdgs.un.org/goals/goal10]. Accessed 20 Oct. 2026.
 
-United States, Bureau of Labor Statistics. "Metropolitan Area Employment and Unemployment: August 2026." News release USDL-26-1548, 30 Sept. 2026, #link("https://www.bls.gov/news.release/metro.nr0.htm")[www.bls.gov/news.release/metro.nr0.htm]. Accessed 20 Oct. 2026.
+United States, Bureau of Labor Statistics. "Metropolitan Area Employment and Unemployment: September 2026." News release USDL-26-1618, 28 Oct. 2026, #link("https://www.bls.gov/news.release/metro.nr0.htm")[www.bls.gov/news.release/metro.nr0.htm]. Accessed 19 Nov. 2026.
 
 \-\-\-. "People with a Disability: Labor Force Characteristics Summary." News release USDL-26-0364, 3 Mar. 2026, #link("https://www.bls.gov/news.release/disabl.nr0.htm")[www.bls.gov/news.release/disabl.nr0.htm]. Accessed 20 Oct. 2026.
 
-\-\-\-. "Table A-12. Unemployed People by Duration of Unemployment." _The Employment Situation: September 2026_, 2 Oct. 2026, #link("https://www.bls.gov/news.release/empsit.t12.htm")[www.bls.gov/news.release/empsit.t12.htm]. Accessed 20 Oct. 2026.
+\-\-\-. "Table A-12. Unemployed People by Duration of Unemployment." _The Employment Situation: October 2026_, 6 Nov. 2026, #link("https://www.bls.gov/news.release/empsit.t12.htm")[www.bls.gov/news.release/empsit.t12.htm]. Accessed 19 Nov. 2026.
 
-\-\-\-. "Tampa-St. Petersburg-Clearwater, FL Economy at a Glance." _Economy at a Glance_, #link("https://www.bls.gov/eag/eag.fl_tampa_msa.htm")[www.bls.gov/eag/eag.fl\_tampa\_msa.htm]. Accessed 20 Oct. 2026.
+\-\-\-. "Tampa-St. Petersburg-Clearwater, FL Economy at a Glance." _Economy at a Glance_, #link("https://www.bls.gov/eag/eag.fl_tampa_msa.htm")[www.bls.gov/eag/eag.fl\_tampa\_msa.htm]. Accessed 19 Nov. 2026.
 
 United States, Census Bureau. "QuickFacts: Hillsborough County, Florida." _United States Census Bureau_, #link("https://www.census.gov/quickfacts/fact/table/hillsboroughcountyflorida/PST045224")[www.census.gov/quickfacts/fact/table/hillsboroughcountyflorida/PST045224]. Accessed 20 Oct. 2026.
 
@@ -281,7 +291,7 @@ United States, Federal Trade Commission. "FTC Order Requires Workado to Back Up 
 
 United States, National Science Foundation. _Pathways to Enable Secure Open-Source Ecosystems (PESOSE)_. Program solicitation NSF 26-506, 19 Feb. 2026, #link("https://www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/nsf26-506/solicitation")[www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/nsf26-506/solicitation]. Accessed 9 Nov. 2026.
 
-United States, Office of Information and Regulatory Affairs. "Pending EO 12866 Regulatory Review: Rescission of Uniform Guidelines on Employee Selection Procedures." _RegInfo.gov_, received 16 Oct. 2026, #link("https://www.reginfo.gov/public/do/eoDetails?rrid=1545969")[www.reginfo.gov/public/do/eoDetails?rrid=1545969]. Accessed 9 Nov. 2026.
+United States, Office of Information and Regulatory Affairs. "Pending EO 12866 Regulatory Review: Rescission of Uniform Guidelines on Employee Selection Procedures." _RegInfo.gov_, received 16 Oct. 2026, #link("https://www.reginfo.gov/public/do/eoDetails?rrid=1545969")[www.reginfo.gov/public/do/eoDetails?rrid=1545969]. Accessed 19 Nov. 2026.
 
 "USF Update on Hurricane Helene." _USF News_, University of South Florida, Sept. 2024, #link("https://usf.edu/news/2024/usf-weather-update-sept-2024.aspx")[usf.edu/news/2024/usf-weather-update-sept-2024.aspx]. Accessed 20 Oct. 2026.
 
@@ -292,6 +302,8 @@ Vahdat, Amin, and Jeff Dean. "How Much Energy Does Google's AI Use? We Did the M
 _Villarreal v. R.J. Reynolds Tobacco Co._, 839 F.3d 958 (11th Cir. 2016) (en banc). _United States Court of Appeals for the Eleventh Circuit_, #link("https://media.ca11.uscourts.gov/opinions/pub/files/201510602.enb.pdf")[media.ca11.uscourts.gov/opinions/pub/files/201510602.enb.pdf]. Accessed 20 Oct. 2026.
 
 Wilson, Kyra, and Aylin Caliskan. "Gender, Race, and Intersectional Bias in Resume Screening via Language Model Retrieval." _Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society_, vol. 7, 2024, #link("https://doi.org/10.1609/aies.v7i1.31748")[https:/\/doi.org/10.1609/aies.v7i1.31748]. _arXiv_, revised 30 Aug. 2026, #link("https://arxiv.org/abs/2407.20371")[arxiv.org/abs/2407.20371]. Accessed 20 Oct. 2026.
+
+"Workday Fights Class Certification in AI Hiring Bias Lawsuit in US." _MLex_, 10 Nov. 2026, #link("https://www.mlex.com/mlex/articles/2548824")[www.mlex.com/mlex/articles/2548824]. Accessed 19 Nov. 2026.
 
 "Workforce." _Tampa Bay Partnership_, #link("https://www.tampabay.org/workforce/")[www.tampabay.org/workforce/]. Accessed 20 Oct. 2026.
 
