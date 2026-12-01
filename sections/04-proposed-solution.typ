@@ -11,7 +11,7 @@ Signal has three parts: an issuer that gives each eligible person three signals 
 === How Signal Works
 
 Signal adds exactly one piece of information to an application: an eligible Bellini College student or recent graduate chose this job as one of up to three top choices that month among participating employers.
-Nothing else about the applicant travels with it. Signal checks the eligibility and the limit; the choice of job is the applicant's own statement.
+In its normal mode nothing else about the applicant travels with it. Signal checks the eligibility and the limit; the choice of job is the applicant's own statement.
 
 Each month the student signs in with USF single sign-on, the university login students already use.
 With the student's consent, the login service tells the issuer whether the student is enrolled in Bellini College; recent graduates use a Signal account instead (see Pilot Scope).
@@ -28,9 +28,9 @@ A recruiter uploads the code column to the employer portal, which shows "Top cho
   table(
     columns: (1.0fr, 2.3fr, 1.7fr, 1.8fr),
     table.header([Step], [What the student does], [What the employer sees], [What Signal records]),
-    [1\. Get signals], [Signs in once a month (USF login, or a graduate account for recent graduates); the app collects three tokens], [Nothing], [A count of tokens issued that month against a keyed hash of the USF ID],
+    [1\. Get signals], [Signs in once a month (USF login, or a Signal account for recent graduates and manual checks); the app collects three tokens], [Nothing], [A count of tokens issued that month against a keyed hash of the USF ID],
     [2\. Attach one], [Picks the job in the app and enters the one-time code in the "Signal code" question or the application email], [Nothing yet], [The spent token, job, employer, and day, with no identity],
-    [3\. Check it], [Nothing], [After uploading the code column: "Top choice: eligible Bellini student or recent graduate (status checked by USF)"], [That the code was used],
+    [3\. Check it], [Nothing], [After uploading the code column: "Top choice: eligible Bellini student or recent graduate (status checked by USF)," with its month], [That the code was used],
     [4\. Report], [Sees each employer's review rate and median response time], [Uploads a short outcome report every week], [Counts of reviews, responses, and interviews],
     [5\. Refund if needed], [For a job that closed unreviewed, the app trades its receipt for one new code at another job], [Nothing], [That the code was voided and replaced],
   ),
@@ -125,13 +125,13 @@ In table 2 we answer the four exposure questions from class (who sees the inform
     columns: (1.0fr, 2.2fr, 1.7fr, 1.8fr),
     table.header([Part], [What it keeps], [Who sees it, in what context], [How long]),
     [Issuer], [A keyed hash of each USF ID and the count of tokens issued each month, with no times], [Signal operators inside USF, only to enforce three a month], [USF's records retention schedule, then deleted],
-    [Graduate account], [A keyed hash of the USF ID, the graduation date, and a phone number or personal email for one-time sign-in codes], [Career Services and the issuer, only to confirm eligibility], [Eligibility ends 12 months after graduation; records follow the retention schedule],
+    [Signal account (recent graduates and manual checks)], [A keyed hash of the USF ID, the graduation date if there is one, and a phone number or personal email for one-time sign-in codes], [Career Services and the issuer, only to confirm eligibility], [Eligibility ends 12 months after graduation; records follow the retention schedule],
     [Redemption service], [Spent tokens for the month; job, employer, day, and code status; a hash of each code's receipt; no identity or IP address], [Signal operators; each employer sees only its own codes; likely public records (table 4)], [Spent tokens deleted when the month's key expires, if the retention schedule allows; the rest kept for the pilot report],
     [Verification logs], [Failed sign-ins and manual-path requests, with the reason; contact details only with consent], [Career Services and the evaluation researcher], [USF's records retention schedule],
     [Account-bound records (only after a switch)], [The student's account, application email, job, and day], [Signal operators and, for its own jobs, the employer, to catch transfers], [USF's records retention schedule],
     [Employer outcome reports], [Codes, dates, counts, and yes or no answers; no names], [Signal operators; the published rates are public and the rest likely is (table 4)], [Kept for the pilot report, as the retention schedule allows],
-    [Employer portal tag], ["Top choice: eligible Bellini student or recent graduate (status checked by USF)"], [The employer, for that one job], [Used only for that hire under the participation agreement],
-    [Survey and incentive records], [Voluntary survey answers, including demographics; names for incentive payments, kept apart from answers], [The evaluation researcher; never linked to tokens], [As the IRB protocol and the retention schedule set],
+    [Employer portal tag], ["Top choice: eligible Bellini student or recent graduate (status checked by USF)," with its month], [The employer, for that one job], [Used only for that hire under the participation agreement],
+    [Survey and incentive records], [Voluntary survey and poll answers, including demographics; names for incentive payments, kept apart from answers], [The evaluation researcher; never linked to tokens], [As the IRB protocol and the retention schedule set],
     [Consent records], [Each student's signed consent], [Career Services and the IRB], [USF's records retention schedule],
   ),
 )
@@ -165,7 +165,7 @@ Phase 2 extends Signal to all USF students and then to CareerSource Tampa Bay, t
 Recent graduates use a Signal account, because USF has closed alumni email accounts one year after a student's final semester since December 2023 ("Discontinuing Microsoft 365 Accounts") and USF does not publish whether alumni keep single sign-on.
 The graduate account means the design does not depend on the answer.
 Career Services confirms the degree in the registrar's record and sends a one-time sign-in code to the phone number or address on that record, the non-biometric pathway in NIST's identity-proofing guidelines (Temoshok et al., sec. 4.2.6).
-We ask USF IT and the registrar to approve both routes in month 1, and need their answers by the month-2 gate.
+We ask USF IT and the registrar to approve every sign-in route in month 1, and need their answers by the month-2 gate.
 
 We will recruit 400 students and plan for 250 who send at least one signal, about 750 signals in all, through Career Services and the Tech Career Advancement Program (tCAP), which every Bellini student joins automatically (Maready).
 The live window covers two monthly allotments, so those 250 students could send up to 1,500 signals, and we plan for half of that.
@@ -205,8 +205,8 @@ Onboarding also warns students that revealing a top choice could weaken their ba
 
 === Hardest Problems and Backup Plans
 
-Nine problems could stop the pilot, and each has a backup.
-The first four are approvals and sign-ups we do not control.
+Ten problems could stop the pilot, and each has a backup.
+The first five are approvals and sign-ups we do not control.
 No live pilot starts without IRB approval.
 If USF IT has not approved single sign-on and the data release, or the registrar the student-records (FERPA) route, or if counsel has not signed off on the FCRA position (see Legal Compliance for both), by month 2, we run the simulation plus, if the IRB allows it, a usability study instead, and the same fallback applies if fewer than eight employers on two hiring systems sign by month 3.
 The next four are about behavior once the pilot is live.
