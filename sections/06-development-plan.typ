@@ -61,11 +61,11 @@ Analysis, the final report, and the handoff use the rest of month 6.
   table(
     columns: (1.0fr, 6.5fr, 4.7fr),
     table.header([Month], [Milestone], [Go or no-go gate]),
-    [1], [Faculty principal investigator named; architecture and threat model; IRB protocol submitted; USF IT single sign-on and enrollment-data release request; hosting security review; registrar FERPA review filed; counsel engaged; advisory board formed; employer recruitment starts (target 12); human-subjects research training (CITI)], [All approval requests filed; architecture and threat model reviewed],
-    [2], [USF single sign-on working in test; token issuer and redemption service with the spent-token list; recent-graduate check designed with Career Services; participation agreement drafted and reviewed by counsel], [USF IT and registrar approval; tokens issue and redeem correctly in test; counsel signs off on the agreement, the FCRA position, and the retention schedule],
+    [1], [Faculty principal investigator named; architecture and threat model; IRB protocol submitted; USF IT single sign-on and enrollment-data release request; hosting security review; registrar FERPA review filed; Career Services agreement requested; counsel engaged; advisory board formed; employer recruitment starts (target 12); human-subjects research training (CITI)], [All approval requests filed; architecture and threat model reviewed],
+    [2], [USF single sign-on working in test; token issuer and redemption service with the spent-token list; recent-graduate check designed with Career Services; participation agreement drafted and reviewed by counsel], [USF IT, registrar, and Career Services approval; tokens issue and redeem correctly in test; counsel signs off on the agreement, the FCRA position, and the retention schedule],
     [3], [Student app, graduate accounts, and employer portal; code upload and outcome reports; account-bound mode built behind a switch; accessibility built in; analysis plan registered], [IRB approval, and at least 8 employers signed on at least 2 hiring systems (if not, the pilot becomes a simulation plus, if the IRB allows it, a usability study)],
-    [4], [Simulation (10,000 virtual applicants, 100 virtual employers, bot swarms, shared accounts, reused and transferred codes, both modes); penetration test and cryptography review; accessibility and privacy audits; pre-pilot review rates collected from employers; student recruitment through Career Services and tCAP], [No critical vulnerabilities open; single-use tokens and codes hold in the simulation; no WCAG AA blockers],
-    [5], [Live pilot begins: students get signals, employers see tags; onboarding survey; peer coaching; first outcome reports; recruiter interviews start; short first-generation poll at month's end], [Two weeks in: no duplicate token requests accepted, at least 90% of employers have filed their first report, and no trigger that pauses the whole pilot],
+    [4], [Simulation (10,000 virtual applicants, 100 virtual employers, bot swarms, shared accounts, reused and transferred codes, both modes); penetration test and cryptography review; accessibility and privacy audits; pre-pilot review rates collected from employers; student recruitment through Career Services and tCAP], [No critical vulnerabilities open; single-use tokens and codes hold in the simulation; no WCAG AA blockers; at least 8 employers with a baseline],
+    [5], [Live pilot begins: students get signals, employers see tags; onboarding survey; peer coaching; first outcome reports; recruiter interviews start; short first-generation poll at month's end], [Two weeks in: no duplicate token requests accepted, at least 75% of employers have filed their first report, and no trigger that pauses the whole pilot],
     [6], [Live pilot runs to the data cutoff at mid-month; exit survey, last recruiter interviews, and second privacy audit; analysis; final report; open-source release; handoff to Career Services, or pause], [Every metric reported against its target; handoff or pause plan signed],
   ),
 )
@@ -99,7 +99,7 @@ If coaching and the by-group reports cannot continue, Signal pauses instead of r
 Security patches follow library changes, the ongoing support duty Rachum-Twaig proposes (1171).
 
 What happens next depends on the results.
-Signal opens to all USF students in phase 2 if the pilot meets its table 3 targets for verification, the first-generation gap, and review rates, and a CareerSource route would need its own funding.
+Signal opens to all USF students in phase 2 if the pilot meets its table 3 targets for verification, the first-generation gap, and both review measures, and a CareerSource route would need its own funding.
 A result between a target and its failure threshold goes to the advisory board, which recommends repeating the pilot, changing it, or stopping.
 If the pilot fails, we still publish the specification and results for any hiring platform to use.
 
