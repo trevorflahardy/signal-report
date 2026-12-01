@@ -231,7 +231,7 @@ We judge the pilot on 11 measures, each with a target and a failure threshold (s
     columns: (2.2fr, 1.0fr, 1.5fr),
     table.header([Metric], [Target], [Failure threshold]),
     [Signaled applications a person reviewed], [Over 75%], [Under 50%],
-    [Review rate, signaled versus unsignaled applications at the same employers (descriptive)], [Reported every cycle], [No difference: signals did not change employer behavior],
+    [Review rate, signaled versus unsignaled applications at the same employers (descriptive)], [At least 10 points higher], [Under 5 points higher: no evidence that signals changed employer behavior],
     [Median days to first response on signaled applications], [Under 7], [Over 14],
     [Eligible people who try and cannot get verified (issuer and manual-path logs)], [Under 5%], [Over 10% for any group of 30 or more, or a gap over 5 points (pauses that route)],
     [Transfer mismatch reports (a lower bound)], [Under 1% of redeemed signals], [Over 2% in a month, with at least 10 reports],
@@ -256,7 +256,8 @@ Hires, which take about two months in Greenhouse's vendor data (_Hire Standard_ 
 For those reasons we report interview rates descriptively at month 6 and test the hypothesis in the first full academic year, with an analysis plan registered in advance.
 Even then, students signal the jobs they fit best, so the comparison shows an association, like Greenhouse's five-times figure, unless employers begin seeing tags in a randomly assigned order.
 What six months can show is whether employers act on signals at all.
-If signaled applications are reviewed no more often than unsignaled ones at the same employers, we will report that signals did not change employer behavior and will not recommend continuing.
+If signaled applications are not reviewed at least five points more often than unsignaled ones at the same employers, we will report no evidence that signals changed employer behavior and will not recommend continuing.
+A larger gap would still be an association, for the same reason.
 
 Because overall accuracy can hide gaps between groups (Chagal-Feferkorn, "Class 12"), we report verification in two directions: eligible people wrongly blocked, by group, and ineligible sign-ups wrongly admitted, as a test result without groups.
 We count people wrongly blocked at the issuer and in the manual-path log, and with consent, Career Services contacts students who fail.
