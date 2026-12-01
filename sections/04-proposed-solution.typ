@@ -141,7 +141,7 @@ What Signal stops and what it cannot stop are two separate lists, and we keep th
 It keeps bots and invented accounts from obtaining signals, because each signal starts with a USF login or a checked graduate account, and it blocks token and code reuse.
 It cannot stop a real student from giving or selling a signal.
 In anonymous mode a seller cannot be identified, which limits enforcement to voiding a code and switching modes.
-An outsider using a signal produces a mismatch between tag and application, which the employer flags.
+An outsider using a signal produces a mismatch between tag and application, which the participation agreement requires the employer to flag in its outcome report.
 A Bellini student who is not job hunting, though, can pass signals to another Bellini student with no mismatch at all.
 That makes the mismatch rate a lower bound, and an anonymous exit survey asks about transfers.
 
@@ -170,7 +170,7 @@ Employers sign a one-page participation agreement.
 It lets them review signaled applications first, but it bars them from rejecting, filtering out, or skipping an application because it lacks a signal, and at onboarding they confirm that no hiring-system rule screens on the code.
 They also agree to list only open jobs.
 Every two weeks each employer uploads a spreadsheet of codes, dates, and counts, with no applicant names.
-For each code the spreadsheet shows whether a person reviewed the application, the first response date, and any interview, plus totals for unsignaled applications.
+For each code the spreadsheet shows whether a person reviewed the application, whether the applicant matches the tag, the first response date, and any interview, plus totals for unsignaled applications.
 The employer supplies a pre-pilot review rate or uses its first two weeks of data.
 The portal pre-fills each report, which keeps the work under an hour by our estimate.
 An optional pledge to answer signaled applications within 10 business days earns a badge students can see.
@@ -195,7 +195,7 @@ Transfers past the 2% trigger switch the pilot to account-bound signals.
 The last problem is money: funding ends with the grant, and Continuing Support sets out the plan for after it.
 
 Two points from the risk-analysis lecture shaped this list (Chagal-Feferkorn, "Class 21").
-A risk estimate can go wrong by assuming perfect human behavior, so none of these backups depends on students or recruiters doing the right thing unprompted; each one is triggered by a number we collect.
+A risk estimate can go wrong by assuming perfect human behavior, so each backup is triggered by a missed approval or by a number we collect, and not by someone deciding to speak up. Some of those numbers come from employers, which is why the report asks about every code and why a missed report is itself a trigger.
 And failures that share a cause do not happen one at a time.
 The login, the registrar, Career Services, and the IRB are all USF, so a single slow quarter at the university could delay all four.
 That is why every approval request is filed in month 1 and why the simulation, the core of the fallback, needs none of them.
