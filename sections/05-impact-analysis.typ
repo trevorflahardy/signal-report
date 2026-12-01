@@ -115,8 +115,8 @@ Signal is tested before launch, and a breach of personal information as Florida 
 
 Employers may also run their own AI tools on the signaled pool, which Signal cannot see.
 In a simulated audit, text embedding models used for resume screening favored White-associated names in 85.1% of cases (Wilson and Caliskan).
-A signal adds only a short code to the application, and the agreement bars filtering on it.
-We check for that by tracking each employer's unsignaled review rate; we cannot see how an employer's own tool scores an application.
+A signal adds only a short code to the application, and the agreement bars filtering or scoring down an application for lacking one.
+We check for filtering by tracking each employer's unsignaled review rate; we cannot see how an employer's own tool scores an application.
 
 === Relevant Ethical Codes
 
@@ -185,7 +185,7 @@ We applied it to V2, which we did not build, and we apply it to V1 through the t
     [Identity data is kept longer or used for more than eligibility (1.6)], [Keyed hashes and counts; separate approved stores (table 2); USF's retention schedule], [Third-party privacy audit before launch and at the end], [Any identity-linked record outside its approved store or past its retention date pauses issuance],
     [Applicants avoid legitimate AI help out of fear (1.2)], [Onboarding says Signal does not check authorship and that employers set their own AI rules], [Onboarding and exit surveys], [Over 15% report avoiding assistive tools: onboarding is rewritten and retested],
     [Employers ignore signals (1.3)], [Publish review rates and response times; optional 10-day pledge; refunds for jobs that close unreviewed], [Share of signaled applications a person reviewed, from the outcome reports], [An employer under 50% for two reports in a row, as the participation agreement counts them, is paused; under 50% pilot-wide means redesign],
-    [Employers reject, filter out, or skip applications without a signal (1.4)], [The agreement bans it; the portal never labels an application unsignaled; onboarding check of hiring-system rules], [Unsignaled review rate versus the employer's pre-pilot rate], [A drop past the table 3 threshold pauses that employer],
+    [Employers reject, filter out, or skip applications without a signal (1.4)], [The agreement bans it; the portal never labels an application unsignaled; onboarding check of hiring-system rules], [Unsignaled review rate versus the employer's pre-pilot rate, which can show skipping but not rejection after a read], [A drop past the table 3 threshold pauses that employer],
     [Signals are sold or given away (1.3)], [Terms ban transfers; single-use tokens and codes; monthly expiry], [Mismatch reports (a lower bound) and the anonymous exit survey], [Mismatch reports past the table 3 threshold switch the pilot to account-bound signals],
     [First-generation students use fewer signals (1.4)], [Peer coaching that reaches first-generation students first; monthly expiry], [Self-reported signal use by first-generation status, in a short anonymous poll at the end of August and in the exit survey], [A gap over 15 points with 30 or more respondents adds a second coaching round; smaller groups go to the advisory board],
     [Breach of Signal's servers (2.9)], [Signal's own servers, with no identity vendor in V1; only the records in table 2 stored], [Penetration tests and security monitoring], [Any breach of personal information pauses issuance and triggers notice under the Florida Information Protection Act],
