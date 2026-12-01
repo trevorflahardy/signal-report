@@ -65,7 +65,7 @@ Analysis, the final report, and the handoff use the rest of month 6.
     [3], [Student app, graduate accounts, and employer portal; code upload and outcome reports; account-bound mode built behind a switch; accessibility built in; analysis plan registered], [IRB approval, and at least 8 employers signed on at least 2 hiring systems (if not, the pilot becomes a simulation plus a usability study)],
     [4], [Simulation (10,000 virtual applicants, 100 virtual employers, bot swarms, shared accounts, reused and transferred codes, both modes); penetration test and cryptography review; accessibility and privacy audits; pre-pilot review rates collected from employers; student recruitment through Career Services and tCAP], [No critical vulnerabilities open; single-use tokens and codes hold in the simulation; no WCAG AA blockers],
     [5], [Live pilot begins: students get signals, employers see tags; peer coaching; first outcome reports], [Two weeks in: no duplicate token requests accepted, every employer has filed its first report, and no trigger hit],
-    [6], [Live pilot runs to the data cutoff at mid-month; analysis; final report; open-source release; handoff to Career Services], [Every metric reported against its target; handoff plan signed],
+    [6], [Live pilot runs to the data cutoff at mid-month; analysis; final report; open-source release; handoff to Career Services, or shutdown], [Every metric reported against its target; handoff or shutdown plan signed],
   ),
 )
 
@@ -81,7 +81,9 @@ Each depends on a USF office approving its part, so we will ask each office for 
 === Continuing Support
 
 Signal is built to continue after the grant without charging applicants.
-Career Services and Bellini College would run it from their budgets plus grants.
+Our plan is for Career Services and Bellini College to run it from their budgets plus grants.
+Neither has committed, so the letters of support will ask about it.
+If they decline, Signal shuts down when the grant ends, its identity-linked records follow the retention schedule, and we publish the code and specification.
 One grant fits, with conditions.
 The National Science Foundation's Pathways to Enable Secure Open-Source Ecosystems program offers Track 1 awards of up to \$300,000, with a next deadline of 2 March 2027.
 Its principal investigator, however, must hold a faculty, full-time research, or open-source program office role, and it funds organizations that manage open-source ecosystems (United States, National Science Foundation).
@@ -91,7 +93,7 @@ Counsel re-reviews the FCRA position first, because a fee strengthens the readin
 
 Our own estimate for yearly maintenance is about \$23,750, built from the pilot's lines.
 It covers \$8,000 for hosting (twice the six-month cloud line), \$6,750 for 450 hours of student development at \$15.00 an hour, \$4,000 for a privacy audit, and \$5,000 for an evaluation report.
-Career Services owns the service and, with tCAP, runs coaching in kind, while the advisory board continues.
+Under that plan Career Services owns the service and, with tCAP, runs coaching in kind, while the advisory board continues.
 If coaching and the by-group reports cannot continue, Signal pauses instead of running without its safeguards.
 Security patches follow library changes, the ongoing support duty Rachum-Twaig proposes (1171).
 
