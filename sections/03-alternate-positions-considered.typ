@@ -15,10 +15,11 @@ We first had to ask whether a tool was the right answer at all.
 Regulation, such as limits on auto-apply tools or ghost postings, might do more than another piece of software.
 Rules may come, but law lags behind technology (Chagal-Feferkorn, "Class 2"), and a pilot can produce evidence in six months that a future rule could use.
 
-Of the other projects, ShiftProof and Second Look came close.
+The brief ranked ShiftProof first and Second Look second.
 ShiftProof, a tool for gig nurses to record shift offers and compare pay anonymously, depended on screenshots inside apps that can block them, and it needed a worker organization as a partner before it could help anyone.
 Second Look would have measured human review of AI hiring decisions, but only if employers chose to measure their own rubber-stamping.
-The brief ranked Signal third, and we chose it anyway.
+We chose Signal over both.
+Its weak point was the last of our four tests, because Greenhouse and LinkedIn already offered similar features; neither is both free to applicants and usable on any hiring system, so there is still something to test.
 The problem reaches every entry-level applicant, including our own classmates, and other job markets already use scarce signals.
 It also raises questions the course covers: who benefits from scarcity, who identity checks leave out, and how much personal data a hiring tool should hold.
 
