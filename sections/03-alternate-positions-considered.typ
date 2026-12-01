@@ -19,7 +19,7 @@ The brief ranked ShiftProof first and Second Look second.
 ShiftProof, a tool for gig nurses to record shift offers and compare pay anonymously, depended on screenshots inside apps that can block them, and it needed a worker organization as a partner before it could help anyone.
 Second Look would have measured human review of AI hiring decisions, but only if employers chose to measure their own rubber-stamping.
 We chose Signal over both.
-The brief's plan for it named two large risks, that employers may ignore signals and that Greenhouse and LinkedIn already offer similar features, but neither product is both free to applicants and usable on any hiring system, so there is still something to test.
+Our planning notes named two large risks for it, that employers may ignore signals and that Greenhouse and LinkedIn already offer similar features, but neither product is both free to applicants and usable on any hiring system, so there is still something to test.
 The problem reaches every entry-level applicant, including our own classmates, and other job markets already use scarce signals.
 It also raises questions the course covers: who benefits from scarcity, who identity checks leave out, and how much personal data a hiring tool should hold.
 
