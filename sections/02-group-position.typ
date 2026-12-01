@@ -43,15 +43,15 @@ The same count favors letting applicants bid more on the jobs they want most, si
 But bidding conflicts with equal standing, and a face scan as the price of entry conflicts with privacy, so we rank the frameworks.
 Rights come first: consent, privacy, and equal treatment of everyone eligible, the deontological concerns, are limits that no utilitarian gain can override.
 Fair access, the Rawlsian concern, comes second.
-We treat it as a duty and not a limit, because every version we could build in six months leaves someone out; the duty shapes who gets help first and requires us to reach past the first college.
+We treat it as a duty and not a limit, because every version we could build in six months leaves someone out; the duty shapes who gets help first and is the reason to reach past the first college.
 Inside those limits and under that duty we choose the design that does the most good.
 Virtue and care then govern how we run the pilot: honesty about Signal's limits, and coaching that reaches first-generation students first.
 
 The Rawlsian test counts against one of our own choices, and we would rather say so than hide it.
 Computing students in Bellini College at the University of South Florida (USF) are not the least advantaged job seekers in Tampa Bay.
 We start with them because the university login, Career Services, and an Institutional Review Board (IRB), which approves research with people, are all at USF, and that is where we can test the mechanism safely.
-V2 would reach more of the people the pilot leaves out, and we give that up knowingly.
-Inside the pilot, the first-generation coaching meets part of the duty, and it is met in full only if phase 2 takes Signal beyond Bellini. Even then, the order (the rest of USF, then CareerSource Tampa Bay, the regional workforce board) follows what we can build and fund, and not the duty alone.
+V2 would reach more of the people the pilot leaves out, and losing that is a real cost.
+Inside the pilot, the first-generation coaching meets part of the duty, and it is met in full only if phase 2 takes Signal beyond Bellini. Even then, the order (the rest of USF, then CareerSource Tampa Bay, the regional workforce board) does not put the least advantaged first, which limits how well we meet it.
 Under the capabilities approach, a check that blocks a real person shrinks what that person can do, which is why verification failures trigger action (table 6).
 
 Signal checks one thing: that a real, unique, eligible person received the signal.
@@ -74,6 +74,6 @@ Signal could satisfy every law in table 4 and still disadvantage first-generatio
 We also learned in class that every line of code "encodes decisions about what users can and cannot do" (Chagal-Feferkorn, "Class 2").
 Where Signal's own code runs, we write the safeguards into it: the portal never displays "unsignaled," and the issuer never issues a fourth signal in a month (a refund only restores one already spent on a job the employer never reviewed).
 Inside employers' hiring software, which Signal does not control, we rely on the agreement and a review-rate check.
-We do not count recruiter review as a safeguard against unfair rejection. (Catching transfers does depend on recruiters' reports, which is why we call that count a lower bound.)
+We do not count recruiter review as a safeguard against unfair rejection. (Catching transfers does depend partly on recruiters' reports.)
 A human in the loop shifts responsibility to the person who understands the system least (Chagal-Feferkorn, "Class 8"), and we did not want our safety case to rest on that person.
 Nor can we pass responsibility to a vendor: if a later version bought face matching and that tool turned out to be biased, the bias would be ours, because we would still answer for a tool we chose.
