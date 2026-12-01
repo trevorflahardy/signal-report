@@ -32,7 +32,7 @@ A recruiter uploads the code column to the employer portal, which shows "Top cho
     [2\. Attach one], [Picks the job in the app and enters the one-time code in the "Signal code" question or the application email], [Nothing yet], [The spent token, job, employer, and day, with no identity],
     [3\. Check it], [Nothing], [After uploading the code column: "Top choice: eligible Bellini student or recent graduate (status checked by USF)," with its month], [That the code was used],
     [4\. Report], [Sees each employer's review rate and median response time], [Uploads a short outcome report every week], [Counts of reviews, responses, and interviews],
-    [5\. Refund if needed], [For a job that closed unreviewed, the app trades its receipt for one new code at another job], [Nothing], [That the code was voided and replaced],
+    [5\. Refund if needed], [For a job that closed unreviewed, or whose employer is paused first, the app trades its receipt for one new code at another job], [Nothing], [That the code was voided and replaced],
   ),
 )
 
@@ -259,7 +259,7 @@ For those reasons we report interview rates descriptively at month 6 and test th
 Even then, students signal the jobs they fit best, so the comparison shows an association, like Greenhouse's five-times figure, unless employers begin seeing tags in a randomly assigned order.
 What six months can show is whether employers act on signals at all.
 If signaled applications are neither reviewed at least five points more often nor answered sooner than unsignaled ones at the same employers, we will report no evidence that signals changed employer behavior and will not recommend continuing.
-The same applies if fewer than half of all codes made were reviewed. A larger gap would still be an association, for the same reason.
+If fewer than half of all codes made were reviewed, the comparison does not count in Signal's favor, and we would recommend continuing only with a redesigned employer side. A larger gap would still be an association, for the same reason.
 
 Because overall accuracy can hide gaps between groups (Chagal-Feferkorn, "Class 12"), we report verification in two directions: eligible people wrongly blocked, by group, and ineligible sign-ups wrongly admitted, as a test result without groups.
 We count people wrongly blocked at the issuer and in the manual-path log, and with consent, Career Services contacts students who fail. A student who fails at USF's own login and never asks for help appears in neither, so the count is a lower bound.
