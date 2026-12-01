@@ -126,10 +126,10 @@ In table 2 we answer the four exposure questions from class (who sees the inform
     table.header([Part], [What it keeps], [Who sees it, in what context], [How long]),
     [Issuer], [A keyed hash of each USF ID and the count of tokens issued each month, with no times], [Signal operators inside USF, only to enforce three a month], [USF's records retention schedule, then deleted],
     [Graduate account], [A keyed hash of the USF ID, the graduation date, and a phone number or personal email for one-time sign-in codes], [Career Services and the issuer, only to confirm eligibility], [Eligibility ends 12 months after graduation; records follow the retention schedule],
-    [Redemption service], [Spent tokens for the month; job, employer, day, and code status; a hash of each code's receipt; no identity or IP address], [Signal operators; each employer sees only its own codes], [Spent tokens deleted when the month's key expires, if the retention schedule allows; the rest kept for the pilot report],
+    [Redemption service], [Spent tokens for the month; job, employer, day, and code status; a hash of each code's receipt; no identity or IP address], [Signal operators; each employer sees only its own codes; likely public records (table 4)], [Spent tokens deleted when the month's key expires, if the retention schedule allows; the rest kept for the pilot report],
     [Verification logs], [Failed sign-ins and manual-path requests, with the reason; contact details only with consent], [Career Services and the evaluation researcher], [USF's records retention schedule],
     [Account-bound records (only after a switch)], [The student's account, application email, job, and day], [Signal operators and, for its own jobs, the employer, to catch transfers], [USF's records retention schedule],
-    [Employer outcome reports], [Codes, dates, counts, and yes or no answers; no names], [Signal operators; the published rates are public], [Kept for the pilot report, as the retention schedule allows],
+    [Employer outcome reports], [Codes, dates, counts, and yes or no answers; no names], [Signal operators; the published rates are public and the rest likely is (table 4)], [Kept for the pilot report, as the retention schedule allows],
     [Employer portal tag], ["Top choice: eligible Bellini student or recent graduate (status checked by USF)"], [The employer, for that one job], [Used only for that hire under the participation agreement],
     [Survey and incentive records], [Voluntary survey answers, including demographics; names for incentive payments], [The evaluation researcher; never linked to tokens], [As the IRB protocol and the retention schedule set],
     [Consent records], [Each student's signed consent], [Career Services and the IRB], [USF's records retention schedule],
@@ -200,7 +200,7 @@ These counts are too small for statistical tests; they are tripwires, and a paus
 Pausing is the only penalty.
 If a job closes unreviewed, its code is voided and the student's app trades its receipt for one new code at another job.
 No new token is issued and no identity link is needed, because only that app holds the receipt; the employer sees just the code.
-The new code keeps the original signal's month, which the portal shows, so it still counts as one of that month's three. The trade ties the two jobs to each other in Signal's records, but not to a person.
+The new code keeps the original signal's month, which the portal shows, so it still counts as one of that month's three. Signal does not record which old code a new one replaced.
 Onboarding also warns students that revealing a top choice could weaken their bargaining position at the offer stage.
 
 === Hardest Problems and Backup Plans
