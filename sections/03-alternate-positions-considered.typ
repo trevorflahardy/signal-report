@@ -26,7 +26,7 @@ It also raises questions the course covers: who benefits from scarcity, who iden
 The second round, on 7 and 8 October, produced eight research reports from Gemini Deep Research, including comparisons of two verification designs and three ways of delivering Signal.
 We did not trust them as written.
 Before relying on anything in them, we had Claude agents check every claim against its source.
-Of 297 claims, 104 were only partly right and 29 were disputed (see table 9), which is why this report cites only original sources.
+Of 297 claims, 104 were only partly right and 29 were disputed (see table 9), which is why this report cites none of those reports. It cites original sources where we could open them, and the law-firm or news report we read where we could not (see the note under table 4).
 
 === Choices Inside Signal
 
