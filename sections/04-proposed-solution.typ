@@ -255,11 +255,11 @@ The number a funder most wants is interview lift, and six months cannot deliver 
 Interview lift is a hypothesis, not a six-month result.
 About 750 signaled applications, at a baseline interview rate we assume to be 3% to 5%, cannot separate a modest lift from noise.
 Hires, which take about two months in Greenhouse's vendor data (_Hire Standard_ 6), fall mostly after the pilot.
-For those reasons we report interview rates descriptively at month 6 and test the hypothesis in the first full academic year, with an analysis plan registered in advance.
+For those reasons we report interview rates descriptively at month 6 and test the hypothesis in the first full academic year, if Signal continues, with an analysis plan registered in advance.
 Even then, students signal the jobs they fit best, so the comparison shows an association, like Greenhouse's five-times figure, unless employers begin seeing tags in a randomly assigned order.
 What six months can show is whether employers act on signals at all.
 If signaled applications are neither reviewed at least five points more often nor answered sooner than unsignaled ones at the same employers, we will report no evidence that signals changed employer behavior and will not recommend continuing.
-If fewer than half of all codes made were reviewed, the comparison does not count in Signal's favor, and we would recommend continuing only with a redesigned employer side. A larger gap would still be an association, for the same reason.
+If that test passes but fewer than half of all codes made were reviewed, the comparison does not count in Signal's favor, and we would recommend continuing only with a redesigned employer side. A larger gap would still be an association, for the same reason.
 
 Because overall accuracy can hide gaps between groups (Chagal-Feferkorn, "Class 12"), we report verification in two directions: eligible people wrongly blocked, by group, and ineligible sign-ups wrongly admitted, as a test result without groups.
 We count people wrongly blocked at the issuer and in the manual-path log, and with consent, Career Services contacts students who fail. A student who fails at USF's own login and never asks for help appears in neither, so the count is a lower bound.
@@ -269,7 +269,7 @@ Group breakdowns come from the voluntary survey, which Career Services also offe
 No single fairness measure fits every decision (Abu-Elyounes 2).
 We look for equal failure rates in verification and measure the usage gap in signals, but we set no outcome quotas for employers.
 
-Next to each gap we report the impact ratio from class, one group's rate divided by the highest group's, where under four-fifths is the usual warning sign (Chagal-Feferkorn, "Class 11").
+Next to each gap we report the impact ratio from class, one group's rate divided by the highest group's, where under four-fifths is the usual warning sign (Chagal-Feferkorn, "Class 11"). For verification the ratio uses success rates.
 Federal guidelines use that ratio as a rule of thumb (29 C.F.R. § 1607.4), though the Equal Employment Opportunity Commission (EEOC) listed them for rescission ("EEOC's Regulatory Agenda").
 On 16 October 2026 the EEOC sent a final rule rescinding their interpretive portions for White House review, with an effective date expected in January 2027 (Kelly and Shivers).
 The rule was still under review on 19 November 2026 (United States, Office of Information and Regulatory Affairs).
