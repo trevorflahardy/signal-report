@@ -51,7 +51,7 @@ The Rawlsian test counts against one of our own choices, and we would rather say
 Computing students in Bellini College at the University of South Florida (USF) are not the least advantaged job seekers in Tampa Bay.
 We start with them because the university login, Career Services, and an Institutional Review Board (IRB), which approves research with people, are all at USF, and that is where we can test the mechanism safely.
 V2 would reach more of the people the pilot leaves out, and we give that up knowingly.
-Inside the pilot, the first-generation coaching meets part of the duty, and it is met in full only if phase 2 takes Signal beyond Bellini.
+Inside the pilot, the first-generation coaching meets part of the duty, and it is met in full only if phase 2 takes Signal beyond Bellini. Even then, the order (the rest of USF, then CareerSource) follows what we can build and fund, and not the duty alone.
 Under the capabilities approach, a check that blocks a real person shrinks what that person can do, which is why verification failures trigger a review.
 
 Signal checks one thing: that a real, unique, eligible person received the signal.
