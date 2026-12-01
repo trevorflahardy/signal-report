@@ -188,13 +188,13 @@ A missing signal is never a reason for rejection, but an application without one
 Every week of the live pilot each employer uploads a spreadsheet of codes, dates, and counts, with no applicant names.
 It lists every code made for that employer's jobs, and a code still unchecked after a week counts as unreviewed, so ignoring signals shows up as a low rate.
 Some codes may be made and never sent, which makes the rate a little low; that is one reason the pause rule is set at half.
-For each code the spreadsheet shows whether a person reviewed the application, whether the applicant matches the tag, the first response date, and any interview, plus totals for unsignaled applications and a note of which jobs have closed.
+For each code the spreadsheet shows whether a person reviewed the application, whether the applicant matches the tag, the first response date, and any interview, plus totals and median days to first response for unsignaled applications and a note of which jobs have closed.
 At onboarding, before any student holds a signal, the employer supplies its review rate for similar jobs. One without records counts its applications and reviews during month 4 instead, and an employer with neither does not go live.
 The portal pre-fills each report, which keeps the work under an hour a week by our estimate.
 An optional pledge to answer signaled applications within 10 business days earns a badge students can see.
 
 In return, Signal publishes each employer's review rate and median response time every week, so students can see which employers act on signals.
-An employer is paused if it misses two reports in a row, if it reviews fewer than half of its signaled applications for two reports in a row (counting at least 10), or if its unsignaled review rate falls more than five points below its pre-pilot rate (counting at least 100).
+An employer is paused if it misses two reports in a row, if it reviews fewer than half of its signaled applications for two reports in a row (with at least 10 across the two), or if its unsignaled review rate falls more than five points below its pre-pilot rate (counting at least 100).
 An application counts once it is a week old, so employers have time to read it.
 These counts are too small for statistical tests; they are tripwires, and a pause ends when the employer fixes the problem.
 Pausing is the only penalty.
@@ -233,7 +233,7 @@ We judge the pilot on 11 measures, each with a target and a failure threshold (s
     columns: (2.2fr, 1.0fr, 1.5fr),
     table.header([Metric], [Target], [Failure threshold]),
     [Signaled applications a person reviewed], [Over 75%], [Under 50%],
-    [Review rate, signaled versus unsignaled applications at the same employers (descriptive)], [At least 10 points higher], [Under 5 points higher: no evidence that signals changed employer behavior],
+    [Review rate and median days to first response, signaled versus unsignaled applications at the same employers (descriptive)], [Reviewed at least 10 points more often, or answered at least 2 days sooner], [Under 5 points and no sooner: no evidence that signals changed employer behavior],
     [Median days to first response on signaled applications], [Under 7], [Over 14],
     [Eligible people who try and cannot get verified (issuer and manual-path logs)], [Under 5%], [Over 10% for any group of 30 or more, or a gap over 5 points (pauses that route)],
     [Transfer mismatch reports (a lower bound)], [Under 1% of redeemed signals], [Over 2% in a month, with at least 10 reports],
@@ -245,7 +245,7 @@ We judge the pilot on 11 measures, each with a target and a failure threshold (s
     [Simulation security tests: invented accounts, duplicate token requests, reused tokens and codes], [All rejected], [Any accepted],
   ),
 )
-#table-note[_Note_: Group comparisons apply only to groups with at least 30 survey respondents; smaller groups are reported as counts and reviewed by the advisory board, five outside members described under Relevant Ethical Codes. Signal use by group comes from the survey, because Signal does not link signals to people, and employer figures are self-reported but compared with the codes made for its jobs and the codes it checks in the portal. The share of applications that carried a signal tests scarcity, since a share near 100% would mean a signal tells employers little about which jobs a student wants most. Recruiter time comes from the recruiter interviews and applications sent per student from the exit survey; both are reported without a threshold. Thresholds are tripwires for action, not statistical tests.]
+#table-note[_Note_: Group comparisons apply only to groups with at least 30 survey respondents; smaller groups are reported as counts and reviewed by the advisory board, five outside members described under Relevant Ethical Codes. Signal use by group comes from the survey, because Signal does not link signals to people, and employer figures are self-reported but compared with the codes made for its jobs and the codes it checks in the portal. The comparison of signaled with unsignaled applications uses only codes an employer checked, since codes that were never sent would bias it; the other review measures use every code made. The share of applications that carried a signal tests scarcity, since a share near 100% would mean a signal tells employers little about which jobs a student wants most. Recruiter time comes from the recruiter interviews and applications sent per student from the exit survey; both are reported without a threshold. Thresholds are tripwires for action, not statistical tests.]
 
 Before real students use Signal, a month-4 simulation runs 10,000 virtual applicants and 100 virtual employers through it, with bot swarms, shared accounts, and reused and transferred codes.
 With a test login in place of USF's, it tests Signal's own limits, single-use tokens and codes, load, and whether an insider with server logs could link sign-ins to signals.
@@ -258,7 +258,7 @@ Hires, which take about two months in Greenhouse's vendor data (_Hire Standard_ 
 For those reasons we report interview rates descriptively at month 6 and test the hypothesis in the first full academic year, with an analysis plan registered in advance.
 Even then, students signal the jobs they fit best, so the comparison shows an association, like Greenhouse's five-times figure, unless employers begin seeing tags in a randomly assigned order.
 What six months can show is whether employers act on signals at all.
-If signaled applications are not reviewed at least five points more often than unsignaled ones at the same employers, we will report no evidence that signals changed employer behavior and will not recommend continuing.
+If signaled applications are neither reviewed at least five points more often nor answered sooner than unsignaled ones at the same employers, we will report no evidence that signals changed employer behavior and will not recommend continuing.
 A larger gap would still be an association, for the same reason.
 
 Because overall accuracy can hide gaps between groups (Chagal-Feferkorn, "Class 12"), we report verification in two directions: eligible people wrongly blocked, by group, and ineligible sign-ups wrongly admitted, as a test result without groups.
