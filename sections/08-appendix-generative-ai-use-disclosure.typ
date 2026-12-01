@@ -28,7 +28,7 @@ On 7 and 8 October 2026 we also used Claude (Anthropic; model Claude Opus 5.5) t
 One Claude agent per report traced each claim to its original source and marked it confirmed, partial, disputed, or unverified, and a lead agent rechecked the two findings our decisions depended on most, Greenhouse's Dream Job and LinkedIn's Top Choice.
 The agents added their results to each report under the heading "Verification (Claude)," and source.md, last updated 8 October 2026, summarizes them, including a list of claims not to cite.
 Of the 297 claims (table 9), 104 were only partly right and 29 were disputed, often because a real number was attached to the wrong study or population.
-That is why this report cites only original sources.
+That is why this report cites none of the Gemini reports. It cites original sources where they could be opened, and otherwise the law-firm or news report that was read, as described below.
 The verification notes are in the same shared project folder.
 
 #figure(
