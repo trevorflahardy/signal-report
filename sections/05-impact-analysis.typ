@@ -25,7 +25,7 @@ If the national vendor data in the Problem Description hold in Tampa, local empl
 Professional and business services employ 284,800 people in the metro, and financial activities employ 142,200, in preliminary September 2026 figures (United States, Bureau of Labor Statistics, "Tampa").
 Why would one of them join?
 We use the regulation, reputation, and revenue frame from class (Chagal-Feferkorn, "Class 2") to answer.
-On regulation, Signal supplies notice language for jobs under state AI laws; on reputation, it gives the employer an accurate claim to make; on revenue, it may save recruiter hours, which the pilot measures.
+On regulation, Signal supplies notice language for jobs under state AI laws; on reputation, it gives the employer an accurate claim to make; on revenue, it may help recruiters reach interested applicants sooner, which we ask about in the recruiter interviews.
 Because signals help less desirable firms most (Laschever and Weinstein 5), mid-size employers have the most to gain, and the Tampa Bay Partnership, whose UpSkill Tampa Bay pilot promoted skills-based hiring, is one channel to them ("Workforce").
 Joining costs an employer reporting time.
 The portal pre-fills each report, and we estimate the work at under an hour every two weeks.
@@ -71,8 +71,9 @@ Signal therefore verifies people through institutions they already belong to, of
 
 Search time is costly.
 The national median duration of unemployment was 11.9 weeks in October 2026, up from 11.5 weeks in September (United States, Bureau of Labor Statistics, "Table A-12").
-Signal's main economic benefit would be time: a signal lets a recruiter find likely sincere applications without reading more of them, and an applicant can spend effort on fewer, better-chosen jobs.
-We expect both effects, and the pilot measures them.
+Signal's main economic benefit would be timing: a signal lets a recruiter reach likely sincere applications sooner, and an applicant may spend more effort on fewer, better-chosen jobs.
+It does not shrink the pile, because employers agree not to skip applications without a signal.
+Both effects are expectations; the recruiter interviews and the exit survey ask about them.
 
 There are costs on the other side of the ledger.
 Part of the cost shifts to employers as reporting time, which the pre-filled reports keep small.
@@ -129,7 +130,7 @@ We checked Signal against 14 principles from all three sections of the Code (tab
     columns: (1.0fr, 1.5fr, 1.4fr),
     table.header([Principle], [How Signal conforms], [How Signal could conflict]),
     [1\.1 Contribute to society and to human well-being], [Lets applicants show which jobs they want most; first-generation outreach follows the Code's call to give the needs of "those less advantaged" increased priority ("ACM Code")], [Could widen gaps if people outside the pilot fall further behind],
-    [1\.2 Avoid harm], [Less wasted effort for applicants and recruiters; refunds for jobs that close unreviewed], [Verification failures can lock real people out],
+    [1\.2 Avoid harm], [Earlier reads for interested applicants; refunds for jobs that close unreviewed], [Verification failures can lock real people out],
     [1\.3 Be honest and trustworthy], [The tag claims only checked enrollment; we disclose that transfers are possible], [Applicants may assume a signal guarantees review; a transferred signal misstates the sender],
     [1\.4 Be fair and take action not to discriminate], [The same three signals for every eligible person; a manual verification path], [Signals can favor insiders; any identity check can fail some groups more],
     [1\.6 Respect privacy], [No authorship checks, no biometrics, no record linking students to jobs], [Keyed hashes, graduate accounts, surveys, and outcome reports are still personal data],
