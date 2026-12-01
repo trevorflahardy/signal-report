@@ -155,7 +155,7 @@ Anonymous tokens make transfers possible, which means a tag can misstate who sen
 We accept that because unlinkable tokens let Signal keep no record linking students to jobs, following Principle 1.6's rule that "only the minimum amount of personal information necessary should be collected in a system" ("ACM Code").
 
 The second is inclusion.
-V1 excludes everyone without a USF account.
+V1 excludes everyone who is not a Bellini student or recent graduate.
 Principle 1.4 warns that "failure to design for inclusiveness and accessibility may constitute unfair discrimination," and Principle 3.7 asks for "policies for fair system access, including for those who may have been excluded" ("ACM Code").
 A small, non-biometric pilot is what 10 graduates can build and test responsibly in six months, and the alternative that reaches more people, an ID and selfie check, would exclude a different group.
 We name the groups the pilot leaves out and extend eligibility in phase 2.
@@ -168,7 +168,7 @@ They are the only way to tell whether employers ignore signals, and they carry c
 
 The fifth is priority.
 Principle 1.1 gives priority to the less advantaged, while Signal gives everyone the same three signals.
-Extra help comes through coaching instead, because weighting signals by background would require the sensitive data we avoid and would label students.
+Extra help comes through coaching instead, because weighting signals by background would require tying sensitive data to each student's signals and would label students. Students tell coaches themselves if they are first-generation.
 
 Principle 2.9 adds that "in cases where misuse or harm are predictable or unavoidable, the best option may be to not implement the system" ("ACM Code").
 We took that seriously.
