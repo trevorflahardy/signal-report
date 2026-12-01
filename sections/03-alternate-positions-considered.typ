@@ -19,14 +19,14 @@ The brief ranked ShiftProof first and Second Look second.
 ShiftProof, a tool for gig nurses to record shift offers and compare pay anonymously, depended on screenshots inside apps that can block them, and it needed a worker organization as a partner before it could help anyone.
 Second Look would have measured human review of AI hiring decisions, but only if employers chose to measure their own rubber-stamping.
 We chose Signal over both.
-Its biggest risk was that Greenhouse and LinkedIn already offer similar features, but neither is both free to applicants and usable on any hiring system, so there is still something to test.
+The brief's plan for it named two large risks, that employers may ignore signals and that Greenhouse and LinkedIn already offer similar features, but neither product is both free to applicants and usable on any hiring system, so there is still something to test.
 The problem reaches every entry-level applicant, including our own classmates, and other job markets already use scarce signals.
 It also raises questions the course covers: who benefits from scarcity, who identity checks leave out, and how much personal data a hiring tool should hold.
 
 The second round, on 7 and 8 October, produced eight research reports from Gemini Deep Research, including comparisons of two verification designs and three ways of delivering Signal.
 We did not trust them as written.
 Before relying on anything in them, we had Claude agents check every claim against its source.
-Of 297 claims, 104 were only partly right and 29 were disputed (see table 9), which is why this report cites none of those reports. It cites original sources where we could open them, and the law-firm or news report we read where we could not (see the note under table 4).
+Of 297 claims, 104 were only partly right and 29 were disputed (see table 9), which is why the body of this report cites none of those reports. It cites original sources where we could open them, and the law-firm or news report we read where we could not (see the note under table 4).
 
 === Choices Inside Signal
 
@@ -46,9 +46,9 @@ And that extra protection would not extend to the schemes in the Problem Descrip
 
 We decided against detecting AI writing because of the detector results in Group Position.
 On the number of signals, we looked at what other markets allow.
-Economics allows two per hiring cycle and political science up to three, while orthopaedic surgery allowed 30 and nearly every applicant used them all (see Why Scarce Signals Work).
+Economics allows two in a hiring cycle and political science allows up to three, while orthopaedic surgery allowed 30 and nearly every applicant used them all (see the Problem Description and Why Scarce Signals Work).
 One a month, as in Greenhouse's Dream Job ("Greenhouse Launches Dream Job"), leaves little room across a whole search.
-We chose three a month, which is close to the academic markets but looser, because ours renews every month.
+We chose three a month, which is close to the academic markets in number, though ours renews every month.
 Three is a judgment and not a finding, so the pilot checks whether it is scarce enough to mean something.
 Letting signals differ in strength got the same scrutiny, since the utilitarian count also favors bidding.
 The strongest case against identical signals comes from an interview auction at one professional master's program.
@@ -60,7 +60,7 @@ On what employers owe applicants, we changed our minds.
 Our first draft required employers to answer every signaled application within 10 business days.
 That duty would have kept employers from joining, so it became an optional pledge.
 We kept anonymous tokens because account-bound signals, tied to the applicant's account so Signal knows where each one went, would create a record linking students to jobs.
-Account-bound signals would block transfers, though, so that version stays ready behind a switch.
+Account-bound signals would expose most transfers, though, so that version stays ready behind a switch.
 
 === Objections from Outside the Group
 
