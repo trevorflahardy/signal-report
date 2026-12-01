@@ -318,7 +318,7 @@ We also tried to write the strongest case that Signal is unlawful, the way an op
 It starts from the FCRA.
 A tag saying a person is eligible bears on employability, and a university service shared by employers operates on a cooperative nonprofit basis, so Signal is a consumer reporting agency.
 A credential employers rely on also makes USF an agent or employment agency in hiring, which could create a disparate impact for older or disabled applicants.
-Our reply is the FCRA defense above: an eligibility tag says little, if anything, about the listed traits, and USF reports only its own records.
+Our reply is the FCRA defense above: an eligibility tag says little, if anything, about the listed traits, and for eligibility USF reports only its own records.
 Signal also does not perform the delegated screening that kept the agent theory alive in _Mobley_.
 Attaching a signal changes what an employer knows about one application; Signal does not choose among applicants.
 We think the reply is stronger for V1.
