@@ -2,7 +2,7 @@
 
 = Appendix: Generative AI Use Disclosure
 
-We used generative AI seven times during this project.
+We used generative AI eight times during this project.
 For each use, in date order, we give the tool and version, what we gave it, what it produced, what we did with the output, and where to find the output.
 
 On 1 October 2026 we used Claude (Anthropic; model Claude Opus 5.5), in the Claude app, to research our topic and propose projects (Research on technology and the workforce).
@@ -77,6 +77,14 @@ That recheck changed the text in a few places.
 The Tampa and national unemployment rates and the metro employment figures now use September 2026 data, and the unemployment-duration figure uses October 2026 data.
 The _Mobley_ row of table 4 adds Workday's November opposition to class certification, and the statuses of the EEOC rule, the Colorado rules, and the antitrust guidelines carry the new date.
 It also tied the report to the November lectures on risk analysis, ACM CARE, and RESOLVEDD, which the earlier draft predated, added page numbers to the Rawls and Nussbaum citations, corrected a count in Hardest Problems from seven to eight, and replaced a note to confirm USF's indirect-cost rate with the university's published policy.
+
+From 24 November to 1 December 2026 we used Claude (Anthropic; models Claude Fable 5.2 and Claude Opus 5.5), in Claude Code, to audit the report and propose edits (Audit of this report).
+We gave it the report's PDF and Typst source, the _Final Project Instructions_, and our planning tabs.
+We asked it to check the report's flow, consistency, and narrative, to recheck its own findings against the text, and then to fix what it found.
+Claude Fable 5.2 audited the report and planned the edits, and Claude Opus 5.5 wrote them, with more Claude agents auditing the results.
+It added no outside sources.
+Some edits change the design, and each of those is marked in its pull request.
+The edits were proposed as separate pull requests so that the group could accept or reject each one, and they are in the report's repository at #link("https://github.com/trevorflahardy/signal-report")[github.com/trevorflahardy/signal-report].
 
 All six members review and approve the final text before submission, and their edits are tracked in the report's version history, a git repository of the Typst source.
 
