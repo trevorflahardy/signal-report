@@ -105,7 +105,7 @@ Our answer is that the consent screen passes only an eligibility tag from the un
 
 We could not resolve two of these objections.
 Scarce signals may still do the most for applicants who are already ahead, and some employers may not act on signals at all.
-We did not argue either one away. We measure the first through the first-generation gap described above and the second through the share of signaled applications a person reviewed (table 3), and each has a threshold at which we act.
+We did not argue either one away. We measure the first only in part, through the first-generation gap described above, which shows who uses signals and not who benefits from them. We measure the second through the share of signaled applications a person reviewed (table 3), and each has a threshold at which we act.
 All six of us have read this section and agree that it treats these views fairly.
 
 #pagebreak(weak: true)
