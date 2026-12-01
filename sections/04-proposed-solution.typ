@@ -179,6 +179,8 @@ About 750 signals across 12 employers is roughly 60 each, or 10 a week over six 
 A missing signal is never a reason for rejection, but an application without one can lose its place in line, and we would rather say so than imply that signals cost no one anything.
 
 Every week of the live pilot each employer uploads a spreadsheet of codes, dates, and counts, with no applicant names.
+It lists every code made for that employer's jobs, and a code still unchecked after a week counts as unreviewed, so ignoring signals shows up as a low rate.
+Some codes may be made and never sent, which makes the rate a little low; that is one reason the pause rule is set at half.
 For each code the spreadsheet shows whether a person reviewed the application, whether the applicant matches the tag, the first response date, and any interview, plus totals for unsignaled applications.
 At onboarding, before any student holds a signal, the employer supplies its review rate for similar jobs. One without records counts its applications and reviews during month 4 instead, and an employer with neither does not go live.
 The portal pre-fills each report, which keeps the work under an hour a week by our estimate.
@@ -236,7 +238,7 @@ We judge the pilot on 11 measures, each with a target and a failure threshold (s
     [Simulation security tests: invented accounts, duplicate token requests, reused tokens and codes], [All rejected], [Any accepted],
   ),
 )
-#table-note[_Note_: Group comparisons apply only to groups with at least 30 survey respondents; smaller groups are reported as counts and reviewed by the advisory board. Signal use by group comes from the survey, because Signal does not link signals to people, and employer figures are self-reported but compared with the codes each employer actually checks in the portal. The share of applications that carried a signal tests scarcity, since a share near 100% would mean a signal tells employers little about which jobs a student wants most. Recruiter time comes from the recruiter interviews and applications sent per student from the exit survey; both are reported without a threshold. Thresholds are tripwires for action, not statistical tests.]
+#table-note[_Note_: Group comparisons apply only to groups with at least 30 survey respondents; smaller groups are reported as counts and reviewed by the advisory board. Signal use by group comes from the survey, because Signal does not link signals to people, and employer figures are self-reported but compared with the codes made for its jobs and the codes it checks in the portal. The share of applications that carried a signal tests scarcity, since a share near 100% would mean a signal tells employers little about which jobs a student wants most. Recruiter time comes from the recruiter interviews and applications sent per student from the exit survey; both are reported without a threshold. Thresholds are tripwires for action, not statistical tests.]
 
 Before real students use Signal, a month-4 simulation runs 10,000 virtual applicants and 100 virtual employers through it, with bot swarms, shared accounts, and reused and transferred codes.
 With a test login in place of USF's, it tests Signal's own limits, single-use tokens and codes, load, and whether an insider with server logs could link sign-ins to signals.
