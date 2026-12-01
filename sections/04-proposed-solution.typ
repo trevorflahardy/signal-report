@@ -198,7 +198,7 @@ An employer is paused if it misses two reports in a row, if it reviews fewer tha
 An application counts once it is a week old, so employers have time to read it.
 We do not treat these counts as statistical tests; they are tripwires, and a pause ends when the employer fixes the problem.
 Pausing is the only penalty.
-If a job closes unreviewed, or its employer is paused before reviewing it, the code is voided and the student's app trades its receipt for one new code at another job.
+If a job closes unreviewed, or its employer is paused with the code still unchecked, the code is voided and the student's app trades its receipt for one new code at another job.
 No new token is issued and no identity link is needed, because only that app holds the receipt; the employer sees just the code.
 The new code keeps the original signal's month, which the portal shows, so it still counts as one of that month's three. Signal does not record which old code a new one replaced.
 Onboarding also warns students that revealing a top choice could weaken their bargaining position at the offer stage.
