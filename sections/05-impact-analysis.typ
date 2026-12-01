@@ -133,7 +133,7 @@ We checked Signal against 14 principles from all three sections of the Code (tab
     [1\.2 Avoid harm], [Earlier reads for interested applicants; refunds for jobs that close unreviewed], [Verification failures can lock real people out],
     [1\.3 Be honest and trustworthy], [The tag claims only checked enrollment; we disclose that transfers are possible], [Applicants may assume a signal guarantees review; a transferred signal misstates the sender],
     [1\.4 Be fair and take action not to discriminate], [The same three signals for every eligible person; a manual verification path], [Signals can favor insiders; any identity check can fail some groups more],
-    [1\.6 Respect privacy], [No authorship checks, no biometrics, no record linking students to jobs], [Keyed hashes, graduate accounts, surveys, and outcome reports are still personal data],
+    [1\.6 Respect privacy], [No authorship checks, no biometrics, no record linking students to jobs in anonymous mode], [Keyed hashes, graduate accounts, surveys, and outcome reports are still personal data],
     [2\.1 High quality in processes and products], [Built on Privacy Pass and RFC 9474 and on signaling evidence from other job markets], [A launch with high verification failures would damage trust in a university service],
     [2\.3 Existing rules], [Table 4 and counsel review], [Unsettled law, such as the FCRA question, means we could be wrong],
     [2\.4 Professional review], [Penetration test, cryptography review, independent statistician, privacy and accessibility audits], [Reviews before launch can miss problems that appear in use],
