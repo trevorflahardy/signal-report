@@ -35,7 +35,7 @@ It announced that its Brandon-area center would close on 28 August 2026, leaving
 Phase 2 does not rely on those centers at first: all USF students become eligible before the CareerSource route, which would need its own funding (see Continuing Support).
 Because USF operates Signal, its employer-side records are likely public records (see table 4), and employers are told so before they sign.
 
-Inside the university, Signal depends on Career Services, Bellini College, Student Accessibility Services, and the IRB.
+Inside the university, Signal depends on USF IT, the registrar, Career Services, Bellini College, and the IRB, and we would ask Student Accessibility Services to help with accessibility testing.
 We file all approval requests in month 1 and will ask each office the pilot depends on for a letter of support before the grant starts (see Timeline).
 Every Bellini student already belongs to tCAP, announced in September 2026 (Maready), and peer coaching can run through it.
 
@@ -180,7 +180,7 @@ We applied it to V2, which we did not build, and we apply it to V1 through the t
   table(
     columns: (1.0fr, 1.3fr, 1.1fr, 1.5fr),
     table.header([Risk (ACM principle)], [Reduce], [Monitor], [Stop or review trigger]),
-    [Verification excludes eligible people (1.4)], [USF login for students; graduate accounts; manual path], [Failures at the issuer and in the manual-path log; groups from the voluntary survey], [Over 10% for any group of 30 or more, or a gap over 5 points, pauses that route until fixed; smaller groups go to the advisory board],
+    [Verification excludes eligible people (1.4)], [USF login for students; graduate accounts; manual path], [Failures at the issuer and in the manual-path log; groups from the voluntary survey], [Over 10% for any group of 30 or more, or a gap over 5 points: the route is fixed and retested, and until then people it fails are verified in person by Career Services; smaller groups go to the advisory board],
     [Signals cluster at a few employers (1.4)], [Show students where signals are clustering; coaching on where a signal carries weight], [Share of signals going to the 3 most-signaled employers], [Over 75% in a month: advisory board review and, if needed, a cap on signals each job can accept, shown to students before they spend one],
     [Identity data is kept longer or used for more than eligibility (1.6)], [Keyed hashes and counts; separate approved stores (table 2); USF's retention schedule], [Weekly check of stores and retention dates by the security engineer; third-party privacy audit before launch and at the end], [Any identity-linked record outside its approved store or past its retention date pauses issuance],
     [Applicants avoid legitimate AI help out of fear (1.2)], [Onboarding says Signal does not check authorship and that employers set their own AI rules], [Onboarding and exit surveys], [Over 15% report avoiding assistive tools: onboarding is rewritten and retested],
