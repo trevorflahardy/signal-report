@@ -256,7 +256,7 @@ Signal is neither, but several laws still reach it.
 Table 4 assumes that USF operates Signal, with statuses current as of 19 November 2026.
 It starts with the questions most likely to decide whether Signal can run, the FCRA and discrimination law, then the other rules that reach a USF pilot, and ends with laws that reach only some jobs, other designs, or no part of the pilot.
 In class, Dr. Chagal-Feferkorn described five ways to limit technology's harms: market forces, voluntary standards, policy measures, rules set in advance (ex-ante legislation), and liability after harm (ex-post legal liability) (Chagal-Feferkorn, "Class 5").
-Signal follows the rules set in advance, and its charter, published audits, and review triggers add voluntary standards on top of them.
+Signal follows the rules set in advance, and its charter (the written rules that keep it free to applicants), published audits, and review triggers add voluntary standards on top of them.
 
 #figure(
   kind: table,
