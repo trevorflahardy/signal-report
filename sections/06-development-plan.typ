@@ -44,7 +44,7 @@ In that case we pay the 10 graduates as half-time fellows.
 At 20 hours a week for 26 weeks and \$15.00 an hour, that is \$78,000, plus roughly \$8,000 in payroll taxes.
 The remaining \$14,000 covers a smaller security review (\$5,000), legal review (\$4,000), hosting (\$2,000), incentives (\$2,000), and contingency (\$1,000).
 The accessibility audit, evaluation review, and coaching move to in-kind USF support, and 5,200 fellow hours, half of the full-time plan, would be tight. We would start from the eight-employer floor and leave out account-bound mode, so transfers past the trigger would pause issuance instead.
-The privacy audit, graduate verification, and employer recruitment also move to in-kind support, the advisory board serves unpaid, and insurance depends on USF's own coverage.
+The privacy audit, graduate verification, and employer recruitment also move to in-kind support, the advisory board serves unpaid, and insurance depends on USF's own coverage. The fellows write the documentation and report and use free tools.
 The month-2 legal gate then relies on USF's own counsel.
 Without that, or without a waiver of indirect costs, the fallback shrinks to the simulation and, if the IRB allows it, the usability study.
 Neither budget includes V2, which would add per-check fees from \$0.33 ("Pricing") to \$1.89 ("Self-Serve Plans").
@@ -62,7 +62,7 @@ Analysis, the final report, and the handoff use the rest of month 6.
     columns: (1.0fr, 6.5fr, 4.7fr),
     table.header([Month], [Milestone], [Go or no-go gate]),
     [1], [Faculty principal investigator named; architecture and threat model; IRB protocol submitted; USF IT single sign-on and enrollment-data release request; hosting security review; registrar FERPA review filed; Career Services agreement requested; counsel engaged; advisory board formed; employer recruitment starts (target 12); human-subjects research training (CITI)], [All approval requests filed; architecture and threat model reviewed],
-    [2], [USF single sign-on working in test; token issuer and redemption service with the spent-token list; recent-graduate check designed with Career Services; participation agreement drafted and reviewed by counsel], [USF IT, registrar, and Career Services approval; tokens issue and redeem correctly in test; counsel signs off on the agreement, the FCRA position, and the retention schedule],
+    [2], [USF single sign-on working in test; token issuer and redemption service with the spent-token list; recent-graduate check designed with Career Services; participation agreement drafted and reviewed by counsel], [USF IT, registrar, and Career Services approval; tokens issue and redeem correctly in test; counsel signs off on the agreement, the FCRA position, employment-agency status, and the retention schedule],
     [3], [Student app, graduate accounts, and employer portal; code upload and outcome reports; account-bound mode built behind a switch; accessibility built in; analysis plan registered], [IRB approval, and at least 8 employers signed on at least 2 hiring systems (if not, the pilot becomes a simulation plus, if the IRB allows it, a usability study)],
     [4], [Simulation (10,000 virtual applicants, 100 virtual employers, bot swarms, shared accounts, reused and transferred codes, both modes); penetration test and cryptography review; accessibility and privacy audits; pre-pilot review rates collected from employers; student recruitment through Career Services and tCAP], [No critical vulnerabilities open; single-use tokens and codes hold in the simulation; no WCAG AA blockers; at least 8 employers with a baseline],
     [5], [Live pilot begins: students get signals, employers see tags; onboarding survey; peer coaching; first outcome reports; recruiter interviews start; short first-generation poll at month's end], [Two weeks in: no duplicate token requests accepted, at least 75% of employers have filed their first report, and no trigger that pauses the whole pilot],
@@ -99,9 +99,9 @@ If coaching and the by-group reports cannot continue, Signal pauses instead of r
 Security patches follow library changes, the ongoing support duty Rachum-Twaig proposes (1171).
 
 What happens next depends on the results.
-Signal opens to all USF students in phase 2 if the pilot meets its table 3 targets for verification, the first-generation gap, and both review measures, and a CareerSource route would need its own funding.
+Signal opens to all USF students in phase 2 if the pilot meets its table 3 targets for verification, the first-generation gap, signaled applications reviewed, the signaled-versus-unsignaled comparison, and the unsignaled review rate. A CareerSource route would need its own funding.
 A result between a target and its failure threshold goes to the advisory board, which recommends repeating the pilot, changing it, or stopping.
-If the pilot fails, we still publish the specification and results for any hiring platform to use.
+If any of those five passes its failure threshold, phase 2 does not open, and we still publish the specification and results for any hiring platform to use. Failures on the other measures are reported and set off whatever action tables 3 and 6 name.
 
 === Individual Written Response
 
