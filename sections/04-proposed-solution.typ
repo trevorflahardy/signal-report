@@ -106,7 +106,7 @@ The two services also use separate databases and service accounts.
 Each month's public key is published so every app can confirm it got the same key, and the third-party privacy audit checks all of this.
 As a result, in its normal, anonymous mode Signal keeps no record linking a student to where they signaled.
 
-The issuer keeps each USF ID only as a keyed hash, a one-way scramble whose key is stored apart from the database, and counts tokens against it across both sign-in routes to hold each person to three a month.
+The issuer keeps each USF ID only as a keyed hash, a one-way scramble whose key is stored apart from the database, and counts tokens against it across every sign-in route to hold each person to three a month.
 The redemption service records each spent token until that month's key expires and rejects reuse, which means one token yields one live code at a time.
 Codes are single-use, bound to one job, checked only against the employer's own jobs, and limited in failed attempts.
 When the app makes a code it also keeps a private receipt for refunds, and the redemption service stores only a hash of it.
@@ -139,10 +139,10 @@ In table 2 we answer the four exposure questions from class (who sees the inform
 Signal collects no ID documents or biometrics.
 Identity-linked records are kept only as long as USF's records retention schedule requires and then deleted, and counsel confirms that schedule, including whether it lets us delete spent tokens, by the month-2 gate.
 The app and portal aim to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA, above the 2.1 level the ADA web rule requires of USF (see table 4).
-Career Services offers a manual verification path for anyone who cannot complete the USF login.
+Career Services offers a manual verification path for anyone who cannot complete the USF login; it ends in a Signal account tied to the same hashed USF ID, so the limit of three still holds.
 
 What Signal stops and what it cannot stop are two separate lists, and we keep them separate.
-It keeps bots and invented accounts from obtaining signals, because each signal starts with a USF login or a checked graduate account, and it blocks token and code reuse.
+It keeps bots and invented accounts from obtaining signals, because each signal starts with a USF login, a checked graduate account, or a manual check, and it blocks token and code reuse.
 It cannot stop a real student from giving or selling a signal.
 In anonymous mode a seller cannot be identified, which limits enforcement to voiding a code and switching modes.
 An outsider using a signal produces a mismatch between tag and application, which the participation agreement requires the employer to flag in its outcome report.
