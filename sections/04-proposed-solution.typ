@@ -31,7 +31,7 @@ A recruiter uploads the code column to the employer portal, which shows "Top cho
     [1\. Get signals], [Signs in once a month (USF login, or a graduate account for recent graduates); the app collects three tokens], [Nothing], [A count of tokens issued that month against a keyed hash of the USF ID],
     [2\. Attach one], [Picks the job in the app and enters the one-time code in the "Signal code" question or the application email], [Nothing yet], [The spent token, job, employer, and day, with no identity],
     [3\. Check it], [Nothing], [After uploading the code column: "Top choice: eligible Bellini student or recent graduate (enrollment checked by USF)"], [That the code was used],
-    [4\. Report], [Sees each employer's review rate and median response time], [Uploads a short outcome report every two weeks], [Counts of reviews, responses, and interviews],
+    [4\. Report], [Sees each employer's review rate and median response time], [Uploads a short outcome report every week], [Counts of reviews, responses, and interviews],
     [5\. Refund if needed], [Enters a voided code from a job that closed unreviewed and receives a replacement], [Nothing], [That the code was refunded],
   ),
 )
@@ -145,7 +145,7 @@ An outsider using a signal produces a mismatch between tag and application, whic
 A Bellini student who is not job hunting, though, can pass signals to another Bellini student with no mismatch at all.
 That makes the mismatch rate a lower bound, and an anonymous exit survey asks about transfers.
 
-If mismatch reports pass 2% of redeemed signals in a month, the pilot switches to account-bound signals, which the student attaches by signing in and which are tied to the email on the application.
+If mismatch reports pass 2% of redeemed signals in a month, and number at least 10, the pilot switches to account-bound signals, which the student attaches by signing in and which are tied to the email on the application.
 That stops most transfers, but it tells Signal where each student signaled, which is the record we designed the tokens to avoid.
 The switch is built in month 3 and tested in month 4.
 The consent form and IRB protocol describe both modes from the start, so a switch needs notice, not new consent, and results are reported by mode.
@@ -169,14 +169,16 @@ With an April 2027 start, the live pilot runs from early August to mid-September
 Employers sign a one-page participation agreement.
 It lets them review signaled applications first, but it bars them from rejecting, filtering out, or skipping an application because it lacks a signal, and at onboarding they confirm that no hiring-system rule screens on the code.
 They also agree to list only open jobs.
-Every two weeks each employer uploads a spreadsheet of codes, dates, and counts, with no applicant names.
+Every week of the live pilot each employer uploads a spreadsheet of codes, dates, and counts, with no applicant names.
 For each code the spreadsheet shows whether a person reviewed the application, whether the applicant matches the tag, the first response date, and any interview, plus totals for unsignaled applications.
 At onboarding, before any student holds a signal, the employer supplies its review rate for similar jobs. One without records counts its applications and reviews during month 4 instead, and an employer with neither does not go live.
-The portal pre-fills each report, which keeps the work under an hour by our estimate.
+The portal pre-fills each report, which keeps the work under an hour a week by our estimate.
 An optional pledge to answer signaled applications within 10 business days earns a badge students can see.
 
-In return, Signal publishes each employer's review rate and median response time monthly, so students can see which employers act on signals.
-An employer is paused if it misses two reports in a row, if it reviews fewer than half of its signaled applications for two cycles in a row, or if its unsignaled review rate falls more than five points below its pre-pilot rate.
+In return, Signal publishes each employer's review rate and median response time every week, so students can see which employers act on signals.
+An employer is paused if it misses two reports in a row, if it reviews fewer than half of its signaled applications for two reports in a row (counting at least 10), or if its unsignaled review rate falls more than five points below its pre-pilot rate (counting at least 100).
+An application counts once it is a week old, so employers have time to read it.
+These counts are too small for statistical tests; they are tripwires, and a pause ends when the employer fixes the problem.
 Pausing is the only penalty.
 If a job closes unreviewed, the student enters the voided code in the app and gets a replacement; no identity link is needed, since holding the code is the proof.
 Onboarding also warns students that revealing a top choice could weaken their bargaining position at the offer stage.
@@ -214,10 +216,10 @@ We judge the pilot on 10 measures, each with a target and a failure threshold (s
     [Review rate, signaled versus unsignaled applications at the same employers (descriptive)], [Reported every cycle], [No difference: signals did not change employer behavior],
     [Median days to first response on signaled applications], [Under 7], [Over 14],
     [Eligible people who try and cannot get verified (issuer and manual-path logs)], [Under 5%], [Over 10% for any group of 30 or more (review trigger)],
-    [Transfer mismatch reports (a lower bound)], [Under 1% of redeemed signals], [Over 2% in a month],
+    [Transfer mismatch reports (a lower bound)], [Under 1% of redeemed signals], [Over 2% in a month, with at least 10 reports],
     [Signals going to the 3 most-signaled employers], [Under 50%], [Over 75%],
     [Gap in signal use, first-generation versus other students (self-reported)], [Under 10 points], [Over 15 points with 30 or more respondents (review trigger)],
-    [Review rate for unsignaled applications versus the employer's pre-pilot rate], [No drop], [Drop of more than 5 points],
+    [Review rate for unsignaled applications versus the employer's pre-pilot rate], [No drop], [Drop of more than 5 points, counting at least 100 applications],
     [Employer outcome reports filed on time], [Over 90%], [Under 75%],
     [Simulation security tests: invented accounts, duplicate token requests, reused tokens and codes], [All rejected], [Any accepted],
   ),
