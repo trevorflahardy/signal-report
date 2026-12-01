@@ -27,8 +27,8 @@ Why would one of them join?
 We use the regulation, reputation, and revenue frame from class (Chagal-Feferkorn, "Class 2") to answer.
 On regulation, Signal supplies notice language for jobs under state AI laws; on reputation, it gives the employer an accurate claim to make; on revenue, it may help recruiters reach interested applicants sooner, which we ask about in the recruiter interviews.
 Because signals in an interview auction helped less desirable firms most (Laschever and Weinstein 5), mid-size employers may have the most to gain if that result carries over, and the Tampa Bay Partnership, whose UpSkill Tampa Bay pilot promoted skills-based hiring, is one channel to them ("Workforce").
-Joining costs an employer reporting time.
-The portal pre-fills each report, and we estimate the work at under an hour a report.
+Joining costs an employer reporting time and some extra reading.
+The portal pre-fills each report, and we aim to keep the work under an hour a report.
 
 On the government side, CareerSource Tampa Bay, the regional workforce board, serves job seekers and employers in Hillsborough and Pinellas counties (_CareerSource Tampa Bay_).
 It announced that its Brandon-area center would close on 28 August 2026, leaving six centers (Dawson), which limits in-person capacity for phase 2.
@@ -76,7 +76,7 @@ It does not shrink the pile, because employers agree not to skip applications wi
 Both effects are expectations; the recruiter interviews and the exit survey ask about them.
 
 There are costs on the other side of the ledger.
-Part of the cost shifts to employers as reporting time, which the pre-filled reports keep small.
+Part of the cost shifts to employers as extra reading and as reporting time, which the pre-filled reports keep small.
 A project under budget pressure could also start selling extra signals, as LinkedIn does through Premium (Hutchinson).
 Signal's charter keeps it free to applicants, and any employer fee buys no visibility or data.
 Some of what is at stake does not have a price at all.
