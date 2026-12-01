@@ -170,6 +170,12 @@ With an April 2027 start, the live pilot runs from early August to mid-September
 Employers sign a one-page participation agreement.
 It lets them review signaled applications first, but it bars them from rejecting, filtering out, or skipping an application because it lacks a signal, and at onboarding they confirm that no hiring-system rule screens on the code.
 They also agree to list only open jobs.
+
+What a signal buys is an earlier read and a better chance of one, on top of the employer's usual reading.
+It does not buy the recruiter a smaller pile.
+About 750 signals across 12 employers is roughly 60 each, or 10 a week over six weeks, and the agreement asks employers to read those without reading fewer of the rest.
+A missing signal is never a reason for rejection, but an application without one can lose its place in line, and we would rather say so than imply that signals cost no one anything.
+
 Every week of the live pilot each employer uploads a spreadsheet of codes, dates, and counts, with no applicant names.
 For each code the spreadsheet shows whether a person reviewed the application, whether the applicant matches the tag, the first response date, and any interview, plus totals for unsignaled applications.
 At onboarding, before any student holds a signal, the employer supplies its review rate for similar jobs. One without records counts its applications and reviews during month 4 instead, and an employer with neither does not go live.
