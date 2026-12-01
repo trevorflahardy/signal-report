@@ -101,7 +101,7 @@ The three backend engineers build the issuer and redemption service in month 2, 
 Cryptography protects students from employers and outsiders.
 Protection from Signal's own operator is a different matter; it rests on design and policy, because USF runs both services.
 The Privacy Pass architecture warns that in this setup, unlinkability requires that issuance and redemption "be separated over time" (Davidson et al., sec. 4.1).
-To keep them apart, the app collects all three tokens at the month's first sign-in, and the redemption service keeps no internet (IP) addresses and only day-level dates.
+To keep them apart, the app collects all three tokens at the month's first sign-in, they can be spent from the next day on, and the redemption service keeps no internet (IP) addresses and only day-level dates.
 The two services also use separate databases and service accounts.
 Each month's public key is published so every app can confirm it got the same key, and the third-party privacy audit checks all of this.
 As a result, in its normal, anonymous mode Signal keeps no record linking a student to where they signaled.
