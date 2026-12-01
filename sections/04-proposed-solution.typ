@@ -205,10 +205,10 @@ Onboarding also warns students that revealing a top choice could weaken their ba
 
 === Hardest Problems and Backup Plans
 
-Eight problems could stop the pilot, and each has a backup.
-The first three are approvals and sign-ups we do not control.
+Nine problems could stop the pilot, and each has a backup.
+The first four are approvals and sign-ups we do not control.
 No live pilot starts without IRB approval.
-If USF IT has not approved single sign-on and the data release, or the registrar the FERPA route, by month 2, we run the simulation plus, if the IRB allows it, a usability study instead, and the same fallback applies if fewer than eight employers on two hiring systems sign by month 3.
+If USF IT has not approved single sign-on and the data release, or the registrar the student-records (FERPA) route, or if counsel has not signed off on the FCRA position (see Legal Compliance for both), by month 2, we run the simulation plus, if the IRB allows it, a usability study instead, and the same fallback applies if fewer than eight employers on two hiring systems sign by month 3.
 The next four are about behavior once the pilot is live.
 We pause employers who ignore signals, and if fewer than half of signaled applications are reviewed pilot-wide, we redesign the employer side.
 The manual path opens on the first day in case verification fails some group.
