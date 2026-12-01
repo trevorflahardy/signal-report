@@ -72,7 +72,7 @@ In class, Dr. Chagal-Feferkorn asked whether complying with the law is enough (C
 For Signal it is not.
 Signal could satisfy every law in table 4 and still disadvantage first-generation students or people outside the university, so it adds coaching, review triggers, and published audits that no law requires.
 We also learned in class that every line of code "encodes decisions about what users can and cannot do" (Chagal-Feferkorn, "Class 2").
-Where Signal's own code runs, we write the safeguards into it: the portal never displays "unsignaled," and the issuer never issues a fourth signal.
+Where Signal's own code runs, we write the safeguards into it: the portal never displays "unsignaled," and the issuer never issues a fourth signal in a month (a refund only restores one already spent on a job that closed unreviewed).
 Inside employers' hiring software, which Signal does not control, we rely on the agreement and a review-rate check.
 We do not count recruiter review as a safeguard.
 A human in the loop shifts responsibility to the person who understands the system least (Chagal-Feferkorn, "Class 8"), and we did not want our safety case to rest on that person.
