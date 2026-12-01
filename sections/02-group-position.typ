@@ -62,11 +62,10 @@ Detectors like these can wrongly flag writing by non-native English speakers, an
 So leaving authorship unchecked is an accessibility decision as much as a technical one.
 Onboarding tells students that Signal does not check how an application was written and that each employer sets its own rules on AI use.
 
-The same reasoning settles several smaller questions.
-A missing signal is not a negative mark, and the portal never labels an application as unsignaled.
+Several smaller rules follow from our position that a signal belongs to the applicant and is never a penalty.
+A missing signal is never a reason to reject an application, and the portal never labels one as unsignaled. An employer may read signaled applications first, though, so going without a signal can cost a place in line.
 We tell students that unused signals expire at the end of each month, which makes saving them pointless, but Signal never spends a signal on anyone's behalf.
 A signal spent by an AI agent counts if the student allowed it; only the student's login collects the month's three, which caps an agent at three, though Signal cannot tell who chose the job.
-If a later version bought face matching from a vendor and that tool turned out to be biased, the bias would be ours, because we would still answer for a tool we chose.
 And Signal stays free for applicants.
 
 In class, Dr. Chagal-Feferkorn asked whether complying with the law is enough (Chagal-Feferkorn, "Class 5").
@@ -77,3 +76,4 @@ Where Signal's own code runs, we write the safeguards into it: the portal never 
 Inside employers' hiring software, which Signal does not control, we rely on the agreement and a review-rate check.
 We do not count recruiter review as a safeguard.
 A human in the loop shifts responsibility to the person who understands the system least (Chagal-Feferkorn, "Class 8"), and we did not want our safety case to rest on that person.
+Nor can we pass responsibility to a vendor: if a later version bought face matching and that tool turned out to be biased, the bias would be ours, because we would still answer for a tool we chose.
