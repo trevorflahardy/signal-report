@@ -128,7 +128,7 @@ In table 2 we answer the four exposure questions from class (who sees the inform
     [Graduate account], [A keyed hash of the USF ID, the graduation date, and a phone number or personal email for one-time sign-in codes], [Career Services and the issuer, only to confirm eligibility], [Eligibility ends 12 months after graduation; records follow the retention schedule],
     [Redemption service], [Spent tokens for the month; job, employer, day, and code status; a hash of each code's receipt; no identity or IP address], [Signal operators; each employer sees only its own codes], [Spent tokens deleted when the month's key expires, if the retention schedule allows; the rest kept for the pilot report],
     [Verification logs], [Failed sign-ins and manual-path requests, with the reason; contact details only with consent], [Career Services and the evaluation researcher], [USF's records retention schedule],
-    [Account-bound records (only after a switch)], [The student's account, application email, job, and day], [Signal operators, to block transfers], [USF's records retention schedule],
+    [Account-bound records (only after a switch)], [The student's account, application email, job, and day], [Signal operators and, for its own jobs, the employer, to catch transfers], [USF's records retention schedule],
     [Employer outcome reports], [Codes, dates, counts, and yes or no answers; no names], [Signal operators; the published rates are public], [Kept for the pilot report, as the retention schedule allows],
     [Employer portal tag], ["Top choice: eligible Bellini student or recent graduate (status checked by USF)"], [The employer, for that one job], [Used only for that hire under the participation agreement],
     [Survey and incentive records], [Voluntary survey answers, including demographics; names for incentive payments], [The evaluation researcher; never linked to tokens], [As the IRB protocol and the retention schedule set],
@@ -150,7 +150,9 @@ A Bellini student who is not job hunting, though, can pass signals to another Be
 That makes the mismatch rate a lower bound, and an anonymous exit survey asks about transfers.
 
 If mismatch reports pass 2% of redeemed signals in a month, and number at least 10, the pilot switches to account-bound signals, which the student attaches by signing in and which are tied to the email on the application.
-That stops most transfers, but it tells Signal where each student signaled, which is the record we designed the tokens to avoid.
+In that mode the portal shows the recruiter the email the signal is bound to, and a code on an application from a different email is marked and voided.
+Signals are collected monthly, so a switch in August would take effect with September's signals, and one in September would only shape the next pilot.
+Account-bound mode exposes most transfers, but it tells Signal where each student signaled, which is the record we designed the tokens to avoid.
 The switch is built in month 3 and tested in month 4.
 The consent form and IRB protocol describe both modes from the start, so a switch needs notice, not new consent, and results are reported by mode.
 Students hear about a switch before it happens, it covers only signals collected after it, and anyone who does not want to be linked can stop using Signal and keep applying as usual.
@@ -247,7 +249,7 @@ We judge the pilot on 11 measures, each with a target and a failure threshold (s
 
 Before real students use Signal, a month-4 simulation runs 10,000 virtual applicants and 100 virtual employers through it, with bot swarms, shared accounts, and reused and transferred codes.
 With a test login in place of USF's, it tests Signal's own limits, single-use tokens and codes, load, and whether an insider with server logs could link sign-ins to signals.
-It can show that anonymous mode accepts a transferred code and that account-bound mode blocks one, but it cannot test USF's login, real employer behavior, or how often students will transfer signals.
+It can show that anonymous mode accepts a transferred code and that account-bound mode exposes one, but it cannot test USF's login, real employer behavior, or how often students will transfer signals.
 
 The number a funder most wants is interview lift, and six months cannot deliver it.
 Interview lift is a hypothesis, not a six-month result.
