@@ -157,7 +157,7 @@ We accept that because unlinkable tokens let Signal keep no record linking stude
 The second is inclusion.
 V1 excludes everyone without a USF account.
 Principle 1.4 warns that "failure to design for inclusiveness and accessibility may constitute unfair discrimination," and Principle 3.7 asks for "policies for fair system access, including for those who may have been excluded" ("ACM Code").
-A small, non-biometric pilot is what 10 graduates can build and test responsibly in six months, and the alternative that reaches everyone, an ID and selfie check, would exclude a different group.
+A small, non-biometric pilot is what 10 graduates can build and test responsibly in six months, and the alternative that reaches more people, an ID and selfie check, would exclude a different group.
 We name the groups the pilot leaves out and extend eligibility in phase 2.
 
 The third and fourth are about data.
