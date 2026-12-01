@@ -51,7 +51,7 @@ Neither budget includes V2, which would add per-check fees from \$0.33 ("Pricing
 
 === Timeline
 
-The six months run from an April 2027 start, and each month ends in a go or no-go gate (table 8).
+The six months run from an April 2027 start, and each month has a go or no-go gate (table 8).
 The live pilot runs from the start of month 5 (August) to a data cutoff in the middle of month 6.
 Analysis, the final report, and the handoff use the rest of month 6.
 
@@ -76,7 +76,7 @@ Without IRB approval and at least eight employers on two hiring systems by month
 
 A funder gets something usable even in that case.
 If the live pilot cannot run, the grant still produces audited, open-source software (the token issuer, student app, and employer portal) and a participation agreement and legal analysis reviewed by counsel.
-It also produces the audit reports, the simulation results, and either live pilot results or, if the IRB allows it, a usability study.
+It also produces the audit reports, the simulation results, and, if the IRB allows it, a usability study.
 The software, the legal analysis, and the simulation do not wait on USF's login, the registrar, or the IRB; the live pilot needs all three and the usability study needs the IRB, so we will ask each office for a letter of support before the grant starts.
 
 === Continuing Support
