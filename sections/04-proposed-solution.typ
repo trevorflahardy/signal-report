@@ -32,7 +32,7 @@ A recruiter uploads the code column to the employer portal, which shows "Top cho
     [2\. Attach one], [Picks the job in the app and enters the one-time code in the "Signal code" question or the application email], [Nothing yet], [The spent token, job, employer, and day, with no identity],
     [3\. Check it], [Nothing], [After uploading the code column: "Top choice: eligible Bellini student or recent graduate (enrollment checked by USF)"], [That the code was used],
     [4\. Report], [Sees each employer's review rate and median response time], [Uploads a short outcome report every week], [Counts of reviews, responses, and interviews],
-    [5\. Refund if needed], [Enters a voided code from a job that closed unreviewed and receives a replacement], [Nothing], [That the code was refunded],
+    [5\. Refund if needed], [For a job that closed unreviewed, the app trades its receipt for one new code at another job], [Nothing], [That the code was voided and replaced],
   ),
 )
 
@@ -107,8 +107,9 @@ Each month's public key is published so every app can confirm it got the same ke
 As a result, Signal keeps no record linking a student to where they signaled.
 
 The issuer keeps each USF ID only as a keyed hash, a one-way scramble whose key is stored apart from the database, and counts tokens against it across both sign-in routes to hold each person to three a month.
-The redemption service records each spent token until that month's key expires and rejects reuse, which means one token yields one code.
+The redemption service records each spent token until that month's key expires and rejects reuse, which means one token yields one live code at a time.
 Codes are single-use, bound to one job, checked only against the employer's own jobs, and limited in failed attempts.
+When the app makes a code it also keeps a private receipt for refunds, and the redemption service stores only a hash of it.
 Key rotation is how unused signals expire.
 
 We should be exact about one word.
@@ -125,7 +126,7 @@ In table 2 we answer the four exposure questions from class (who sees the inform
     table.header([Part], [What it keeps], [Who sees it, in what context], [How long]),
     [Issuer], [A keyed hash of each USF ID and the count of tokens issued each month, with no times], [Signal operators inside USF, only to enforce three a month], [USF's records retention schedule, then deleted],
     [Graduate account], [A keyed hash of the USF ID, the graduation date, and a phone number or personal email for one-time sign-in codes], [Career Services and the issuer, only to confirm eligibility], [Eligibility ends 12 months after graduation; records follow the retention schedule],
-    [Redemption service], [Spent tokens for the month; job, employer, day, and code status; no identity or IP address], [Signal operators; each employer sees only its own codes], [Spent tokens deleted when the month's key expires; the rest kept for the pilot report],
+    [Redemption service], [Spent tokens for the month; job, employer, day, and code status; a hash of each code's receipt; no identity or IP address], [Signal operators; each employer sees only its own codes], [Spent tokens deleted when the month's key expires; the rest kept for the pilot report],
     [Employer portal tag], ["Top choice: eligible Bellini student or recent graduate (enrollment checked by USF)"], [The employer, for that one job], [Used only for that hire under the participation agreement],
     [Survey and incentive records], [Voluntary survey answers, including demographics; names for incentive payments], [The evaluation researcher; never linked to tokens], [As the IRB protocol and the retention schedule set],
     [Consent records], [Each student's signed consent], [Career Services and the IRB], [USF's records retention schedule],
@@ -180,7 +181,9 @@ An employer is paused if it misses two reports in a row, if it reviews fewer tha
 An application counts once it is a week old, so employers have time to read it.
 These counts are too small for statistical tests; they are tripwires, and a pause ends when the employer fixes the problem.
 Pausing is the only penalty.
-If a job closes unreviewed, the student enters the voided code in the app and gets a replacement; no identity link is needed, since holding the code is the proof.
+If a job closes unreviewed, its code is voided and the student's app trades its receipt for one new code at another job.
+No new token is issued and no identity link is needed, because only that app holds the receipt; the employer sees just the code.
+The trade ties the two jobs to each other in Signal's records, but not to a person.
 Onboarding also warns students that revealing a top choice could weaken their bargaining position at the offer stage.
 
 === Hardest Problems and Backup Plans
