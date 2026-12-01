@@ -199,8 +199,8 @@
         stroke: (x, y) => (bottom: 0.4pt + luma(200)),
         inset: (x: 3pt, y: 3pt), fill: none,
         text(fill: ui-muted)[Code], text(fill: ui-muted)[Tag shown to the employer], text(fill: ui-muted)[Status],
-        text(font: ("DejaVu Sans Mono",))[K7Q4M2XP9D], [Top choice: eligible Bellini student or recent graduate (enrollment checked by USF)], [Marked used],
-        text(font: ("DejaVu Sans Mono",))[R2WD8HL5TN], [Top choice: eligible Bellini student or recent graduate (enrollment checked by USF)], [Marked used],
+        text(font: ("DejaVu Sans Mono",))[K7Q4M2XP9D], [Top choice: eligible Bellini student or recent graduate (status checked by USF)], [Marked used],
+        text(font: ("DejaVu Sans Mono",))[R2WD8HL5TN], [Top choice: eligible Bellini student or recent graduate (status checked by USF)], [Marked used],
         text(font: ("DejaVu Sans Mono",))[M9TC3FZ6QB], text(fill: ui-muted)[Not a valid code for this job], [Rejected],
       )
       #v(3pt)
