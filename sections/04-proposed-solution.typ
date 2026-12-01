@@ -177,12 +177,12 @@ The tCAP program, "developed with industry partners" (Maready), is our channel t
 With an April 2027 start, the live pilot runs from early August to mid-September 2027, after the Colorado and California rules take effect (see table 4).
 
 Employers sign a one-page participation agreement.
-It lets them review signaled applications first, but it bars them from rejecting, filtering out, or skipping an application because it lacks a signal, and at onboarding they confirm that no hiring-system rule screens on the code.
+It lets them review signaled applications first, but it bars them from rejecting, filtering out, scoring down, or skipping an application because it lacks a signal, and at onboarding they confirm that no hiring-system rule screens on the code.
 They also agree to list only open jobs.
 
 What a signal buys is an earlier read and a better chance of one, on top of the employer's usual reading.
 It does not buy the recruiter a smaller pile.
-About 750 signals across 12 employers is roughly 60 each, or 10 a week over six weeks, and the agreement expects employers to read those without reading fewer of the rest.
+About 750 signals across 12 employers is roughly 60 each, or 10 a week over six weeks, and an employer that reads fewer than half of them, or fewer of the rest than before, is paused under the rules below.
 A missing signal is never a reason for rejection, but an application without one can lose its place in line, and we would rather say so than imply that signals cost no one anything.
 
 Every week of the live pilot each employer uploads a spreadsheet of codes, dates, counts, and yes or no answers, with no applicant names.
