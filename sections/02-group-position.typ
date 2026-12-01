@@ -25,7 +25,7 @@ We chose to do one narrow thing and be clear about the rest.
 The design forced us through five conflicts, and none of them resolved cleanly.
 The first is information against privacy: employers want to know more about applicants, and applicants want to be known less. We handle it with anonymous tokens on the technical side and a consent screen on the legal side (Chagal-Feferkorn, "Class 9").
 The second is equality against expression, because giving everyone identical signals keeps a person from showing how much more they want one job than another.
-The third is security against access: stronger identity checks would stop more fraud, but they would also shut out more real people.
+The third is security against access: stronger identity checks would stop more invented and duplicate accounts, but they would also shut out more real people.
 The fourth is privacy against enforcement, since tokens that cannot be traced to a student also cannot be stopped from changing hands.
 The fifth is accountability against adoption; every duty we put on employers makes them less willing to join.
 
@@ -37,7 +37,7 @@ We added two tests from outside the lecture.
 Rawls asks whether an arrangement works to the benefit of the least advantaged (42-43), and the capabilities approach asks, "What is each person able to do and to be?" (Nussbaum 18).
 
 The frameworks do not always agree, and this is where we had to make a choice instead of a list.
-A utilitarian count favors V2, the government ID plus a selfie check, over our design, V1, which relies on the university login.
+A utilitarian count favors V2, the government ID plus a selfie check, over our design, V1, which relies on the university's own checks.
 V2 reaches more people and makes invented and duplicate accounts harder across that wider group, though it would not stop stolen-identity schemes, and its privacy and exclusion costs fall on a minority.
 The same count favors letting applicants bid more on the jobs they want most, since larger bids tell employers more.
 But bidding conflicts with equal standing, and a face scan as the price of entry conflicts with privacy, so we rank the frameworks.
@@ -52,7 +52,7 @@ Computing students in Bellini College at the University of South Florida (USF) a
 We start with them because the university login, Career Services, and an Institutional Review Board (IRB), which approves research with people, are all at USF, and that is where we can test the mechanism safely.
 V2 would reach more of the people the pilot leaves out, and we give that up knowingly.
 Inside the pilot, the first-generation coaching meets part of the duty, and it is met in full only if phase 2 takes Signal beyond Bellini. Even then, the order (the rest of USF, then CareerSource Tampa Bay, the regional workforce board) follows what we can build and fund, and not the duty alone.
-Under the capabilities approach, a check that blocks a real person shrinks what that person can do, which is why verification failures trigger a review.
+Under the capabilities approach, a check that blocks a real person shrinks what that person can do, which is why verification failures trigger action (table 6).
 
 Signal checks one thing: that a real, unique, eligible person received the signal.
 It does not check who wrote the application, and it does not test skill.
@@ -62,7 +62,7 @@ Detectors like these can wrongly flag writing by non-native English speakers, an
 So leaving authorship unchecked is an accessibility decision as much as a technical one.
 Onboarding tells students that Signal does not check how an application was written and that each employer sets its own rules on AI use.
 
-Several smaller rules follow from our position that a signal belongs to the applicant and is never a penalty.
+Several smaller rules follow from our position that showing interest is the applicant's choice.
 A missing signal is never a reason to reject an application, and the portal never labels one as unsignaled. An employer may read signaled applications first, though, so going without a signal can cost a place in line.
 We tell students that unused signals expire at the end of each month, which makes saving them pointless, but Signal never spends a signal on anyone's behalf.
 A signal spent by an AI agent counts if the student allowed it; only the student's login collects the month's three, which caps an agent at three, though Signal cannot tell who chose the job.
