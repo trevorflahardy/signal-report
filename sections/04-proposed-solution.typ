@@ -5,7 +5,7 @@
 == Description
 
 USF operates Signal.
-The grant goes to USF with a Bellini College faculty member as principal investigator, and the 10 graduates build and run Signal as a USF project until Career Services takes ownership after the grant.
+The grant goes to USF with a Bellini College faculty member as principal investigator, and the 10 graduates build and run Signal as a USF project; we plan for Career Services to take it over after the grant, if it agrees (see Continuing Support).
 Signal has three parts: an issuer that gives each eligible person three signals a month, a redemption service that turns a signal into a one-time code for one job, and an employer portal that checks codes.
 
 === How Signal Works
