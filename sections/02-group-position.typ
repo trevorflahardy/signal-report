@@ -30,7 +30,7 @@ The fourth is privacy against enforcement, since tokens that cannot be traced to
 The fifth is accountability against adoption; every duty we put on employers makes them less willing to join.
 
 We tested the design against the three ethical approaches taught in class (Chagal-Feferkorn, "Class 3").
-A utilitarian reading favors Signal because it cuts wasted effort on both sides of hiring.
+A utilitarian reading favors Signal because it helps recruiters find interested applicants sooner and lets applicants show where their interest lies.
 A deontological reading supports its equal treatment and consent: everyone eligible gets the same three signals, nobody surrenders a face scan, and only the student decides where a signal goes.
 Virtue ethics asks applicants to be honest about where they most want to work, and we owe the same honesty about what Signal cannot do.
 We added two tests from outside the lecture.
