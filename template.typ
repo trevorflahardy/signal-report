@@ -204,7 +204,7 @@
         text(font: ("DejaVu Sans Mono",))[M9TC3FZ6QB], text(fill: ui-muted)[Not a valid code for this job], [Rejected],
       )
       #v(3pt)
-      #text(weight: "bold")[Outcome report] #h(1fr) #text(fill: ui-muted)[due every two weeks]
+      #text(weight: "bold")[Outcome report] #h(1fr) #text(fill: ui-muted)[due every week]
       #v(1pt)
       #text(size: 6.8pt)[Pre-filled from checked codes. For each code: reviewed by a person (yes or no), applicant matches tag (yes or no), first response date, interview (yes or no). Totals for unsignaled applications. Codes, dates, and counts only, never names.]
       #v(2pt)
