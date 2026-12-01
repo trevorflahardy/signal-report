@@ -308,7 +308,7 @@ The _Mobley_ court dismissed this theory against a software vendor ("California 
 Signal refers, selects, and ranks no one, and every eligible student carries the same tag.
 Both facts lower the risk, though some remains.
 
-Eligibility rests on enrollment and graduation, not age, and the tag shows no graduation date.
+Apart from the 18-or-older research minimum, which students confirm on the consent screen, eligibility rests on enrollment and graduation, not age, and the tag shows no graduation date.
 But enrollment correlates with age, and an employer that favors tagged applicants could therefore favor younger people.
 The agreement bars using tags as a proxy for age, and the CareerSource stage of phase 2 would bring in job seekers who are not students.
 In the Eleventh Circuit, which covers Florida, applicants cannot bring age disparate-impact claims under the ADEA (_Villarreal_), though a California court allowed them in 2026 (_Mobley_).
