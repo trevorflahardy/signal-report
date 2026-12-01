@@ -44,6 +44,7 @@ In that case we pay the 10 graduates as half-time fellows.
 At 20 hours a week for 26 weeks and \$15.00 an hour, that is \$78,000, plus roughly \$8,000 in payroll taxes.
 The remaining \$14,000 covers a smaller security review (\$5,000), legal review (\$4,000), hosting (\$2,000), incentives (\$2,000), and contingency (\$1,000).
 The accessibility audit, evaluation review, and coaching move to in-kind USF support, and 5,200 fellow hours suffice because the scope cuts removed live integrations and biometrics.
+The privacy audit, graduate verification, and employer recruitment also move to in-kind support, the advisory board serves unpaid, and insurance depends on USF's own coverage.
 The month-2 legal gate then relies on USF's own counsel.
 Without that, or without a waiver of indirect costs, the fallback shrinks to the simulation and usability study.
 Neither budget includes V2, which would add per-check fees from \$0.33 ("Pricing") to \$1.89 ("Self-Serve Plans").
