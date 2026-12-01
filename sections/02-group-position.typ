@@ -11,6 +11,12 @@ They should not have to give up privacy, hand over biometrics, pay, or be judged
 Employers still make every hiring decision.
 And preventing abuse is Signal's job, not the applicant's.
 
+Signal is our way to do that, and a short summary helps here because the Proposed Solution comes later.
+Each month an eligible student or recent graduate signs in, agrees on a consent screen that the university may confirm eligibility, and collects three signals, which are anonymous digital tokens.
+Spending one on an application tells that employer the job was one of at most three top choices that month.
+The design we chose, V1, checks eligibility through the university login. The main alternative, V2, is a government ID plus a selfie check.
+The pilot covers one college, and phase 2 is the expansion after it.
+
 Signal addresses the interest problem and nothing else.
 It is not a fraud screen; it does not stop stolen-identity schemes, and it tells employers nothing about ability.
 Employers judge both with their own checks.
