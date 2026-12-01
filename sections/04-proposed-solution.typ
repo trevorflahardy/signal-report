@@ -182,21 +182,21 @@ They also agree to list only open jobs.
 
 What a signal buys is an earlier read and a better chance of one, on top of the employer's usual reading.
 It does not buy the recruiter a smaller pile.
-About 750 signals across 12 employers is roughly 60 each, or 10 a week over six weeks, and the agreement asks employers to read those without reading fewer of the rest.
+About 750 signals across 12 employers is roughly 60 each, or 10 a week over six weeks, and the agreement expects employers to read those without reading fewer of the rest.
 A missing signal is never a reason for rejection, but an application without one can lose its place in line, and we would rather say so than imply that signals cost no one anything.
 
 Every week of the live pilot each employer uploads a spreadsheet of codes, dates, counts, and yes or no answers, with no applicant names.
 It lists every code made for that employer's jobs, and a code still unchecked after a week counts as unreviewed, so ignoring signals shows up as a low rate.
-Some codes may be made and never sent, which makes the rate a little low; that is one reason the pause rule is set at half.
+Some codes may be made and never sent, which lowers the rate, so the pause rule's bar of half should be read with that in mind.
 For each code the spreadsheet shows whether a person reviewed the application, whether the applicant matches the tag, the first response date, and any interview, plus totals and median days to first response for unsignaled applications and a note of which jobs have closed.
 At onboarding, before any student holds a signal, the employer supplies its review rate for similar jobs. One without records counts its applications and reviews during month 4 instead, and an employer with neither does not go live.
-The portal pre-fills each report, which keeps the work under an hour a week by our estimate.
+The portal pre-fills each report, and we aim to keep the work under an hour a report.
 An optional pledge to answer signaled applications within 10 business days earns a badge students can see.
 
 In return, Signal publishes each employer's review rate and median response time every week, so students can see which employers act on signals.
 An employer is paused if it misses two reports in a row, if it reviews fewer than half of its signaled applications for two reports in a row (with at least 10 across the two), or if its unsignaled review rate falls more than five points below its pre-pilot rate (counting at least 100).
 An application counts once it is a week old, so employers have time to read it.
-These counts are too small for statistical tests; they are tripwires, and a pause ends when the employer fixes the problem.
+We do not treat these counts as statistical tests; they are tripwires, and a pause ends when the employer fixes the problem.
 Pausing is the only penalty.
 If a job closes unreviewed, or its employer is paused before reviewing it, the code is voided and the student's app trades its receipt for one new code at another job.
 No new token is issued and no identity link is needed, because only that app holds the receipt; the employer sees just the code.
@@ -217,7 +217,7 @@ Transfers past the 2% trigger switch the pilot to account-bound signals.
 The last problem is money: funding ends with the grant, and Continuing Support sets out the plan for after it.
 
 Two points from the risk-analysis lecture shaped this list (Chagal-Feferkorn, "Class 21").
-A risk estimate can go wrong by assuming perfect human behavior, so each backup is triggered by a missed approval or by a number we collect, and not by someone deciding to speak up. Some of those numbers come from employers, which is why the report asks about every code and why a missed report is itself a trigger.
+A risk estimate can go wrong by assuming perfect human behavior, so each backup is triggered by a missed approval or by a number we collect, and not by someone deciding to speak up. Some of those numbers come from employers, so the report asks about every code, and a missed report is itself a trigger.
 And failures that share a cause do not happen one at a time.
 The login, the registrar, Career Services, and the IRB are all USF, so a single slow quarter at the university could delay all four.
 That is why every approval request is filed in month 1 and why the simulation, the core of the fallback, needs none of them.
@@ -245,7 +245,7 @@ We judge the pilot on 11 measures, each with a target and a failure threshold (s
     [Simulation security tests: requests without a valid login, duplicate token requests, reused tokens and codes], [All rejected], [Any accepted],
   ),
 )
-#table-note[_Note_: Group comparisons apply only to groups with at least 30 survey respondents; smaller groups are reported as counts and reviewed by the advisory board, five outside members described under Relevant Ethical Codes. Signal use by group comes from the survey, because Signal does not link signals to people, and employer figures are self-reported but compared with the codes made for its jobs and the codes it checks in the portal. Nothing checks the unsignaled figures, which rest on the employer's word. The comparison of signaled with unsignaled applications uses only codes an employer checked, since codes that were never sent would bias it. Leaving out codes an employer ignored tilts it the other way, so the comparison counts in Signal's favor only if at least half of all codes made were also reviewed. The share of applications that carried a signal tests scarcity, since a share near 100% would mean a signal tells employers little about which jobs a student wants most; a student who finds only a few suitable jobs among 12 employers will score high for that reason alone, so we read it next to total applications. Recruiter time comes from the recruiter interviews and applications sent per student from the exit survey; both are reported without a threshold. Thresholds are tripwires for action, not statistical tests.]
+#table-note[_Note_: Group comparisons apply only to groups with at least 30 survey respondents; smaller groups are reported as counts and reviewed by the advisory board, five members described under Relevant Ethical Codes. Signal use by group comes from the survey, because Signal does not link signals to people, and employer figures are self-reported but compared with the codes made for its jobs and the codes it checks in the portal. Nothing checks the unsignaled figures, which rest on the employer's word. The comparison of signaled with unsignaled applications uses only codes an employer checked, since codes that were never sent would bias it. Leaving out codes an employer ignored tilts it the other way, so the comparison counts in Signal's favor only if at least half of all codes made were also reviewed. The share of applications that carried a signal tests scarcity, since a share near 100% would mean a signal tells employers little about which jobs a student wants most; a student who finds only a few suitable jobs among 12 employers will score high for that reason alone, so we read it next to total applications. Recruiter time comes from the recruiter interviews and applications sent per student from the exit survey; both are reported without a threshold. Thresholds are tripwires for action, not statistical tests.]
 
 Before real students use Signal, a month-4 simulation runs 10,000 virtual applicants and 100 virtual employers through it, with bot swarms, shared accounts, and reused and transferred codes.
 With a test login in place of USF's, it tests Signal's own limits, single-use tokens and codes, load, and whether an insider with server logs could link sign-ins to signals.
