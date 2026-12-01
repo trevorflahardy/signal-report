@@ -26,7 +26,7 @@ Professional and business services employ 284,800 people in the metro, and finan
 Why would one of them join?
 We use the regulation, reputation, and revenue frame from class (Chagal-Feferkorn, "Class 2") to answer.
 On regulation, Signal supplies notice language for jobs under state AI laws; on reputation, it gives the employer an accurate claim to make; on revenue, it may help recruiters reach interested applicants sooner, which we ask about in the recruiter interviews.
-Because signals help less desirable firms most (Laschever and Weinstein 5), mid-size employers have the most to gain, and the Tampa Bay Partnership, whose UpSkill Tampa Bay pilot promoted skills-based hiring, is one channel to them ("Workforce").
+Because signals in an interview auction helped less desirable firms most (Laschever and Weinstein 5), mid-size employers may have the most to gain if that result carries over, and the Tampa Bay Partnership, whose UpSkill Tampa Bay pilot promoted skills-based hiring, is one channel to them ("Workforce").
 Joining costs an employer reporting time.
 The portal pre-fills each report, and we estimate the work at under an hour a report.
 
