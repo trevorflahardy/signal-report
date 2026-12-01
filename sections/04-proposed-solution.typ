@@ -79,7 +79,7 @@ Signal differs from each of them in a specific way.
 Unlike Dream Job, it works on any hiring system and gives three signals a month instead of one.
 It is free, where Top Choice requires Premium.
 It asks for no selfie or ID, which Real Talent's CLEAR check uses.
-And it publishes employers' review rates and our own error rates by group, which a vendor has little reason to do.
+And it publishes employers' review rates and our own verification failure rates by group, which a vendor has little reason to do.
 
 === Technical Design, Privacy, and Security
 
@@ -258,13 +258,13 @@ Even then, students signal the jobs they fit best, so the comparison shows an as
 What six months can show is whether employers act on signals at all.
 If signaled applications are reviewed no more often than unsignaled ones at the same employers, we will report that signals did not change employer behavior and will not recommend continuing.
 
-Because overall accuracy can hide gaps between groups (Chagal-Feferkorn, "Class 12"), we report verification as two error rates: eligible people wrongly blocked, and ineligible sign-ups wrongly admitted.
+Because overall accuracy can hide gaps between groups (Chagal-Feferkorn, "Class 12"), we report verification in two directions: eligible people wrongly blocked, by group, and ineligible sign-ups wrongly admitted, as a test result without groups.
 We count people wrongly blocked at the issuer and in the manual-path log, and with consent, Career Services contacts students who fail.
-We count people wrongly admitted in the simulation, and Career Services rechecks graduate accounts against the registrar's record at the end.
+We test wrongful admission in the simulation, with its test login, and Career Services rechecks graduate accounts at the end to catch processing mistakes.
 An error in USF's own enrollment data would pass through the login unseen, and we cannot measure that.
-Group breakdowns come from the voluntary survey, and results for groups under 30 are directional.
+Group breakdowns come from the voluntary survey, which Career Services also offers to people who fail, and results for groups under 30 are directional.
 No single fairness measure fits every decision (Abu-Elyounes 2).
-We look for equal error rates in verification and measure the usage gap in signals, but we set no outcome quotas for employers.
+We look for equal failure rates in verification and measure the usage gap in signals, but we set no outcome quotas for employers.
 
 Next to each gap we report the impact ratio from class, one group's rate divided by the highest group's, where under four-fifths is the usual warning sign (Chagal-Feferkorn, "Class 11").
 Federal guidelines use that ratio as a rule of thumb (29 C.F.R. § 1607.4), though the Equal Employment Opportunity Commission (EEOC) listed them for rescission ("EEOC's Regulatory Agenda").
