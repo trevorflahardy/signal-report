@@ -102,7 +102,7 @@ That matters for people with a disability, whose employment-population ratio, th
 
 The societal risks are real, too.
 Signals could give insiders an advantage and leave first-generation students behind.
-Coaching that starts with first-generation students, together with monthly expiry, is meant to narrow that gap.
+Coaching that starts with first-generation students, together with monthly expiry, which leaves no reason to hold signals back, is meant to narrow that gap.
 Signals could also come to feel mandatory, so the portal never labels an application unsignaled.
 And a student who reveals a top choice could lose bargaining power at the offer stage, which onboarding warns about.
 Table 3 tracks the first-generation gap in signal use and any drop in the review rate for unsignaled applications.
@@ -164,7 +164,7 @@ The third and fourth are about data.
 The voluntary demographic surveys collect sensitive data that Principle 1.6 would have us avoid.
 We keep them, since without them no one can tell whether verification or signals work worse for some groups, as Principles 1.4 and 2.5 require, but they stay voluntary and separate from tokens.
 Employer outcome reports collect hiring data too.
-They are the only way to tell whether employers ignore signals, and they carry codes, dates, and counts only.
+They are the only way to tell whether employers ignore signals, and they carry codes, dates, counts, and yes or no answers only.
 
 The fifth is priority.
 Principle 1.1 gives priority to the less advantaged, while Signal gives everyone the same three signals.
