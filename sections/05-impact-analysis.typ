@@ -115,8 +115,8 @@ Signal is tested before launch, and a breach of personal information as Florida 
 
 Employers may also run their own AI tools on the signaled pool, which Signal cannot see.
 In a simulated audit, text embedding models used for resume screening favored White-associated names in 85.1% of cases (Wilson and Caliskan).
-A signal adds only a short code to the application, and the agreement bars filtering or scoring on it.
-We check compliance by tracking each employer's unsignaled review rate.
+A signal adds only a short code to the application, and the agreement bars filtering on it.
+We check for that by tracking each employer's unsignaled review rate; we cannot see how an employer's own tool scores an application.
 
 === Relevant Ethical Codes
 
