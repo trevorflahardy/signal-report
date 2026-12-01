@@ -306,7 +306,7 @@ Title VII treats as an employment agency anyone who regularly undertakes, with o
 Such an agency may not "classify or refer for employment" anyone on a protected basis (42 U.S.C. § 2000e-2(b)) or because of age (29 U.S.C. § 623(b)).
 The _Mobley_ court dismissed this theory against a software vendor ("California Federal Court Clears Path"), but a career office that recruits employers and coaches students looks more like an employment agency than a software vendor does.
 Signal refers, selects, and ranks no one, and every eligible student carries the same tag.
-Both facts lower the risk, though some remains.
+Both facts lower the risk, though some remains. Counsel decides this with the FCRA question, and if counsel finds that USF would be an employment agency, employer-facing tags pause in the same way.
 
 Apart from the 18-or-older research minimum, which students confirm on the consent screen, eligibility rests on enrollment and graduation, not age, and the tag shows no graduation date.
 But enrollment correlates with age, and an employer that favors tagged applicants could therefore favor younger people.
