@@ -126,7 +126,10 @@ In table 2 we answer the four exposure questions from class (who sees the inform
     table.header([Part], [What it keeps], [Who sees it, in what context], [How long]),
     [Issuer], [A keyed hash of each USF ID and the count of tokens issued each month, with no times], [Signal operators inside USF, only to enforce three a month], [USF's records retention schedule, then deleted],
     [Graduate account], [A keyed hash of the USF ID, the graduation date, and a phone number or personal email for one-time sign-in codes], [Career Services and the issuer, only to confirm eligibility], [Eligibility ends 12 months after graduation; records follow the retention schedule],
-    [Redemption service], [Spent tokens for the month; job, employer, day, and code status; a hash of each code's receipt; no identity or IP address], [Signal operators; each employer sees only its own codes], [Spent tokens deleted when the month's key expires; the rest kept for the pilot report],
+    [Redemption service], [Spent tokens for the month; job, employer, day, and code status; a hash of each code's receipt; no identity or IP address], [Signal operators; each employer sees only its own codes], [Spent tokens deleted when the month's key expires, if the retention schedule allows; the rest kept for the pilot report],
+    [Verification logs], [Failed sign-ins and manual-path requests, with the reason; contact details only with consent], [Career Services and the evaluation researcher], [USF's records retention schedule],
+    [Account-bound records (only after a switch)], [The student's account, application email, job, and day], [Signal operators, to block transfers], [USF's records retention schedule],
+    [Employer outcome reports], [Codes, dates, counts, and yes or no answers; no names], [Signal operators; the published rates are public], [Kept for the pilot report, as the retention schedule allows],
     [Employer portal tag], ["Top choice: eligible Bellini student or recent graduate (enrollment checked by USF)"], [The employer, for that one job], [Used only for that hire under the participation agreement],
     [Survey and incentive records], [Voluntary survey answers, including demographics; names for incentive payments], [The evaluation researcher; never linked to tokens], [As the IRB protocol and the retention schedule set],
     [Consent records], [Each student's signed consent], [Career Services and the IRB], [USF's records retention schedule],
@@ -134,7 +137,7 @@ In table 2 we answer the four exposure questions from class (who sees the inform
 )
 
 Signal collects no ID documents or biometrics.
-Identity-linked records are kept only as long as USF's records retention schedule requires and then deleted, and counsel confirms that schedule in month 1.
+Identity-linked records are kept only as long as USF's records retention schedule requires and then deleted, and counsel confirms that schedule, including whether it lets us delete spent tokens, by the month-2 gate.
 The app and portal aim to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA, above the 2.1 level the ADA web rule requires of USF (see table 4).
 Career Services offers a manual verification path for anyone who cannot complete the USF login.
 
