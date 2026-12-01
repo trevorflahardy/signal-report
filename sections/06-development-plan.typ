@@ -99,9 +99,9 @@ If coaching and the by-group reports cannot continue, Signal pauses instead of r
 Security patches follow library changes, the ongoing support duty Rachum-Twaig proposes (1171).
 
 What happens next depends on the results.
-Signal opens to all USF students in phase 2 if the pilot meets its table 3 targets for verification, the first-generation gap, signaled applications reviewed, the signaled-versus-unsignaled comparison, and the unsignaled review rate. A CareerSource route would need its own funding.
+Signal opens to all USF students in phase 2 if the pilot meets its table 3 targets for verification, the first-generation gap, signaled applications reviewed, the signaled-versus-unsignaled comparison, and the unsignaled review rate pooled across employers. A CareerSource route would need its own funding.
 A result between a target and its failure threshold goes to the advisory board, which recommends repeating the pilot, changing it, or stopping.
-If any of those five passes its failure threshold, phase 2 does not open, and we still publish the specification and results for any hiring platform to use. Failures on the other measures are reported and set off whatever action tables 3 and 6 name.
+If any of those five passes its failure threshold, phase 2 does not open, and we still publish the specification and results for any hiring platform to use. Failures on the other measures are reported and set off the action tables 3 and 6 name, if any.
 
 === Individual Written Response
 
