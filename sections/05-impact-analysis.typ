@@ -197,7 +197,7 @@ The register is also how we answer the ACM CARE questions from class, which walk
 We considered who is affected in the impact sections above, including the people the pilot leaves out.
 We analyzed which rights and which parts of the Code are in play in table 5.
 We reviewed the alternatives and their mitigations in Alternate Positions, where V2 and bidding lost.
-The last stage asks how the chosen alternative will be monitored, and table 6 is that answer: every row has a number and a point at which we stop.
+The last stage asks how the chosen alternative will be monitored, and table 6 is that answer: every row names what we watch, the point at which we act, and the action, which ranges from a second round of coaching to pausing Signal.
 
 The register follows the Responsible AI pillars from class as well (Chagal-Feferkorn, "Class 2").
 For the lifecycle pillar, monitoring runs from launch through handoff.
