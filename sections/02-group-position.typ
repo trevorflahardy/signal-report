@@ -31,7 +31,7 @@ The fifth is accountability against adoption; every duty we put on employers mak
 
 We tested the design against the three ethical approaches taught in class (Chagal-Feferkorn, "Class 3").
 A utilitarian reading favors Signal because it helps recruiters find interested applicants sooner and lets applicants show where their interest lies.
-A deontological reading supports its equal treatment and consent: everyone eligible gets the same three signals, nobody surrenders a face scan, and only the student decides where a signal goes.
+A deontological reading supports its equal treatment and consent: everyone eligible gets the same three signals, nobody surrenders a face scan, and Signal never decides where a signal goes.
 Virtue ethics asks applicants to be honest about where they most want to work, and we owe the same honesty about what Signal cannot do.
 We added two tests from outside the lecture.
 Rawls asks whether an arrangement works to the benefit of the least advantaged (42-43), and the capabilities approach asks, "What is each person able to do and to be?" (Nussbaum 18).
@@ -74,6 +74,6 @@ Signal could satisfy every law in table 4 and still disadvantage first-generatio
 We also learned in class that every line of code "encodes decisions about what users can and cannot do" (Chagal-Feferkorn, "Class 2").
 Where Signal's own code runs, we write the safeguards into it: the portal never displays "unsignaled," and the issuer never issues a fourth signal in a month (a refund only restores one already spent on a job that closed unreviewed).
 Inside employers' hiring software, which Signal does not control, we rely on the agreement and a review-rate check.
-We do not count recruiter review as a safeguard.
+We do not count recruiter review as a safeguard against unfair rejection. (Catching transfers does depend on recruiters' reports, which is why we call that count a lower bound.)
 A human in the loop shifts responsibility to the person who understands the system least (Chagal-Feferkorn, "Class 8"), and we did not want our safety case to rest on that person.
 Nor can we pass responsibility to a vendor: if a later version bought face matching and that tool turned out to be biased, the bias would be ours, because we would still answer for a tool we chose.
