@@ -22,7 +22,7 @@ Signal rests on published token standards and a login students already have, and
 We have not ruled out two risks: that signals favor students who are already ahead, and that employers ignore them.
 We did not design those risks away, because we could not.
 What we did was give each one a measurement and a failure threshold in table 3, and we will report the result either way.
-If Signal works, Bellini's entry-level applicants get a way to be noticed, and Tampa Bay gets a tested design to extend, without paying with money, privacy, or their own voice.
+If Signal works, Bellini's entry-level applicants get a way to be noticed without paying in money, privacy, or their own voice, and Tampa Bay gets a tested design to extend.
 If it does not, the funder still gets audited open-source software, a reviewed legal analysis, and evidence about why.
 
 #pagebreak(weak: true)
