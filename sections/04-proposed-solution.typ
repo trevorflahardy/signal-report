@@ -235,7 +235,7 @@ We judge the pilot on 11 measures, each with a target and a failure threshold (s
     [Signaled applications a person reviewed], [Over 75%], [Under 50%],
     [Review rate and median days to first response, signaled versus unsignaled applications at the same employers (descriptive)], [Reviewed at least 10 points more often, or answered at least 2 days sooner], [Under 5 points and no sooner: no evidence that signals changed employer behavior],
     [Median days to first response on signaled applications], [Under 7], [Over 14],
-    [Eligible people who try and cannot get verified (issuer and manual-path logs)], [Under 5%], [Over 10% for any group of 30 or more, or a gap over 5 points (pauses that route)],
+    [Eligible people who try and cannot get verified (issuer and manual-path logs; a lower bound)], [Under 5%], [Over 10% for any group of 30 or more, or a gap over 5 points (pauses that route)],
     [Transfer mismatch reports (a lower bound)], [Under 1% of redeemed signals], [Over 2% in a month, with at least 10 reports],
     [Signals going to the 3 most-signaled employers], [Under 50%], [Over 75%],
     [Share of a student's applications to participating employers that carried a signal (exit-survey median)], [Under 50%], [Over 80%: signals are not scarce, so phase 2 lowers the cap],
@@ -262,7 +262,7 @@ If signaled applications are neither reviewed at least five points more often no
 The same applies if fewer than half of all codes made were reviewed. A larger gap would still be an association, for the same reason.
 
 Because overall accuracy can hide gaps between groups (Chagal-Feferkorn, "Class 12"), we report verification in two directions: eligible people wrongly blocked, by group, and ineligible sign-ups wrongly admitted, as a test result without groups.
-We count people wrongly blocked at the issuer and in the manual-path log, and with consent, Career Services contacts students who fail.
+We count people wrongly blocked at the issuer and in the manual-path log, and with consent, Career Services contacts students who fail. A student who fails at USF's own login and never asks for help appears in neither, so the count is a lower bound.
 We test wrongful admission in the simulation, with its test login, and Career Services rechecks graduate accounts at the end to catch processing mistakes.
 An error in USF's own enrollment data would pass through the login unseen, and we cannot measure that.
 Group breakdowns come from the voluntary survey, which Career Services also offers to people who fail, and results for groups under 30 are directional.
