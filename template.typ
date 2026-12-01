@@ -206,7 +206,7 @@
       #v(3pt)
       #text(weight: "bold")[Outcome report] #h(1fr) #text(fill: ui-muted)[due every week]
       #v(1pt)
-      #text(size: 6.8pt)[Pre-filled from the codes made for your jobs. For each code: reviewed by a person (yes or no), applicant matches tag (yes or no), first response date, interview (yes or no). Totals for unsignaled applications. Codes, dates, and counts only, never names.]
+      #text(size: 6.8pt)[Pre-filled from the codes made for your jobs. For each code: reviewed by a person (yes or no), applicant matches tag (yes or no), first response date, interview (yes or no). Totals for unsignaled applications. Codes, dates, counts, and yes or no answers only, never names.]
       #v(2pt)
       #text(size: 6.8pt, fill: ui-muted)[Signal never labels an application as unsignaled. The participation agreement bars filtering out or skipping it.]
     ]
