@@ -20,7 +20,7 @@ The app then collects three signals, digital tokens that prove they are valid wi
 When applying to a participating employer, the student turns one signal into a 10-character code that works once and only for that job.
 Employers add an optional "Signal code" question, which hiring systems such as Greenhouse support as a custom question ("Add a Custom Application Question").
 Employers without an applicant tracking system, the software that receives and sorts applications, get the code in the application email.
-A recruiter uploads the code column to the employer portal, which shows "Top choice: eligible Bellini student or recent graduate (status checked by USF)" for each valid code and marks it used (see table 1 and figure 1).
+A recruiter uploads the code column to the employer portal, which shows "Top choice: eligible Bellini student or recent graduate (status checked by USF)" for each valid code, with the month it counts toward, and marks it used (see table 1 and figure 1).
 
 #figure(
   kind: table,
