@@ -210,7 +210,7 @@ If USF IT has not approved single sign-on and the data release, or the registrar
 The next four are about behavior once the pilot is live.
 We pause employers who ignore signals, and if fewer than half of signaled applications are reviewed pilot-wide, we redesign the employer side.
 The manual path opens on the first day in case verification fails some group.
-Students may hold back before fall classes, so outreach starts in month 4 and we report active users against 250.
+Students may hold back before fall classes, so outreach starts in month 4, we report active users against 250, and if fewer than 125 send a signal we report the pilot as a usability study.
 Transfers past the 2% trigger switch the pilot to account-bound signals.
 The last problem is money: funding ends with the grant, and Continuing Support sets out the plan for after it.
 
