@@ -10,7 +10,7 @@ Signal has three parts: an issuer that gives each eligible person three signals 
 
 === How Signal Works
 
-Signal adds exactly one piece of information to an application: an eligible Bellini College student or recent graduate chose this job as one of up to three top choices that month.
+Signal adds exactly one piece of information to an application: an eligible Bellini College student or recent graduate chose this job as one of up to three top choices that month among participating employers.
 Nothing else about the applicant travels with it. Signal checks the eligibility and the limit; the choice of job is the applicant's own statement.
 
 Each month the student signs in with USF single sign-on, the university login students already use.
