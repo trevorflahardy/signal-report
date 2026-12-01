@@ -45,7 +45,11 @@ V2 would also bring in biometric privacy law and shut out people without a stand
 And that extra protection would not extend to the schemes in the Problem Description, which are built on real stolen identities.
 
 We decided against detecting AI writing because of the detector results in Group Position.
-On the number of signals, more is not clearly better (see the residency evidence below), and one a month, as in Greenhouse's Dream Job ("Greenhouse Launches Dream Job"), leaves little room across a whole search.
+On the number of signals, we looked at what other markets allow.
+Economics allows two per hiring cycle and political science up to three, while orthopaedic surgery allowed 30 and nearly every applicant used them all (see Why Scarce Signals Work).
+One a month, as in Greenhouse's Dream Job ("Greenhouse Launches Dream Job"), leaves little room across a whole search.
+We chose three a month, which is close to the academic markets but looser, because ours renews every month.
+Three is a judgment and not a finding, so the pilot checks whether it is scarce enough to mean something.
 Letting signals differ in strength got the same scrutiny, since the utilitarian count also favors bidding.
 The strongest case against identical signals comes from an interview auction at one professional master's program.
 Students of high desirability who won with bids one standard deviation above the mean were about 14 percentage points more likely to be hired than invitees of similar desirability, but only at less desirable firms (Laschever and Weinstein 20).
