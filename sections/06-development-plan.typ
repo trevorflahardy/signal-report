@@ -46,7 +46,7 @@ The remaining \$14,000 covers a smaller security review (\$5,000), legal review 
 The accessibility audit, evaluation review, and coaching move to in-kind USF support, and 5,200 fellow hours, half of the full-time plan, would be tight. We would start from the eight-employer floor and leave out account-bound mode, so transfers past the trigger would pause issuance instead.
 The privacy audit, graduate verification, and employer recruitment also move to in-kind support, the advisory board serves unpaid, and insurance depends on USF's own coverage.
 The month-2 legal gate then relies on USF's own counsel.
-Without that, or without a waiver of indirect costs, the fallback shrinks to the simulation and usability study.
+Without that, or without a waiver of indirect costs, the fallback shrinks to the simulation and, if the IRB allows it, the usability study.
 Neither budget includes V2, which would add per-check fees from \$0.33 ("Pricing") to \$1.89 ("Self-Serve Plans").
 
 === Timeline
@@ -66,7 +66,7 @@ Analysis, the final report, and the handoff use the rest of month 6.
     [3], [Student app, graduate accounts, and employer portal; code upload and outcome reports; account-bound mode built behind a switch; accessibility built in; analysis plan registered], [IRB approval, and at least 8 employers signed on at least 2 hiring systems (if not, the pilot becomes a simulation plus, if the IRB allows it, a usability study)],
     [4], [Simulation (10,000 virtual applicants, 100 virtual employers, bot swarms, shared accounts, reused and transferred codes, both modes); penetration test and cryptography review; accessibility and privacy audits; pre-pilot review rates collected from employers; student recruitment through Career Services and tCAP], [No critical vulnerabilities open; single-use tokens and codes hold in the simulation; no WCAG AA blockers],
     [5], [Live pilot begins: students get signals, employers see tags; onboarding survey; peer coaching; first outcome reports; recruiter interviews start; short first-generation poll at month's end], [Two weeks in: no duplicate token requests accepted, at least 90% of employers have filed their first report, and no trigger that pauses the whole pilot],
-    [6], [Live pilot runs to the data cutoff at mid-month; exit survey, last recruiter interviews, and second privacy audit; analysis; final report; open-source release; handoff to Career Services, or shutdown], [Every metric reported against its target; handoff or shutdown plan signed],
+    [6], [Live pilot runs to the data cutoff at mid-month; exit survey, last recruiter interviews, and second privacy audit; analysis; final report; open-source release; handoff to Career Services, or pause], [Every metric reported against its target; handoff or pause plan signed],
   ),
 )
 
@@ -84,7 +84,7 @@ The software, the legal analysis, and the simulation do not wait on USF's login,
 Signal is built to continue after the grant without charging applicants.
 Our plan is for Career Services and Bellini College to run it from their budgets plus grants.
 Neither has committed, so the letters of support will ask about it.
-If they decline, Signal shuts down when the grant ends, its identity-linked records follow the retention schedule, and we publish the code and specification.
+If they decline, Signal does not shut down by default: issuing pauses while we look for another USF office to run it on the same terms, identity-linked records follow the retention schedule, and we publish the code and specification either way.
 One grant fits, with conditions.
 The National Science Foundation's Pathways to Enable Secure Open-Source Ecosystems program offers Track 1 awards of up to \$300,000, with a next deadline of 2 March 2027.
 Its principal investigator, however, must hold a faculty, full-time research, or open-source program office role, and it funds organizations that manage open-source ecosystems (United States, National Science Foundation).
