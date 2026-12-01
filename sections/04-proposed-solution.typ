@@ -31,7 +31,7 @@ A recruiter uploads the code column to the employer portal, which shows "Top cho
     [1\. Get signals], [Signs in once a month (USF login, or a Signal account for recent graduates and manual checks); the app collects three tokens], [Nothing], [A count of tokens issued that month against a keyed hash of the USF ID],
     [2\. Attach one], [Picks the job in the app and enters the one-time code in the "Signal code" question or the application email], [Nothing yet], [The spent token, job, employer, and day, with no identity],
     [3\. Check it], [Nothing], [After uploading the code column: "Top choice: eligible Bellini student or recent graduate (status checked by USF)," with its month], [That the code was used],
-    [4\. Report], [Sees each employer's review rate and median response time], [Uploads a short outcome report every week], [Counts of reviews, responses, and interviews],
+    [4\. Report], [Sees each employer's review rate and median response time], [Uploads a short outcome report every week], [Counts of reviews, mismatches, responses, and interviews],
     [5\. Refund if needed], [For a job that closed unreviewed, or whose employer is paused first, the app trades its receipt for one new code at another job], [Nothing], [That the code was voided and replaced],
   ),
 )
@@ -107,7 +107,7 @@ Each month's public key is published so every app can confirm it got the same ke
 As a result, in its normal, anonymous mode Signal keeps no record linking a student to where they signaled.
 
 The issuer keeps each USF ID only as a keyed hash, a one-way scramble whose key is stored apart from the database, and counts tokens against it across every sign-in route to hold each person to three a month.
-The redemption service records each spent token until that month's key expires and rejects reuse, which means one token yields one live code at a time.
+The redemption service records each spent token until that month's key expires (or longer, if the retention schedule requires) and rejects reuse, which means one token yields one live code at a time.
 Codes are single-use, bound to one job, checked only against the employer's own jobs, and limited in failed attempts.
 When the app makes a code it also keeps a private receipt for refunds, and the redemption service stores only a hash of it.
 Key rotation is how unused signals expire.
@@ -161,7 +161,7 @@ That is how the switch stays inside the rights limit in Group Position: it links
 === Pilot Scope and Employer Participation Agreement
 
 The pilot is open to enrolled Bellini College students, undergraduate and graduate, who are 18 or older, and to Bellini graduates from the past 12 months.
-Phase 2 extends Signal to all USF students and then to CareerSource Tampa Bay, the regional workforce board.
+Phase 2, if the pilot earns it (see Continuing Support), extends Signal to all USF students and then to CareerSource Tampa Bay, the regional workforce board.
 Recent graduates use a Signal account, because USF has closed alumni email accounts one year after a student's final semester since December 2023 ("Discontinuing Microsoft 365 Accounts") and USF does not publish whether alumni keep single sign-on.
 The graduate account means the design does not depend on the answer.
 Career Services confirms the degree in the registrar's record and sends a one-time sign-in code to the phone number or address on that record, the non-biometric pathway in NIST's identity-proofing guidelines (Temoshok et al., sec. 4.2.6).
@@ -237,9 +237,9 @@ We judge the pilot on 11 measures, each with a target and a failure threshold (s
     [Median days to first response on signaled applications], [Under 7], [Over 14],
     [Eligible people who try and cannot get verified (issuer and manual-path logs; a lower bound)], [Under 5%], [Over 10% for any group of 30 or more, or a gap over 5 points (pauses that route)],
     [Transfer mismatch reports (a lower bound)], [Under 1% of redeemed signals], [Over 2% in a month, with at least 10 reports],
-    [Signals going to the 3 most-signaled employers], [Under 50%], [Over 75%],
+    [Signals going to the 3 most-signaled employers], [Under 50%], [Over 75% in a month],
     [Share of a student's applications to participating employers that carried a signal (exit-survey median)], [Under 50%], [Over 80%: signals are not scarce, so phase 2 lowers the cap],
-    [Gap in signal use, first-generation versus other students (self-reported)], [Under 10 points], [Over 15 points with 30 or more respondents (review trigger)],
+    [Gap in signal use, first-generation versus other students (self-reported)], [Under 10 points], [Over 15 points with 30 or more respondents (second coaching round)],
     [Review rate for unsignaled applications versus the employer's pre-pilot rate], [No drop], [Drop of more than 5 points, counting at least 100 applications],
     [Employer outcome reports filed on time], [Over 90%], [Under 75%],
     [Simulation security tests: requests without a valid login, duplicate token requests, reused tokens and codes], [All rejected], [Any accepted],
