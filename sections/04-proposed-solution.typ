@@ -186,7 +186,7 @@ A missing signal is never a reason for rejection, but an application without one
 Every week of the live pilot each employer uploads a spreadsheet of codes, dates, and counts, with no applicant names.
 It lists every code made for that employer's jobs, and a code still unchecked after a week counts as unreviewed, so ignoring signals shows up as a low rate.
 Some codes may be made and never sent, which makes the rate a little low; that is one reason the pause rule is set at half.
-For each code the spreadsheet shows whether a person reviewed the application, whether the applicant matches the tag, the first response date, and any interview, plus totals for unsignaled applications.
+For each code the spreadsheet shows whether a person reviewed the application, whether the applicant matches the tag, the first response date, and any interview, plus totals for unsignaled applications and a note of which jobs have closed.
 At onboarding, before any student holds a signal, the employer supplies its review rate for similar jobs. One without records counts its applications and reviews during month 4 instead, and an employer with neither does not go live.
 The portal pre-fills each report, which keeps the work under an hour a week by our estimate.
 An optional pledge to answer signaled applications within 10 business days earns a badge students can see.
@@ -198,7 +198,7 @@ These counts are too small for statistical tests; they are tripwires, and a paus
 Pausing is the only penalty.
 If a job closes unreviewed, its code is voided and the student's app trades its receipt for one new code at another job.
 No new token is issued and no identity link is needed, because only that app holds the receipt; the employer sees just the code.
-The trade ties the two jobs to each other in Signal's records, but not to a person.
+The new code keeps the original signal's month, which the portal shows, so it still counts as one of that month's three. The trade ties the two jobs to each other in Signal's records, but not to a person.
 Onboarding also warns students that revealing a top choice could weaken their bargaining position at the offer stage.
 
 === Hardest Problems and Backup Plans
