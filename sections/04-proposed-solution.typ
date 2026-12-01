@@ -205,10 +205,10 @@ Onboarding also warns students that revealing a top choice could weaken their ba
 
 === Hardest Problems and Backup Plans
 
-Ten problems could stop the pilot, and each has a backup.
-The first five are approvals and sign-ups we do not control.
+Eleven problems could stop the pilot, and each has a backup.
+The first six are approvals and sign-ups we do not control.
 No live pilot starts without IRB approval.
-If USF IT has not approved single sign-on and the data release, or the registrar the student-records (FERPA) route, or if counsel has not signed off on the FCRA position (see Legal Compliance for both), by month 2, we run the simulation plus, if the IRB allows it, a usability study instead, and the same fallback applies if fewer than eight employers on two hiring systems sign by month 3.
+If USF IT has not approved single sign-on and the data release, or the registrar the student-records (FERPA) route, or Career Services its part in the checks, or if counsel has not signed off on the FCRA position (see Legal Compliance for both), by month 2, we run the simulation plus, if the IRB allows it, a usability study instead, and the same fallback applies if fewer than eight employers on two hiring systems sign by month 3.
 The next four are about behavior once the pilot is live.
 We pause employers who ignore signals, and if fewer than half of signaled applications are reviewed pilot-wide, we redesign the employer side.
 The manual path opens on the first day in case verification fails some group.
@@ -217,7 +217,7 @@ Transfers past the 2% trigger switch the pilot to account-bound signals.
 The last problem is money: funding ends with the grant, and Continuing Support sets out the plan for after it.
 
 Two points from the risk-analysis lecture shaped this list (Chagal-Feferkorn, "Class 21").
-A risk estimate can go wrong by assuming perfect human behavior, so each backup is triggered by a missed approval or by a number we collect, and not by someone deciding to speak up. Some of those numbers come from employers, so the report asks about every code, and a missed report is itself a trigger.
+A risk estimate can go wrong by assuming perfect human behavior, so most backups are triggered by a missed approval or by a number we collect, and not by someone deciding to speak up; the manual path and outreach run from the start. Some of those numbers come from employers, so the report asks about every code, and a missed report is itself a trigger.
 And failures that share a cause do not happen one at a time.
 The login, the registrar, Career Services, and the IRB are all USF, so a single slow quarter at the university could delay all four.
 That is why every approval request is filed in month 1 and why the simulation, the core of the fallback, needs none of them.
