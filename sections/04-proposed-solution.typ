@@ -247,7 +247,7 @@ We judge the pilot on 11 measures, each with a target and a failure threshold (s
 
 Before real students use Signal, a month-4 simulation runs 10,000 virtual applicants and 100 virtual employers through it, with bot swarms, shared accounts, and reused and transferred codes.
 With a test login in place of USF's, it tests Signal's own limits, single-use tokens and codes, load, and whether an insider with server logs could link sign-ins to signals.
-It cannot test USF's login, real employer behavior, or transfers, which are invisible by design.
+It can show that anonymous mode accepts a transferred code and that account-bound mode blocks one, but it cannot test USF's login, real employer behavior, or how often students will transfer signals.
 
 The number a funder most wants is interview lift, and six months cannot deliver it.
 Interview lift is a hypothesis, not a six-month result.
