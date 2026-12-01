@@ -79,7 +79,7 @@ The _Mobley_ row of table 4 adds Workday's November opposition to class certific
 It also tied the report to the November lectures on risk analysis, ACM CARE, and RESOLVEDD, which the earlier draft predated, added page numbers to the Rawls and Nussbaum citations, corrected a count in Hardest Problems from seven to eight, and replaced a note to confirm USF's indirect-cost rate with the university's published policy.
 
 From 24 November to 1 December 2026 we used Claude (Anthropic; models Claude Fable 5.2 and Claude Opus 5.5), in Claude Code, to audit the report and propose edits (Audit of this report).
-We gave it the report's PDF and Typst source, the _Final Project Instructions_, and our planning tabs.
+We gave it the report's PDF and Typst source, the _Final Project Instructions_, our planning tabs, and, for the fabrication checks, source.md and the research reports.
 We asked it to check the report's flow, consistency, and narrative, to recheck its own findings against the text, and then to fix what it found.
 Claude Fable 5.2 audited the report and planned the edits, and Claude Opus 5.5 wrote them, with more Claude agents auditing the results.
 It added no outside sources.
