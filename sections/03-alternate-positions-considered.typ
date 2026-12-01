@@ -37,12 +37,12 @@ Partnering with an incumbent would reach more employers, but it would test one v
 
 Verification was the hardest of these choices.
 V1, our design, uses USF single sign-on for students and a Career Services check for recent graduates.
-We weighed V2 seriously because the utilitarian count in Group Position favors it: it would reach anyone and be harder to fake, and it resembles what some employers already buy ("Greenhouse and CLEAR").
+We weighed V2 seriously because the utilitarian count in Group Position favors it: it would reach people outside the university and make invented accounts harder there, and it resembles what some employers already buy ("Greenhouse and CLEAR").
 Against it, 2019 tests by the National Institute of Standards and Technology (NIST) found that face-matching errors differ by demographic group.
 False-positive rates, which decide how easily an impostor passes, "often vary by factors of 10 to beyond 100 times."
 The false-negative differences that decide how often a real person is rejected were much smaller, and both depend on the algorithm (Grother et al. 2).
 V2 would also bring in biometric privacy law and shut out people without a standard photo ID.
-And it would not stop the schemes in the Problem Description, which are built on real stolen identities.
+And that extra protection would not extend to the schemes in the Problem Description, which are built on real stolen identities.
 
 We decided against detecting AI writing because of the detector results in Group Position.
 On the number of signals, more is not clearly better (see the residency evidence below), and one a month, as in Greenhouse's Dream Job ("Greenhouse Launches Dream Job"), leaves little room across a whole search.
