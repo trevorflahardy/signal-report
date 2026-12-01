@@ -163,7 +163,7 @@ Phase 2 extends Signal to all USF students and then to CareerSource Tampa Bay, t
 Recent graduates use a Signal account, because USF has closed alumni email accounts one year after a student's final semester since December 2023 ("Discontinuing Microsoft 365 Accounts") and USF does not publish whether alumni keep single sign-on.
 The graduate account means the design does not depend on the answer.
 Career Services confirms the degree in the registrar's record and sends a one-time sign-in code to the phone number or address on that record, the non-biometric pathway in NIST's identity-proofing guidelines (Temoshok et al., sec. 4.2.6).
-USF IT and the registrar must approve both routes in month 1.
+We ask USF IT and the registrar to approve both routes in month 1, and need their answers by the month-2 gate.
 
 We will recruit 400 students and plan for 250 who send at least one signal, about 750 signals in all, through Career Services and the Tech Career Advancement Program (tCAP), which every Bellini student joins automatically (Maready).
 The live window covers two monthly allotments, so those 250 students could send up to 1,500 signals, and we plan for half of that.
