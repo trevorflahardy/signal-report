@@ -104,7 +104,7 @@ The Privacy Pass architecture warns that in this setup, unlinkability requires t
 To keep them apart, the app collects all three tokens at the month's first sign-in, and the redemption service keeps no internet (IP) addresses and only day-level dates.
 The two services also use separate databases and service accounts.
 Each month's public key is published so every app can confirm it got the same key, and the third-party privacy audit checks all of this.
-As a result, Signal keeps no record linking a student to where they signaled.
+As a result, in its normal, anonymous mode Signal keeps no record linking a student to where they signaled.
 
 The issuer keeps each USF ID only as a keyed hash, a one-way scramble whose key is stored apart from the database, and counts tokens against it across both sign-in routes to hold each person to three a month.
 The redemption service records each spent token until that month's key expires and rejects reuse, which means one token yields one live code at a time.
@@ -115,7 +115,7 @@ Key rotation is how unused signals expire.
 We should be exact about one word.
 The keyed hash is de-identified, not anonymous: anyone with the key and a list of USF IDs could re-link records.
 In class we distinguished removing an identifier from removing it irreversibly and discussed data leaks and court orders as ways stored data gets out (Chagal-Feferkorn, "Class 10").
-The government generally obtains stored data with a warrant (Chagal-Feferkorn, "Class 15"), but the separations described above mean no stored record links students to jobs, so there is nothing of that kind to hand over.
+The government generally obtains stored data with a warrant (Chagal-Feferkorn, "Class 15"), but the separations described above mean that in anonymous mode no stored record links students to jobs, so there is nothing of that kind to hand over.
 In table 2 we answer the four exposure questions from class (who sees the information, what details, in what context, and for how long) (Chagal-Feferkorn, "Class 9") for each part of Signal.
 
 #figure(
@@ -150,6 +150,8 @@ If mismatch reports pass 2% of redeemed signals in a month, and number at least 
 That stops most transfers, but it tells Signal where each student signaled, which is the record we designed the tokens to avoid.
 The switch is built in month 3 and tested in month 4.
 The consent form and IRB protocol describe both modes from the start, so a switch needs notice, not new consent, and results are reported by mode.
+Students hear about a switch before it happens, it covers only signals collected after it, and anyone who does not want to be linked can stop using Signal and keep applying as usual.
+That is how the switch stays inside the rights limit in Group Position: it links no one who did not agree to it.
 
 === Pilot Scope and Employer Participation Agreement
 
