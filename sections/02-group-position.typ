@@ -37,18 +37,21 @@ We added two tests from outside the lecture.
 Rawls asks whether an arrangement works to the benefit of the least advantaged (42-43), and the capabilities approach asks, "What is each person able to do and to be?" (Nussbaum 18).
 
 The frameworks do not always agree, and this is where we had to make a choice instead of a list.
-A utilitarian count favors V2, a government ID plus a selfie check, over our design, V1, which relies on the university login.
-V2 reaches more people and stops more fraud, and its privacy and exclusion costs fall on a minority.
+A utilitarian count favors V2, the government ID plus a selfie check, over our design, V1, which relies on the university login.
+V2 reaches more people and makes invented and duplicate accounts harder across that wider group, though it would not stop stolen-identity schemes, and its privacy and exclusion costs fall on a minority.
 The same count favors letting applicants bid more on the jobs they want most, since larger bids tell employers more.
-But both options conflict with equal standing and privacy, so we rank the frameworks.
-Rights and fair access, the deontological and Rawlsian concerns, are limits that no utilitarian gain can override.
-Inside those limits we choose the design that does the most good.
+But bidding conflicts with equal standing, and a face scan as the price of entry conflicts with privacy, so we rank the frameworks.
+Rights come first: consent, privacy, and equal treatment of everyone eligible, the deontological concerns, are limits that no utilitarian gain can override.
+Fair access, the Rawlsian concern, comes second.
+We treat it as a duty and not a limit, because every version we could build in six months leaves someone out; the duty decides who gets help first and who is reached next.
+Inside those limits and under that duty we choose the design that does the most good.
 Virtue and care then govern how we run the pilot: honesty about Signal's limits, and coaching that reaches first-generation students first.
 
 The Rawlsian test counts against one of our own choices, and we would rather say so than hide it.
 Computing students in Bellini College at the University of South Florida (USF) are not the least advantaged job seekers in Tampa Bay.
 We start with them because the university login, Career Services, and an Institutional Review Board (IRB), which approves research with people, are all at USF, and that is where we can test the mechanism safely.
-The test applies in full only once phase 2 takes Signal beyond Bellini; inside the pilot, the first-generation coaching is our partial answer.
+V2 would reach more of the people the pilot leaves out, and we give that up knowingly.
+Inside the pilot, the first-generation coaching meets part of the duty, and it is met in full only if phase 2 takes Signal beyond Bellini.
 Under the capabilities approach, a check that blocks a real person shrinks what that person can do, which is why verification failures trigger a review.
 
 Signal checks one thing: that a real, unique, eligible person received the signal.
