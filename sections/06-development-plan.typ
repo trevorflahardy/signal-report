@@ -9,7 +9,7 @@ We read this as providing the team's labor.
 The arithmetic supports that reading: paying 10 people Florida's \$15.00 minimum wage (Fla. Const. art. X, § 24) full time for 26 weeks would cost \$156,000, more than the whole award.
 So the award pays for what the team cannot produce itself.
 
-The 10 roles are one product manager, three backend engineers, one integrations engineer, one security and operations (DevOps) engineer, two frontend engineers, one data and evaluation researcher, and one user experience (UX) and accessibility researcher.
+The 10 roles are one product manager, three backend engineers, one integrations engineer (employer portal, code checks, and outcome reports across hiring systems), one security and operations (DevOps) engineer, two frontend engineers, one data and evaluation researcher, and one user experience (UX) and accessibility researcher.
 The team lacks legal expertise, which the budget buys from outside counsel, and USF faculty mentors advise in kind (see table 7).
 
 #figure(
