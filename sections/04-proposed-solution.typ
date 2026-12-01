@@ -32,7 +32,7 @@ A recruiter uploads the code column to the employer portal, which shows "Top cho
     [2\. Attach one], [Picks the job in the app and enters the one-time code in the "Signal code" question or the application email], [Nothing yet], [The spent token, job, employer, and day, with no identity],
     [3\. Check it], [Nothing], [After uploading the code column: "Top choice: eligible Bellini student or recent graduate (status checked by USF)," with its month], [That the code was used],
     [4\. Report], [Sees each employer's review rate and median response time], [Uploads a short outcome report every week], [Counts of reviews, mismatches, responses, and interviews],
-    [5\. Refund if needed], [For a job that closed unreviewed, or whose employer is paused first, the app trades its receipt for one new code at another job], [Nothing], [That the code was voided and replaced],
+    [5\. Refund if needed], [For a job that closed unreviewed, or a code still unchecked when its employer was paused, the app trades its receipt for one new code at another job], [Nothing], [That the code was voided and replaced],
   ),
 )
 
@@ -208,7 +208,7 @@ Onboarding also warns students that revealing a top choice could weaken their ba
 Eleven problems could stop the pilot, and each has a backup.
 The first six are approvals and sign-ups we do not control.
 No live pilot starts without IRB approval.
-If USF IT has not approved single sign-on and the data release, or the registrar the student-records (FERPA) route, or Career Services its part in the checks, or if counsel has not signed off on the FCRA position (see Legal Compliance for both), by month 2, we run the simulation plus, if the IRB allows it, a usability study instead, and the same fallback applies if fewer than eight employers on two hiring systems sign by month 3.
+If USF IT has not approved single sign-on and the data release, or the registrar the student-records (FERPA) route, or Career Services its part in the checks, or if counsel has not signed off on the FCRA position and employment-agency status (see Legal Compliance for all three), by month 2, we run the simulation plus, if the IRB allows it, a usability study instead, and the same fallback applies if fewer than eight employers on two hiring systems sign by month 3.
 The next four are about behavior once the pilot is live.
 We pause employers who ignore signals, and if fewer than half of signaled applications are reviewed pilot-wide, we redesign the employer side.
 The manual path opens on the first day in case verification fails some group.
@@ -235,7 +235,7 @@ We judge the pilot on 11 measures, each with a target and a failure threshold (s
     [Signaled applications a person reviewed], [Over 75%], [Under 50%],
     [Review rate and median days to first response, signaled versus unsignaled applications at the same employers (descriptive)], [Reviewed at least 10 points more often, or answered at least 2 days sooner], [Under 5 points and no sooner: no evidence that signals changed employer behavior],
     [Median days to first response on signaled applications], [Under 7], [Over 14],
-    [Eligible people who try and cannot get verified (issuer and manual-path logs; a lower bound)], [Under 5%], [Over 10% for any group of 30 or more, or a gap over 5 points (pauses that route)],
+    [Eligible people who try and cannot get verified (issuer and manual-path logs; a lower bound)], [Under 5%], [Over 10% for any group of 30 or more, or a gap over 5 points (table 6 action)],
     [Transfer mismatch reports (a lower bound)], [Under 1% of redeemed signals], [Over 2% in a month, with at least 10 reports],
     [Signals going to the 3 most-signaled employers], [Under 50%], [Over 75% in a month],
     [Share of a student's applications to participating employers that carried a signal (exit-survey median)], [Under 50%], [Over 80%: signals are not scarce, so phase 2 lowers the cap],
