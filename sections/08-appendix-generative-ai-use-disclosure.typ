@@ -71,7 +71,7 @@ Last, they set the report in Typst, a typesetting system, for the final PDF.
 On 19 November 2026 we used Claude (Anthropic; model Claude Fable 5.2), in the Claude app with access to our course folder, to revise the report (Final revision).
 We gave it the report's Typst source, the professor's template, instructions, and rubric, the lecture slides and class notes, our research folder and planning tabs, and samples of a team member's earlier coursework as a reference for how we write.
 We asked it to check the report against the course material and the rubric, close anything still open, recheck the facts, and revise the prose so that it reads the way we write.
-It rewrote the body prose section by section and left the tables, the figure, and the citations in place.
+It rewrote the body prose section by section and left the tables, the figure, and the citations in place apart from the updates described below.
 It confirmed that every link in Works Cited still opens and rechecked the time-sensitive statuses, which are current as of 19 November 2026.
 That recheck changed the text in a few places.
 The Tampa and national unemployment rates and the metro employment figures now use September 2026 data, and the unemployment-duration figure uses October 2026 data.
