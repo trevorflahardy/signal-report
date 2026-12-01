@@ -13,7 +13,7 @@ The solution is well thought out because it is narrow.
 Scarce signals have been tried in other job markets, and the same evidence that supports them shows their limits, so Signal keeps signals few, adds one tag, limits no one's applications, and makes no hiring decision.
 
 On ethics and law, we treated rights as limits, looked for the most good inside them, and named the people the pilot still leaves out.
-Signal collects no biometrics, never checks who wrote an application, and issues tokens it cannot trace back to a student.
+Signal collects no biometrics, never checks who wrote an application, and issues tokens it cannot trace back to a student unless transfers force the account-bound mode students agreed to in advance.
 Where the law is unsettled, as with the FCRA, we say so and budget for counsel instead of assuming the answer.
 
 It is technically sound because almost none of it is new.
