@@ -80,7 +80,7 @@ Burned-out recruiters would want a filter.
 We will not offer one, because a filter turns a missing signal into a rejection.
 
 Researchers who study inequality raise the objection we consider most serious: scarcity helps people who are already ahead.
-The residency evidence points both ways.
+The medical residency evidence, introduced under Why Scarce Signals Work, points both ways.
 Researchers at the National Resident Matching Program (NRMP), which runs the residency match, found the signaling effect stronger for graduates of MD programs than for osteopathic (DO) and international graduates in two specialties, but the reverse in internal medicine (Byrd et al.).
 In general surgery, signals raised the odds of being ranked for every applicant type, more so for DO and international graduates (Pakdaman et al. 5).
 We cannot predict which pattern Signal will follow.
