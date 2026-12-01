@@ -62,7 +62,7 @@ Analysis, the final report, and the handoff use the rest of month 6.
     table.header([Month], [Milestone], [Go or no-go gate]),
     [1], [Faculty principal investigator named; architecture and threat model; IRB protocol submitted; USF IT single sign-on and enrollment-data release request; hosting security review; registrar FERPA review filed; counsel engaged; advisory board formed; employer recruitment starts (target 12); human-subjects research training (CITI)], [All approval requests filed; architecture and threat model reviewed],
     [2], [USF single sign-on working in test; token issuer and redemption service with the spent-token list; recent-graduate check designed with Career Services; participation agreement drafted and reviewed by counsel], [USF IT approval; tokens issue and redeem correctly in test; counsel signs off on the agreement and the FCRA position],
-    [3], [Student app, graduate accounts, and employer portal; code upload and outcome reports; account-bound mode built behind a switch; accessibility built in; analysis plan registered], [IRB approval, and at least 8 employers signed on at least 2 hiring systems (if not, the pilot becomes a simulation plus a usability study)],
+    [3], [Student app, graduate accounts, and employer portal; code upload and outcome reports; account-bound mode built behind a switch; accessibility built in; analysis plan registered], [IRB approval, and at least 8 employers signed on at least 2 hiring systems (if not, the pilot becomes a simulation plus, if the IRB allows it, a usability study)],
     [4], [Simulation (10,000 virtual applicants, 100 virtual employers, bot swarms, shared accounts, reused and transferred codes, both modes); penetration test and cryptography review; accessibility and privacy audits; pre-pilot review rates collected from employers; student recruitment through Career Services and tCAP], [No critical vulnerabilities open; single-use tokens and codes hold in the simulation; no WCAG AA blockers],
     [5], [Live pilot begins: students get signals, employers see tags; peer coaching; first outcome reports], [Two weeks in: no duplicate token requests accepted, every employer has filed its first report, and no trigger hit],
     [6], [Live pilot runs to the data cutoff at mid-month; analysis; final report; open-source release; handoff to Career Services, or shutdown], [Every metric reported against its target; handoff or shutdown plan signed],
@@ -75,8 +75,8 @@ Without IRB approval and at least eight employers on two hiring systems by month
 
 A funder gets something usable even in that case.
 If the live pilot cannot run, the grant still produces audited, open-source software (the token issuer, student app, and employer portal) and a participation agreement and legal analysis reviewed by counsel.
-It also produces the audit reports, the simulation results, and either live pilot results or a usability study.
-Each depends on a USF office approving its part, so we will ask each office for a letter of support before the grant starts.
+It also produces the audit reports, the simulation results, and either live pilot results or, if the IRB allows it, a usability study.
+The software, the legal analysis, and the simulation do not wait on USF's login, the registrar, or the IRB; the live pilot needs all three and the usability study needs the IRB, so we will ask each office for a letter of support before the grant starts.
 
 === Continuing Support
 
