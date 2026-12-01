@@ -171,7 +171,7 @@ It lets them review signaled applications first, but it bars them from rejecting
 They also agree to list only open jobs.
 Every two weeks each employer uploads a spreadsheet of codes, dates, and counts, with no applicant names.
 For each code the spreadsheet shows whether a person reviewed the application, whether the applicant matches the tag, the first response date, and any interview, plus totals for unsignaled applications.
-The employer supplies a pre-pilot review rate or uses its first two weeks of data.
+At onboarding, before any student holds a signal, the employer supplies its review rate for similar jobs. One without records counts its applications and reviews during month 4 instead, and an employer with neither does not go live.
 The portal pre-fills each report, which keeps the work under an hour by our estimate.
 An optional pledge to answer signaled applications within 10 business days earns a badge students can see.
 
