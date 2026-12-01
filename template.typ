@@ -179,7 +179,7 @@
       [Employer B], [71%], [9 days],
     )
     #v(1pt)
-    #text(size: 6.5pt, fill: ui-muted)[Unused signals expire at the end of the month. A job closed without review? Enter its voided code for a replacement.]
+    #text(size: 6.5pt, fill: ui-muted)[Unused signals expire at the end of the month. A job closed without review? The app can swap its code for a new one.]
     #v(1pt)
     #text(size: 6.5pt, fill: ui-muted)[Signal does not check how an application was written. Each employer sets its own rules on AI use.]
   ]
