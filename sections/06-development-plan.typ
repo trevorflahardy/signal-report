@@ -88,7 +88,7 @@ One grant fits, with conditions.
 The National Science Foundation's Pathways to Enable Secure Open-Source Ecosystems program offers Track 1 awards of up to \$300,000, with a next deadline of 2 March 2027.
 Its principal investigator, however, must hold a faculty, full-time research, or open-source program office role, and it funds organizations that manage open-source ecosystems (United States, National Science Foundation).
 So it fits only once other universities use Signal's specification, and the March deadline falls before our pilot starts; we would need a later round, if the program holds one.
-If neither source comes through, employers pay a flat fee that covers operating costs and buys no visibility or data.
+If they agree to run it but neither budgets nor grants cover it, employers pay a flat fee that covers operating costs and buys no visibility or data.
 Counsel re-reviews the FCRA position first, because a fee strengthens the reading that Signal is a reporting agency.
 
 Our own estimate for yearly maintenance is about \$23,750, built from the pilot's lines.
