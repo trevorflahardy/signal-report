@@ -94,7 +94,7 @@ Counsel re-reviews the FCRA position first, because a fee strengthens the readin
 
 Our own estimate for yearly maintenance is about \$23,750, built from the pilot's lines.
 It covers \$8,000 for hosting (twice the six-month cloud line), \$6,750 for 450 hours of student development at \$15.00 an hour, \$4,000 for a privacy audit, and \$5,000 for an evaluation report.
-Under that plan Career Services owns the service and, with tCAP, runs coaching in kind, while the advisory board continues.
+Under that plan Career Services owns the service and, with tCAP, runs coaching and graduate checks in kind, the advisory board continues unpaid, and insurance depends on USF's own coverage.
 If coaching and the by-group reports cannot continue, Signal pauses instead of running without its safeguards.
 Security patches follow library changes, the ongoing support duty Rachum-Twaig proposes (1171).
 
