@@ -161,6 +161,8 @@ Career Services confirms the degree in the registrar's record and sends a one-ti
 USF IT and the registrar must approve both routes in month 1.
 
 We will recruit 400 students and plan for 250 who send at least one signal, about 750 signals in all, through Career Services and the Tech Career Advancement Program (tCAP), which every Bellini student joins automatically (Maready).
+The live window covers two monthly allotments, so those 250 students could send up to 1,500 signals, and we plan for half of that.
+Even a student who spends all six can reach at most six of 12 employers, so there is still a choice to make.
 On the employer side, we will recruit 12 Tampa Bay employers hiring for entry-level jobs and internships, on at least three hiring systems, including one with no applicant tracking system.
 Our target partners are ReliaQuest and Raymond James.
 Neither has been contacted, though both recruit at USF (Delamarter; "CSE Students Attended"), and we do not count either as committed.
@@ -213,7 +215,7 @@ That is why every approval request is filed in month 1 and why the simulation, t
 
 === Measuring Progress: Benchmarks of Success and Failure
 
-We judge the pilot on 10 measures, each with a target and a failure threshold (see table 3).
+We judge the pilot on 11 measures, each with a target and a failure threshold (see table 3).
 
 #figure(
   kind: table,
@@ -227,13 +229,14 @@ We judge the pilot on 10 measures, each with a target and a failure threshold (s
     [Eligible people who try and cannot get verified (issuer and manual-path logs)], [Under 5%], [Over 10% for any group of 30 or more (review trigger)],
     [Transfer mismatch reports (a lower bound)], [Under 1% of redeemed signals], [Over 2% in a month, with at least 10 reports],
     [Signals going to the 3 most-signaled employers], [Under 50%], [Over 75%],
+    [Share of a student's applications to participating employers that carried a signal (exit-survey median)], [Under 50%], [Over 80%: signals are not scarce, so phase 2 lowers the cap],
     [Gap in signal use, first-generation versus other students (self-reported)], [Under 10 points], [Over 15 points with 30 or more respondents (review trigger)],
     [Review rate for unsignaled applications versus the employer's pre-pilot rate], [No drop], [Drop of more than 5 points, counting at least 100 applications],
     [Employer outcome reports filed on time], [Over 90%], [Under 75%],
     [Simulation security tests: invented accounts, duplicate token requests, reused tokens and codes], [All rejected], [Any accepted],
   ),
 )
-#table-note[_Note_: Group comparisons apply only to groups with at least 30 survey respondents; smaller groups are reported as counts and reviewed by the advisory board. Signal use by group comes from the survey, because Signal does not link signals to people, and employer figures are self-reported but compared with the codes each employer actually checks in the portal. The exit survey also asks what share of each student's applications to participating employers carried a signal, since a share near 100% would mean a signal tells employers little about which jobs a student wants most.]
+#table-note[_Note_: Group comparisons apply only to groups with at least 30 survey respondents; smaller groups are reported as counts and reviewed by the advisory board. Signal use by group comes from the survey, because Signal does not link signals to people, and employer figures are self-reported but compared with the codes each employer actually checks in the portal. The share of applications that carried a signal tests scarcity, since a share near 100% would mean a signal tells employers little about which jobs a student wants most. Recruiter time comes from the recruiter interviews and applications sent per student from the exit survey; both are reported without a threshold. Thresholds are tripwires for action, not statistical tests.]
 
 Before real students use Signal, a month-4 simulation runs 10,000 virtual applicants and 100 virtual employers through it, with bot swarms, shared accounts, and reused and transferred codes.
 With a test login in place of USF's, it tests Signal's own limits, single-use tokens and codes, load, and whether an insider with server logs could link sign-ins to signals.
