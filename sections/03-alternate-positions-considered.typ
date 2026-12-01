@@ -75,7 +75,7 @@ Labor advocates would say the burden belongs on employers, who created much of t
 We agree on both counts.
 Employers list only open jobs, students see each employer's review rate, and a signal sent to a job that closes unreviewed is refunded.
 Employers themselves would object from the other side: a third party should not tell them how to read applications or ask for their hiring data.
-The agreement does both, and we kept it small for that reason. It asks only for codes, dates, and counts, and its only penalty is a pause.
+The agreement does both, and we kept it small for that reason. The data it asks for is limited to codes, dates, counts, and yes or no answers, and its only penalty is a pause.
 Burned-out recruiters would want a filter.
 We will not offer one, because a filter turns a missing signal into a rejection.
 
