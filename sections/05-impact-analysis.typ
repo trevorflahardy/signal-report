@@ -131,7 +131,7 @@ We checked Signal against 14 principles from all three sections of the Code (tab
     table.header([Principle], [How Signal conforms], [How Signal could conflict]),
     [1\.1 Contribute to society and to human well-being], [Lets applicants show which jobs they want most; first-generation outreach follows the Code's call to give the needs of "those less advantaged" increased priority ("ACM Code")], [Could widen gaps if people outside the pilot fall further behind],
     [1\.2 Avoid harm], [Earlier reads for interested applicants; refunds for jobs that close unreviewed], [Verification failures can lock real people out],
-    [1\.3 Be honest and trustworthy], [The tag claims only checked enrollment; we disclose that transfers are possible], [Applicants may assume a signal guarantees review; a transferred signal misstates the sender],
+    [1\.3 Be honest and trustworthy], [The tag claims only that eligibility was checked and a limited signal was spent; we disclose that transfers are possible], [Applicants may assume a signal guarantees review; a transferred signal misstates the sender],
     [1\.4 Be fair and take action not to discriminate], [The same three signals for every eligible person; a manual verification path], [Signals can favor insiders; any identity check can fail some groups more],
     [1\.6 Respect privacy], [No authorship checks, no biometrics, no record linking students to jobs in anonymous mode], [Keyed hashes, graduate accounts, surveys, and outcome reports are still personal data],
     [2\.1 High quality in processes and products], [Built on Privacy Pass and RFC 9474 and on signaling evidence from other job markets], [A launch with high verification failures would damage trust in a university service],
