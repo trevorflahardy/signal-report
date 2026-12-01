@@ -131,7 +131,7 @@ In table 2 we answer the four exposure questions from class (who sees the inform
     [Account-bound records (only after a switch)], [The student's account, application email, job, and day], [Signal operators and, for its own jobs, the employer, to catch transfers], [USF's records retention schedule],
     [Employer outcome reports], [Codes, dates, counts, and yes or no answers; no names], [Signal operators; the published rates are public and the rest likely is (table 4)], [Kept for the pilot report, as the retention schedule allows],
     [Employer portal tag], ["Top choice: eligible Bellini student or recent graduate (status checked by USF)"], [The employer, for that one job], [Used only for that hire under the participation agreement],
-    [Survey and incentive records], [Voluntary survey answers, including demographics; names for incentive payments], [The evaluation researcher; never linked to tokens], [As the IRB protocol and the retention schedule set],
+    [Survey and incentive records], [Voluntary survey answers, including demographics; names for incentive payments, kept apart from answers], [The evaluation researcher; never linked to tokens], [As the IRB protocol and the retention schedule set],
     [Consent records], [Each student's signed consent], [Career Services and the IRB], [USF's records retention schedule],
   ),
 )
