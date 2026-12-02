@@ -15,17 +15,18 @@ We first had to ask whether a tool was the right answer at all.
 Regulation, such as limits on auto-apply tools or ghost postings, might do more than another piece of software.
 Rules may come, but law lags behind technology (Chagal-Feferkorn, "Class 2"), and a pilot can produce evidence in six months that a future rule could use.
 
-Of the other projects, ShiftProof and Second Look came close.
+The brief ranked ShiftProof first and Second Look second.
 ShiftProof, a tool for gig nurses to record shift offers and compare pay anonymously, depended on screenshots inside apps that can block them, and it needed a worker organization as a partner before it could help anyone.
 Second Look would have measured human review of AI hiring decisions, but only if employers chose to measure their own rubber-stamping.
-The brief ranked Signal third, and we chose it anyway.
+We chose Signal over both.
+Our planning notes named two large risks for it, that employers may ignore signals and that Greenhouse and LinkedIn already offer similar features, but neither product is both free to applicants and usable on any hiring system, so there is still something to test.
 The problem reaches every entry-level applicant, including our own classmates, and other job markets already use scarce signals.
 It also raises questions the course covers: who benefits from scarcity, who identity checks leave out, and how much personal data a hiring tool should hold.
 
 The second round, on 7 and 8 October, produced eight research reports from Gemini Deep Research, including comparisons of two verification designs and three ways of delivering Signal.
 We did not trust them as written.
 Before relying on anything in them, we had Claude agents check every claim against its source.
-Of 297 claims, 104 were only partly right and 29 were disputed (see table 9), which is why this report cites only original sources.
+Of 297 claims, 104 were only partly right and 29 were disputed (see table 9), which is why the body of this report cites none of those reports. It cites original sources where they could be opened, and a law-firm or news report where they could not (the note under table 4 lists the legal ones).
 
 === Choices Inside Signal
 
@@ -36,15 +37,19 @@ Partnering with an incumbent would reach more employers, but it would test one v
 
 Verification was the hardest of these choices.
 V1, our design, uses USF single sign-on for students and a Career Services check for recent graduates.
-We weighed V2 seriously because the utilitarian count in Group Position favors it: it would reach anyone and be harder to fake, and it resembles what some employers already buy ("Greenhouse and CLEAR").
+We weighed V2 seriously because the utilitarian count in Group Position favors it: it would reach people outside the university and make invented accounts harder there, and it resembles what some employers already buy ("Greenhouse and CLEAR").
 Against it, 2019 tests by the National Institute of Standards and Technology (NIST) found that face-matching errors differ by demographic group.
 False-positive rates, which decide how easily an impostor passes, "often vary by factors of 10 to beyond 100 times."
 The false-negative differences that decide how often a real person is rejected were much smaller, and both depend on the algorithm (Grother et al. 2).
 V2 would also bring in biometric privacy law and shut out people without a standard photo ID.
-And it would not stop the schemes in the Problem Description, which are built on real stolen identities.
+And that extra protection would not extend to the schemes in the Problem Description, which are built on real stolen identities.
 
 We decided against detecting AI writing because of the detector results in Group Position.
-On the number of signals, more is not clearly better (see the residency evidence below), and one a month, as in Greenhouse's Dream Job ("Greenhouse Launches Dream Job"), leaves little room across a whole search.
+On the number of signals, we looked at what other markets allow.
+Economics allows two in a hiring cycle and political science allows up to three, while orthopaedic surgery allowed 30 and nearly every applicant used them all (see the Problem Description and Why Scarce Signals Work).
+One a month, as in Greenhouse's Dream Job ("Greenhouse Launches Dream Job"), leaves little room across a whole search.
+We chose three a month, which is close to the academic markets in number, though ours renews every month.
+Three is a judgment and not a finding, so the pilot checks whether it is scarce enough to mean something.
 Letting signals differ in strength got the same scrutiny, since the utilitarian count also favors bidding.
 The strongest case against identical signals comes from an interview auction at one professional master's program.
 Students of high desirability who won with bids one standard deviation above the mean were about 14 percentage points more likely to be hired than invitees of similar desirability, but only at less desirable firms (Laschever and Weinstein 20).
@@ -55,7 +60,7 @@ On what employers owe applicants, we changed our minds.
 Our first draft required employers to answer every signaled application within 10 business days.
 That duty would have kept employers from joining, so it became an optional pledge.
 We kept anonymous tokens because account-bound signals, tied to the applicant's account so Signal knows where each one went, would create a record linking students to jobs.
-Account-bound signals would block transfers, though, so that version stays ready behind a switch.
+Account-bound signals would expose most transfers, though, so that version stays ready behind a switch.
 
 === Objections from Outside the Group
 
@@ -70,12 +75,12 @@ Labor advocates would say the burden belongs on employers, who created much of t
 We agree on both counts.
 Employers list only open jobs, students see each employer's review rate, and a signal sent to a job that closes unreviewed is refunded.
 Employers themselves would object from the other side: a third party should not tell them how to read applications or ask for their hiring data.
-The agreement does both, and we kept it small for that reason. It asks only for codes, dates, and counts, and its only penalty is a pause.
+The agreement does both, and we kept it small for that reason. The data it asks for is limited to codes, dates, counts, and yes or no answers, and its only penalty is a pause.
 Burned-out recruiters would want a filter.
 We will not offer one, because a filter turns a missing signal into a rejection.
 
 Researchers who study inequality raise the objection we consider most serious: scarcity helps people who are already ahead.
-The residency evidence points both ways.
+The medical residency evidence, introduced under Why Scarce Signals Work, points both ways.
 Researchers at the National Resident Matching Program (NRMP), which runs the residency match, found the signaling effect stronger for graduates of MD programs than for osteopathic (DO) and international graduates in two specialties, but the reverse in internal medicine (Byrd et al.).
 In general surgery, signals raised the odds of being ranked for every applicant type, more so for DO and international graduates (Pakdaman et al. 5).
 We cannot predict which pattern Signal will follow.
@@ -100,7 +105,7 @@ Our answer is that the consent screen passes only an eligibility tag from the un
 
 We could not resolve two of these objections.
 Scarce signals may still do the most for applicants who are already ahead, and some employers may not act on signals at all.
-We did not argue either one away. We measure the first through the first-generation gap described above and the second through the share of signaled applications a person reviewed (table 3), and each has a threshold at which we change the design or stop.
+We did not argue either one away. We measure the first only in part, through the first-generation gap described above, which shows who uses signals and not who benefits from them. We measure the second through the share of signaled applications a person reviewed (table 3), and each has a threshold at which we act.
 All six of us have read this section and agree that it treats these views fairly.
 
 #pagebreak(weak: true)
