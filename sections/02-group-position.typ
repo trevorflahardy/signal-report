@@ -60,7 +60,7 @@ On identity checks, privacy outranks reach, so Signal uses USF's own checks inst
 On bidding, equal treatment outranks information, so every signal is worth the same, and employers learn less.
 In both cases the utilitarian gain was real, and we gave it up.
 
-The two remaining theories govern how we would run the pilot, not what we build.
+The two remaining theories govern how we would run the pilot.
 Virtue ethics asks for honesty and care.
 Honesty means saying plainly what Signal cannot do.
 Care means watching for the students who could get the least out of it. A student who is the first in the family to attend college may have fewer people to ask where a signal is best spent, so the pilot would include peer coaching on using signals, offered to first-generation students first.
