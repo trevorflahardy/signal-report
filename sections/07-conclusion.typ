@@ -3,7 +3,7 @@
 = Conclusion
 
 We ask for \$100,000 and six months for 10 recent graduates to run a free Signal pilot for Bellini College students and recent graduates with 12 Tampa Bay employers.
-In class, Dr. Chagal-Feferkorn framed a funder's decision as four questions (Chagal-Feferkorn, "Class 11"): is the problem worth addressing, is the solution well thought out, does it properly consider the ethical and legal dimensions, and is it technically sound?
+In class, Dr. Chagal-Feferkorn framed a funder's decision as four questions @cf-class-11: is the problem worth addressing, is the solution well thought out, does it properly consider the ethical and legal dimensions, and is it technically sound?
 We end by answering each one.
 
 The problem is worth addressing.

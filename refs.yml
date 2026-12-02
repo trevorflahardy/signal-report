@@ -1,0 +1,1658 @@
+# Bibliography for the Signal report, in Hayagriva format (https://github.com/typst/hayagriva).
+# Typst reads this file through #bibliography() in sections/09-references.typ and prints it in IEEE style.
+# Cite an entry in the text with @key, or @key[p. 12] to add a page or section.
+
+# Statutes, regulations, orders, and cases
+
+usc-15-1:
+  type: legislation
+  title: "15 U.S.C. § 1"
+  publisher: "Legal Information Institute, Cornell Law School"
+  url:
+    value: "https://www.law.cornell.edu/uscode/text/15/1"
+    date: 2026-10-20
+
+usc-15-45:
+  type: legislation
+  title: "15 U.S.C. § 45"
+  publisher: "Legal Information Institute, Cornell Law School"
+  url:
+    value: "https://www.law.cornell.edu/uscode/text/15/45"
+    date: 2026-10-20
+
+usc-15-1681a:
+  type: legislation
+  title: "15 U.S.C. § 1681a"
+  publisher: "Legal Information Institute, Cornell Law School"
+  url:
+    value: "https://www.law.cornell.edu/uscode/text/15/1681a"
+    date: 2026-10-20
+
+cfr-28-35h:
+  type: legislation
+  title: "28 C.F.R. pt. 35, subpart H"
+  publisher: "Electronic Code of Federal Regulations, current as of Oct. 16, 2026"
+  url:
+    value: "https://www.ecfr.gov/current/title-28/chapter-I/part-35/subpart-H"
+    date: 2026-10-20
+
+cfr-29-1607-4:
+  type: legislation
+  title: "29 C.F.R. § 1607.4"
+  publisher: "Legal Information Institute, Cornell Law School"
+  url:
+    value: "https://www.law.cornell.edu/cfr/text/29/1607.4"
+    date: 2026-10-20
+
+usc-29-623:
+  type: legislation
+  title: "29 U.S.C. § 623"
+  publisher: "Legal Information Institute, Cornell Law School"
+  url:
+    value: "https://www.law.cornell.edu/uscode/text/29/623"
+    date: 2026-10-20
+
+usc-29-630:
+  type: legislation
+  title: "29 U.S.C. § 630"
+  publisher: "Legal Information Institute, Cornell Law School"
+  url:
+    value: "https://www.law.cornell.edu/uscode/text/29/630"
+    date: 2026-10-20
+
+cfr-34-99-3:
+  type: legislation
+  title: "34 C.F.R. § 99.3"
+  publisher: "Legal Information Institute, Cornell Law School"
+  url:
+    value: "https://www.law.cornell.edu/cfr/text/34/99.3"
+    date: 2026-10-20
+
+cfr-34-99-30:
+  type: legislation
+  title: "34 C.F.R. § 99.30"
+  publisher: "Legal Information Institute, Cornell Law School"
+  url:
+    value: "https://www.law.cornell.edu/cfr/text/34/99.30"
+    date: 2026-10-20
+
+cfr-34-99-37:
+  type: legislation
+  title: "34 C.F.R. § 99.37"
+  publisher: "Legal Information Institute, Cornell Law School"
+  url:
+    value: "https://www.law.cornell.edu/cfr/text/34/99.37"
+    date: 2026-10-20
+
+usc-42-2000e:
+  type: legislation
+  title: "42 U.S.C. § 2000e"
+  publisher: "Legal Information Institute, Cornell Law School"
+  url:
+    value: "https://www.law.cornell.edu/uscode/text/42/2000e"
+    date: 2026-10-20
+
+usc-42-2000e-2:
+  type: legislation
+  title: "42 U.S.C. § 2000e-2"
+  publisher: "Legal Information Institute, Cornell Law School"
+  url:
+    value: "https://www.law.cornell.edu/uscode/text/42/2000e-2"
+    date: 2026-10-20
+
+usc-42-12111:
+  type: legislation
+  title: "42 U.S.C. § 12111"
+  publisher: "Legal Information Institute, Cornell Law School"
+  url:
+    value: "https://www.law.cornell.edu/uscode/text/42/12111"
+    date: 2026-10-20
+
+usc-42-12112:
+  type: legislation
+  title: "42 U.S.C. § 12112"
+  publisher: "Legal Information Institute, Cornell Law School"
+  url:
+    value: "https://www.law.cornell.edu/uscode/text/42/12112"
+    date: 2026-10-20
+
+cfr-45-46-102:
+  type: legislation
+  title: "45 C.F.R. § 46.102"
+  publisher: "Legal Information Institute, Cornell Law School"
+  url:
+    value: "https://www.law.cornell.edu/cfr/text/45/46.102"
+    date: 2026-10-20
+
+cfr-45-46-104:
+  type: legislation
+  title: "45 C.F.R. § 46.104"
+  publisher: "Legal Information Institute, Cornell Law School"
+  url:
+    value: "https://www.law.cornell.edu/cfr/text/45/46.104"
+    date: 2026-10-20
+
+ilcs-740-14-20:
+  type: legislation
+  title: "740 Ill. Comp. Stat. 14/20 (as amended by Pub. Act 103-0769)"
+  publisher: "LegiScan"
+  url:
+    value: "https://legiscan.com/IL/text/SB2979/2023"
+    date: 2026-10-20
+
+ilcs-775-5-2-102:
+  type: legislation
+  title: "775 Ill. Comp. Stat. 5/2-102(L) (as amended by Pub. Act 103-0804)"
+  publisher: "LegiScan"
+  url:
+    value: "https://legiscan.com/IL/text/HB3773/id/3016806"
+    date: 2026-10-20
+
+eo-14281:
+  type: legislation
+  title: "Exec. Order No. 14,281, 90 Fed. Reg. 17,537 (Apr. 28, 2025)"
+  publisher: "GovInfo"
+  url:
+    value: "https://www.govinfo.gov/content/pkg/FR-2025-04-28/html/2025-07378.htm"
+    date: 2026-10-20
+
+fla-const-x-24:
+  type: legislation
+  title: "Fla. Const. art. X, § 24"
+  publisher: "Florida Court Rules"
+  url:
+    value: "https://floridacourtrules.com/florida-constitution/article-10-section-24/"
+    date: 2026-10-20
+
+fla-stat-119-011:
+  type: legislation
+  title: "Fla. Stat. § 119.011 (2026)"
+  publisher: "Online Sunshine, Florida Legislature"
+  url:
+    value: "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0119/Sections/0119.011.html"
+    date: 2026-10-20
+
+fla-stat-257-36:
+  type: legislation
+  title: "Fla. Stat. § 257.36 (2025)"
+  publisher: "The Florida Senate"
+  url:
+    value: "https://www.flsenate.gov/Laws/Statutes/2025/257.36"
+    date: 2026-10-20
+
+fla-stat-501-171:
+  type: legislation
+  title: "Fla. Stat. § 501.171 (2026)"
+  publisher: "The Florida Senate"
+  url:
+    value: "https://www.flsenate.gov/Laws/Statutes/2026/501.171"
+    date: 2026-11-09
+
+fla-stat-501-703:
+  type: legislation
+  title: "Fla. Stat. § 501.703 (2026)"
+  publisher: "Online Sunshine, Florida Legislature"
+  url:
+    value: "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.703.html"
+    date: 2026-11-09
+
+fla-stat-1006-52:
+  type: legislation
+  title: "Fla. Stat. § 1006.52 (2026)"
+  publisher: "Online Sunshine, Florida Legislature"
+  url:
+    value: "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1006/Sections/1006.52.html"
+    date: 2026-10-20
+
+fl-sb482:
+  type: legislation
+  title: "CS/SB 482: Artificial Intelligence Bill of Rights, 2026 Session"
+  publisher: "The Florida Senate"
+  url:
+    value: "https://www.flsenate.gov/Session/Bill/2026/482"
+    date: 2026-11-09
+
+fl-sb2d:
+  type: legislation
+  title: "SB 2-D: Artificial Intelligence Bill of Rights, 2026 Special Session D"
+  publisher: "The Florida Senate"
+  url:
+    value: "https://www.flsenate.gov/Session/Bill/2026D/2"
+    date: 2026-11-09
+
+eu-ai-act:
+  type: legislation
+  title: "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 (Artificial Intelligence Act)"
+  publisher: "Official Journal of the European Union, L series, July 12, 2024. EUR-Lex"
+  url:
+    value: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"
+    date: 2026-10-20
+
+eu-digital-omnibus:
+  type: legislation
+  title: "Regulation (EU) 2026/1744 of the European Parliament and of the Council of 8 July 2026 Amending Regulations (EU) 2024/1689, (EU) 2018/1139 and (EU) 2023/1230 (Digital Omnibus on AI)"
+  publisher: "Official Journal of the European Union, L series, July 24, 2026. EUR-Lex"
+  url:
+    value: "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
+    date: 2026-11-09
+
+mobley-v-workday:
+  type: case
+  title: "Mobley v. Workday, Inc., No. 23-cv-00770-RFL (N.D. Cal. Mar. 6, 2026) (order granting in part and denying in part motion to dismiss)"
+  publisher: "Courthouse News Service"
+  url:
+    value: "https://www.courthousenews.com/wp-content/uploads/2026/06/mobley-v-workday-dismissed-sac-in-part.pdf"
+    date: 2026-11-09
+
+villarreal-v-rjr:
+  type: case
+  title: "Villarreal v. R.J. Reynolds Tobacco Co., 839 F.3d 958 (11th Cir. 2016) (en banc)"
+  publisher: "United States Court of Appeals for the Eleventh Circuit"
+  url:
+    value: "https://media.ca11.uscourts.gov/opinions/pub/files/201510602.enb.pdf"
+    date: 2026-10-20
+
+# Journal articles, papers, books, and technical reports
+
+abuelyounes2020:
+  type: article
+  author: "Abu-Elyounes, Doaa"
+  title: "Contextual Fairness: A Legal and Policy Analysis of Algorithmic Fairness"
+  date: 2020
+  page-range: 1-54
+  parent:
+    type: periodical
+    title: "Journal of Law, Technology & Policy"
+    volume: 2020
+    issue: 1
+
+alkhouri2025:
+  type: article
+  author: "S. Alkhouri et al."
+  title: "The Impact of Preference Signaling on Interview Invitations and Match Outcomes in the 2023 to 2024 Orthopaedic Residency Cycle: A Retrospective Review"
+  date: 2025
+  serial-number:
+    doi: "10.2106/JBJS.OA.25.00083"
+    article: "e25.00083"
+  parent:
+    type: periodical
+    title: "JBJS Open Access"
+    volume: 10
+    issue: 3
+
+byrd2025:
+  type: article
+  author: "K. Byrd et al."
+  title: "Exploring the Effects of Program Signaling on Interview Invitation, Ranking and Match Outcomes"
+  date: 2025-10-11
+  url:
+    value: "https://www.nrmp.org/wp-content/uploads/2025/11/NRMP-conference-program-signaling-for-dissemination.pdf"
+    date: 2026-10-20
+  parent:
+    type: proceedings
+    title: "2025 NRMP Transition to Residency Conference"
+    publisher: "National Resident Matching Program"
+
+rfc9578:
+  type: report
+  author: "S. Celi et al."
+  title: "Privacy Pass Issuance Protocols"
+  date: 2024-06
+  genre: "RFC"
+  publisher: "Internet Engineering Task Force"
+  serial-number:
+    serial: "9578"
+    doi: "10.17487/RFC9578"
+
+rfc9576:
+  type: report
+  author: "A. Davidson et al."
+  title: "The Privacy Pass Architecture"
+  date: 2024-06
+  genre: "RFC"
+  publisher: "Internet Engineering Task Force"
+  serial-number:
+    serial: "9576"
+    doi: "10.17487/RFC9576"
+
+rfc9577:
+  type: report
+  author: "T. Pauly et al."
+  title: "The Privacy Pass HTTP Authentication Scheme"
+  date: 2024-06
+  genre: "RFC"
+  publisher: "Internet Engineering Task Force"
+  serial-number:
+    serial: "9577"
+    doi: "10.17487/RFC9577"
+
+rfc9474:
+  type: report
+  author: "F. Denis et al."
+  title: "RSA Blind Signatures"
+  date: 2023-10
+  genre: "RFC"
+  publisher: "Internet Research Task Force"
+  serial-number:
+    serial: "9474"
+    doi: "10.17487/RFC9474"
+
+clark2022:
+  type: report
+  author: "J. Clark et al."
+  title: "ID4D Global Dataset 2021, Volume 1: Global ID Coverage Estimates"
+  date: 2022
+  publisher: "World Bank"
+  url:
+    value: "https://hdl.handle.net/10986/38440"
+    date: 2026-10-20
+
+coles2010:
+  type: article
+  author: "P. Coles et al."
+  title: "The Job Market for New Economists: A Market Design Perspective"
+  date: 2010
+  page-range: 187-206
+  serial-number:
+    doi: "10.1257/jep.24.4.187"
+  parent:
+    type: periodical
+    title: "Journal of Economic Perspectives"
+    volume: 24
+    issue: 4
+
+coles2013:
+  type: article
+  author: "P. Coles et al."
+  title: "Preference Signaling in Matching Markets"
+  date: 2013
+  page-range: 99-134
+  serial-number:
+    doi: "10.1257/mic.5.2.99"
+  parent:
+    type: periodical
+    title: "American Economic Journal: Microeconomics"
+    volume: 5
+    issue: 2
+
+douceur2002:
+  type: article
+  author: "Douceur, John R."
+  title: "The Sybil Attack"
+  page-range: 251-260
+  serial-number:
+    doi: "10.1007/3-540-45748-8_24"
+  parent:
+    type: proceedings
+    title: "Peer-to-Peer Systems: First International Workshop, IPTPS 2002 (Lecture Notes in Computer Science, vol. 2429)"
+    publisher: "Springer"
+    date: 2002
+
+dwork1993:
+  type: article
+  author:
+    - "Dwork, Cynthia"
+    - "Naor, Moni"
+  title: "Pricing via Processing or Combatting Junk Mail"
+  page-range: 139-147
+  serial-number:
+    doi: "10.1007/3-540-48071-4_10"
+  parent:
+    type: proceedings
+    title: "Advances in Cryptology: CRYPTO '92 (Lecture Notes in Computer Science, vol. 740)"
+    publisher: "Springer"
+    date: 1993
+
+galdin2025:
+  type: article
+  author:
+    - "Galdin, Anais"
+    - "Silbert, Jesse"
+  title: "Making Talk Cheap: Generative AI and Labor Market Signaling"
+  date: 2025-11-11
+  serial-number:
+    doi: "10.48550/arXiv.2511.08785"
+  parent:
+    type: newspaper
+    title: "arXiv"
+    publisher: "working paper"
+
+grother2019:
+  type: report
+  author: "P. Grother et al."
+  title: "Face Recognition Vendor Test (FRVT) Part 3: Demographic Effects"
+  date: 2019-12
+  genre: "NISTIR"
+  publisher: "National Institute of Standards and Technology"
+  serial-number:
+    serial: "8280"
+    doi: "10.6028/NIST.IR.8280"
+
+laschever2021:
+  type: report
+  author:
+    - "Laschever, Ron A."
+    - "Weinstein, Russell"
+  title: "Preference Signaling and Worker-Firm Matching: Evidence from Interview Auctions"
+  date: 2021-07
+  genre: "IZA Discussion Paper"
+  publisher: "IZA Institute of Labor Economics"
+  serial-number:
+    serial: "14622"
+  url: "https://docs.iza.org/dp14622.pdf"
+
+laurie2004:
+  type: article
+  author:
+    - "Laurie, Ben"
+    - "Clayton, Richard"
+  title: "'Proof-of-Work' Proves Not to Work"
+  url: "https://www.cl.cam.ac.uk/~rnc1/proofwork.pdf"
+  parent:
+    type: proceedings
+    title: "Third Annual Workshop on the Economics of Information Security (WEIS 2004)"
+    location: "Minneapolis"
+    date: 2004-05
+
+liang2023:
+  type: article
+  author: "W. Liang et al."
+  title: "GPT Detectors Are Biased against Non-Native English Writers"
+  date: 2023
+  serial-number:
+    doi: "10.1016/j.patter.2023.100779"
+    article: "100779"
+  parent:
+    type: periodical
+    title: "Patterns"
+    volume: 4
+    issue: 7
+
+nussbaum2013:
+  type: book
+  author: "Nussbaum, Martha C."
+  title: "Creating Capabilities: The Human Development Approach"
+  date: 2013
+  publisher: "Belknap Press of Harvard Univ. Press"
+
+pakdaman2025:
+  type: article
+  author: "S. Pakdaman et al."
+  title: "Understanding the Ranking and Matching Behaviors During the 2023 and 2024 General Surgery Match Cycles: A Program Signaling Approach"
+  date: 2025
+  serial-number:
+    doi: "10.1016/j.jsurg.2025.103599"
+    article: "103599"
+  parent:
+    type: periodical
+    title: "Journal of Surgical Education"
+    volume: 82
+    issue: 9
+
+pletcher2022:
+  type: article
+  author: "S. D. Pletcher et al."
+  title: "The Otolaryngology Residency Program Preference Signaling Experience"
+  date: 2022
+  page-range: 664-668
+  url:
+    value: "https://escholarship.org/uc/item/4ng475nv"
+    date: 2026-10-20
+  parent:
+    type: periodical
+    title: "Academic Medicine"
+    volume: 97
+    issue: 5
+
+rachumtwaig2020:
+  type: article
+  author: "Rachum-Twaig, Omri"
+  title: "Whose Robot Is It Anyway? Liability for Artificial-Intelligence-Based Robots"
+  date: 2020
+  page-range: 1141-1176
+  parent:
+    type: periodical
+    title: "University of Illinois Law Review"
+    volume: 2020
+    issue: 4
+
+rawls2001:
+  type: book
+  author: "Rawls, John"
+  title: "Justice as Fairness: A Restatement"
+  editor: "Kelly, Erin"
+  date: 2001
+  publisher: "Belknap Press of Harvard Univ. Press"
+
+selbst2019:
+  type: article
+  author: "A. D. Selbst et al."
+  title: "Fairness and Abstraction in Sociotechnical Systems"
+  page-range: 59-68
+  serial-number:
+    doi: "10.1145/3287560.3287598"
+  parent:
+    type: proceedings
+    title: "Proceedings of the Conference on Fairness, Accountability, and Transparency"
+    publisher: "Association for Computing Machinery"
+    date: 2019
+
+strathern1997:
+  type: article
+  author: "Strathern, Marilyn"
+  title: "'Improving Ratings': Audit in the British University System"
+  date: 1997
+  page-range: 305-321
+  serial-number:
+    doi: "10.1002/(SICI)1234-981X(199707)5:3<305::AID-EURO184>3.0.CO;2-4"
+  parent:
+    type: periodical
+    title: "European Review"
+    volume: 5
+    issue: 3
+
+nist-800-63a:
+  type: report
+  author: "D. Temoshok et al."
+  title: "Digital Identity Guidelines: Identity Proofing and Enrollment"
+  date: 2025-07
+  genre: "NIST Special Publication"
+  publisher: "National Institute of Standards and Technology"
+  serial-number:
+    serial: "800-63A-4"
+    doi: "10.6028/NIST.SP.800-63a-4"
+
+wilson2024:
+  type: article
+  author:
+    - "Wilson, Kyra"
+    - "Caliskan, Aylin"
+  title: "Gender, Race, and Intersectional Bias in Resume Screening via Language Model Retrieval"
+  serial-number:
+    doi: "10.1609/aies.v7i1.31748"
+  url:
+    value: "https://arxiv.org/abs/2407.20371"
+    date: 2026-10-20
+  parent:
+    type: proceedings
+    title: "Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society"
+    volume: 7
+    date: 2024
+
+# Government and institutional sources
+
+ca-crd-regs:
+  type: article
+  author: "California Civil Rights Department"
+  title: "Civil Rights Council Secures Approval for Regulations to Protect Against Employment Discrimination Related to Artificial Intelligence"
+  date: 2025-06-30
+  url:
+    value: "https://calcivilrights.ca.gov/2025/06/30/civil-rights-council-secures-approval-for-regulations-to-protect-against-employment-discrimination-related-to-artificial-intelligence/"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "California Civil Rights Department"
+
+cppa-regs:
+  type: article
+  author: "California Privacy Protection Agency"
+  title: "California Finalizes Regulations to Strengthen Consumers' Privacy"
+  date: 2025-09-23
+  url:
+    value: "https://www.cppa.ca.gov/announcements/2025/20250923.html"
+    date: 2026-11-09
+  parent:
+    type: newspaper
+    title: "California Privacy Protection Agency"
+
+coag-ai:
+  type: article
+  author: "Colorado Office of the Attorney General"
+  title: "Colorado Automated Decision-Making Technology & Chatbot Safety Rulemaking"
+  url:
+    value: "https://coag.gov/ai/"
+    date: 2026-11-19
+  parent:
+    type: newspaper
+    title: "Colorado Attorney General"
+
+nyc-aedt:
+  type: article
+  author: "New York City Department of Consumer and Worker Protection"
+  title: "Automated Employment Decision Tools (AEDT)"
+  url:
+    value: "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"
+    date: 2026-11-09
+  parent:
+    type: newspaper
+    title: "NYC.gov"
+
+un-envision2030:
+  type: article
+  author: "United Nations"
+  title: "#Envision2030: 17 Goals to Transform the World for Persons with Disabilities"
+  url:
+    value: "https://social.desa.un.org/issues/disability/envision-2030/17goals-pwds"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Division for Inclusive Social Development"
+    publisher: "Department of Economic and Social Affairs"
+
+un-sdg8:
+  type: article
+  author: "United Nations"
+  title: "Goal 8"
+  url:
+    value: "https://sdgs.un.org/goals/goal8"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Sustainable Development"
+    publisher: "Department of Economic and Social Affairs"
+
+un-sdg10:
+  type: article
+  author: "United Nations"
+  title: "Goal 10"
+  url:
+    value: "https://sdgs.un.org/goals/goal10"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Sustainable Development"
+    publisher: "Department of Economic and Social Affairs"
+
+bls-metro:
+  type: article
+  author: "U.S. Bureau of Labor Statistics"
+  title: "Metropolitan Area Employment and Unemployment: September 2026"
+  date: 2026-10-28
+  url:
+    value: "https://www.bls.gov/news.release/metro.nr0.htm"
+    date: 2026-11-19
+  parent:
+    type: newspaper
+    title: "News release USDL-26-1618"
+
+bls-disability:
+  type: article
+  author: "U.S. Bureau of Labor Statistics"
+  title: "People with a Disability: Labor Force Characteristics Summary"
+  date: 2026-03-03
+  url:
+    value: "https://www.bls.gov/news.release/disabl.nr0.htm"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "News release USDL-26-0364"
+
+bls-a12:
+  type: article
+  author: "U.S. Bureau of Labor Statistics"
+  title: "Table A-12. Unemployed People by Duration of Unemployment"
+  date: 2026-11-06
+  url:
+    value: "https://www.bls.gov/news.release/empsit.t12.htm"
+    date: 2026-11-19
+  parent:
+    type: newspaper
+    title: "The Employment Situation: October 2026"
+
+bls-tampa-eag:
+  type: article
+  author: "U.S. Bureau of Labor Statistics"
+  title: "Tampa-St. Petersburg-Clearwater, FL Economy at a Glance"
+  url:
+    value: "https://www.bls.gov/eag/eag.fl_tampa_msa.htm"
+    date: 2026-11-19
+  parent:
+    type: newspaper
+    title: "Economy at a Glance"
+
+census-quickfacts:
+  type: article
+  author: "U.S. Census Bureau"
+  title: "QuickFacts: Hillsborough County, Florida"
+  url:
+    value: "https://www.census.gov/quickfacts/fact/table/hillsboroughcountyflorida/PST045224"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "United States Census Bureau"
+
+census-tmapop:
+  type: article
+  author: "U.S. Census Bureau"
+  title: "Resident Population in Tampa-St. Petersburg-Clearwater, FL (MSA) [TMAPOP]"
+  url:
+    value: "https://fred.stlouisfed.org/series/TMAPOP"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "FRED, Federal Reserve Bank of St. Louis"
+
+cfpb-circular:
+  type: article
+  author: "U.S. Consumer Financial Protection Bureau"
+  title: "Consumer Financial Protection Circular 2024-06: Background Dossiers and Algorithmic Scores for Hiring, Promotion, and Other Employment Decisions"
+  date: 2024-10-24
+  url:
+    value: "https://www.consumerfinance.gov/compliance/circulars/consumer-financial-protection-circular-2024-06-background-dossiers-and-algorithmic-scores-for-hiring-promotion-and-other-employment-decisions/"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Consumer Financial Protection Bureau"
+
+cfpb-withdrawn:
+  type: article
+  author: "U.S. Consumer Financial Protection Bureau"
+  title: "Withdrawn Guidance"
+  date: 2026-07-22
+  url:
+    value: "https://www.consumerfinance.gov/compliance/guidance/withdrawn-guidance/"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Consumer Financial Protection Bureau"
+
+doj-fourteen:
+  type: article
+  author: "U.S. Department of Justice"
+  title: "Fourteen North Korean Nationals Indicted for Carrying Out Multi-Year Fraudulent Information Technology Worker Scheme and Related Extortions"
+  date: 2024-12-12
+  url:
+    value: "https://www.justice.gov/archives/opa/pr/fourteen-north-korean-nationals-indicted-carrying-out-multi-year-fraudulent-information"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "U.S. Department of Justice"
+
+doj-coordinated:
+  type: article
+  author: "U.S. Department of Justice"
+  title: "Justice Department Announces Coordinated, Nationwide Actions to Combat North Korean Remote Information Technology Workers' Illicit Revenue Generation Schemes"
+  date: 2025-06-30
+  url:
+    value: "https://www.justice.gov/opa/pr/justice-department-announces-coordinated-nationwide-actions-combat-north-korean-remote"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "U.S. Department of Justice"
+
+doj-ftc-antitrust:
+  type: report
+  author: "U.S. Department of Justice and Federal Trade Commission"
+  title: "Antitrust Guidelines for Business Activities Affecting Workers"
+  date: 2025-01
+  publisher: "Federal Trade Commission"
+  url:
+    value: "https://www.ftc.gov/system/files/ftc_gov/pdf/p251201antitrustguidelinesbusinessactivitiesaffectingworkers2025.pdf"
+    date: 2026-11-09
+
+state-dprk-guidance:
+  type: report
+  author: "U.S. Department of State et al."
+  title: "Guidance on the Democratic People's Republic of Korea Information Technology Workers"
+  date: 2022-05-16
+  publisher: "Office of Foreign Assets Control"
+  url:
+    value: "https://ofac.treasury.gov/media/923126/download?inline"
+    date: 2026-10-20
+
+fbi-dprk-psa:
+  type: article
+  author: "U.S. Federal Bureau of Investigation"
+  title: "North Korean IT Workers Conducting Data Extortion"
+  date: 2025-01-23
+  url:
+    value: "https://www.ic3.gov/PSA/2025/PSA250123"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Internet Crime Complaint Center"
+    publisher: "Public Service Announcement I-012325-PSA"
+
+ftc-workado:
+  type: article
+  author: "U.S. Federal Trade Commission"
+  title: "FTC Order Requires Workado to Back Up Artificial Intelligence Detection Claims"
+  date: 2025-04-28
+  url:
+    value: "https://www.ftc.gov/news-events/news/press-releases/2025/04/ftc-order-requires-workado-back-artificial-intelligence-detection-claims"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Federal Trade Commission"
+
+nsf-pesose:
+  type: report
+  author: "U.S. National Science Foundation"
+  title: "Pathways to Enable Secure Open-Source Ecosystems (PESOSE)"
+  date: 2026-02-19
+  genre: "Program solicitation"
+  serial-number:
+    serial: "NSF 26-506"
+  url:
+    value: "https://www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/nsf26-506/solicitation"
+    date: 2026-11-09
+
+oira-ugesp:
+  type: article
+  author: "U.S. Office of Information and Regulatory Affairs"
+  title: "Pending EO 12866 Regulatory Review: Rescission of Uniform Guidelines on Employee Selection Procedures"
+  date: 2026-10-16
+  url:
+    value: "https://www.reginfo.gov/public/do/eoDetails?rrid=1545969"
+    date: 2026-11-19
+  parent:
+    type: newspaper
+    title: "RegInfo.gov"
+
+usajobs-laborer:
+  type: article
+  title: "(Seasonal) Laborer (Motor Vehicle Operating)"
+  date: 2025-02-26
+  url:
+    value: "https://www.usajobs.gov/job/832637700"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "USAJOBS"
+    publisher: "National Park Service, U.S. Department of the Interior"
+
+itu-facts-2025:
+  type: report
+  title: "Measuring Digital Development: Facts and Figures 2025"
+  date: 2025
+  publisher: "International Telecommunication Union"
+  url:
+    value: "https://www.itu.int/itu-d/reports/statistics/facts-figures-2025/"
+    date: 2026-10-20
+
+privacypass-drafts:
+  type: repository
+  author: "IETF Privacy Pass Working Group"
+  title: "Privacy Pass Base Drafts"
+  publisher: "GitHub"
+  url:
+    value: "https://github.com/ietf-wg-privacypass/base-drafts"
+    date: 2026-10-20
+
+# University of South Florida and course sources
+
+cf-class-2:
+  type: misc
+  author: "Chagal-Feferkorn, Karni"
+  title: "Class 2: Intro (Cont')"
+  date: 2026-08-27
+  publisher:
+    name: "Lecture, CIS 4250: Ethical Issues and Professional Conduct, University of South Florida"
+    location: "Tampa"
+
+cf-class-3:
+  type: misc
+  author: "Chagal-Feferkorn, Karni"
+  title: "Class 3: AI & Trade-offs"
+  date: 2026-09-01
+  publisher:
+    name: "Lecture, CIS 4250: Ethical Issues and Professional Conduct, University of South Florida"
+    location: "Tampa"
+
+cf-class-5:
+  type: misc
+  author: "Chagal-Feferkorn, Karni"
+  title: "Class 5: Legal Liability"
+  date: 2026-09-08
+  publisher:
+    name: "Lecture, CIS 4250: Ethical Issues and Professional Conduct, University of South Florida"
+    location: "Tampa"
+
+cf-class-6:
+  type: misc
+  author: "Chagal-Feferkorn, Karni"
+  title: "Class 6: Legal Liability"
+  date: 2026-09-10
+  publisher:
+    name: "Lecture, CIS 4250: Ethical Issues and Professional Conduct, University of South Florida"
+    location: "Tampa"
+
+cf-class-8:
+  type: misc
+  author: "Chagal-Feferkorn, Karni"
+  title: "Class 8: Privacy"
+  date: 2026-09-17
+  publisher:
+    name: "Lecture, CIS 4250: Ethical Issues and Professional Conduct, University of South Florida"
+    location: "Tampa"
+
+cf-class-9:
+  type: misc
+  author: "Chagal-Feferkorn, Karni"
+  title: "Class 9: Privacy"
+  date: 2026-09-22
+  publisher:
+    name: "Lecture, CIS 4250: Ethical Issues and Professional Conduct, University of South Florida"
+    location: "Tampa"
+
+cf-class-10:
+  type: misc
+  author: "Chagal-Feferkorn, Karni"
+  title: "Class 10: Privacy"
+  date: 2026-09-24
+  publisher:
+    name: "Lecture, CIS 4250: Ethical Issues and Professional Conduct, University of South Florida"
+    location: "Tampa"
+
+cf-class-11:
+  type: misc
+  author: "Chagal-Feferkorn, Karni"
+  title: "Class 11: Algorithmic Discrimination"
+  date: 2026-09-29
+  publisher:
+    name: "Lecture, CIS 4250: Ethical Issues and Professional Conduct, University of South Florida"
+    location: "Tampa"
+
+cf-class-12:
+  type: misc
+  author: "Chagal-Feferkorn, Karni"
+  title: "Class 12: Algorithmic Discrimination"
+  date: 2026-10-01
+  publisher:
+    name: "Lecture, CIS 4250: Ethical Issues and Professional Conduct, University of South Florida"
+    location: "Tampa"
+
+cf-class-15:
+  type: misc
+  author: "Chagal-Feferkorn, Karni"
+  title: "Class 15: Encryption & Security"
+  date: 2026-10-13
+  publisher:
+    name: "Lecture, CIS 4250: Ethical Issues and Professional Conduct, University of South Florida"
+    location: "online"
+
+cf-class-21:
+  type: misc
+  author: "Chagal-Feferkorn, Karni"
+  title: "Class 21: Risk Analysis & Ethical Processes"
+  date: 2026-11-03
+  publisher:
+    name: "Lecture, CIS 4250: Ethical Issues and Professional Conduct, University of South Florida"
+    location: "Tampa"
+
+cf-class-22:
+  type: misc
+  author: "Chagal-Feferkorn, Karni"
+  title: "Class 22: Risk Analysis & Ethical Processes"
+  date: 2026-11-05
+  publisher:
+    name: "Lecture, CIS 4250: Ethical Issues and Professional Conduct, University of South Florida"
+    location: "Tampa"
+
+cf-class-23:
+  type: misc
+  author: "Chagal-Feferkorn, Karni"
+  title: "Class 23: Argumentation"
+  date: 2026-11-10
+  publisher:
+    name: "Lecture, CIS 4250: Ethical Issues and Professional Conduct, University of South Florida"
+    location: "Tampa"
+
+final-project-instructions:
+  type: misc
+  title: "Final Project Instructions"
+  date: 2026
+  publisher: "CIS 4250: Ethical Issues and Professional Conduct, University of South Florida. PDF file"
+
+licato-template:
+  type: misc
+  author: "Licato, John"
+  title: "Proposal Template"
+  date: 2026
+  publisher: "Canvas, uploaded by Karni Chagal-Feferkorn. Microsoft Word file"
+  url: "https://usflearn.instructure.com"
+
+usf-cse-raymond-james:
+  type: article
+  title: "CSE Students Attended Presentation about Computing Careers at Raymond James"
+  date: 2024-04-02
+  url:
+    value: "https://www.usf.edu/engineering/news/2024/cse/raymond_james_mar_19.aspx"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "USF College of Engineering News"
+    publisher: "University of South Florida"
+
+delamarter2025:
+  type: article
+  author: "Delamarter, Cassidy"
+  title: "USF Bellini College of Artificial Intelligence, Cybersecurity and Computing to Ignite Tampa Bay's Tech Talent"
+  date: 2025-04-28
+  url:
+    value: "https://www.usf.edu/news/2025/usf-bellini-college-to-ignite-tampa-bays-tech-talent.aspx"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "USF News"
+    publisher: "University of South Florida"
+
+usf-alumni-m365:
+  type: article
+  title: "Discontinuing Microsoft 365 Accounts for Alumni"
+  date: 2023-10-12
+  url:
+    value: "https://www.usf.edu/it-updates/2023/alumni-discontinue.aspx"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "USF Information Technology"
+    publisher: "University of South Florida"
+
+maready2026:
+  type: article
+  author: "Maready, Jeremy"
+  title: "Bellini College Launches Tech Career Advancement Program to Prepare Students for Technology Careers"
+  date: 2026-09-11
+  url:
+    value: "https://www.usf.edu/ai-cybersecurity-computing/news/2026/bellini-college-launches-tech-career-advancement-program-to-prepare-students-for-technology-careers.aspx"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Bellini College of Artificial Intelligence, Cybersecurity and Computing"
+    publisher: "University of South Florida"
+
+usf-factbook:
+  type: report
+  title: "Pocket Fact Book 2025-2026"
+  date: 2025
+  publisher: "Office of Decision Support, University of South Florida"
+  url:
+    value: "https://www.usf.edu/ods/documents/factbooks/factbook-2025-26-final_web.pdf"
+    date: 2026-10-20
+
+usf-cchip-021:
+  type: article
+  title: "Research CCHIP #021: Assignment of Indirect Costs (F&A) Rates"
+  date: 2021-08-17
+  url:
+    value: "https://www.usf.edu/research-innovation/research-support/sponsored-research/cchip-021.aspx"
+    date: 2026-11-19
+  parent:
+    type: newspaper
+    title: "USF Research & Innovation"
+    publisher: "University of South Florida"
+
+smith2023:
+  type: article
+  author: "Smith, Donna"
+  title: "USF Empowers First-Generation Students to Achieve Their Dreams"
+  date: 2023-11-08
+  url:
+    value: "https://www.usf.edu/news/2023/usf-empowers-first-generation-students-to-achieve-their-dreams.aspx"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "USF News"
+    publisher: "University of South Florida"
+
+usf-helene:
+  type: article
+  title: "USF Update on Hurricane Helene"
+  date: 2024-09
+  url:
+    value: "https://usf.edu/news/2024/usf-weather-update-sept-2024.aspx"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "USF News"
+    publisher: "University of South Florida"
+
+usf-milton:
+  type: article
+  title: "USF Update on Hurricane Milton"
+  date: 2024-10-15
+  url:
+    value: "https://www.usf.edu/news/2024/usf-update-on-tropical-storm-milton.aspx"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "USF News"
+    publisher: "University of South Florida"
+
+# News, law-firm reports, industry, and other web sources
+
+acm-code:
+  type: article
+  title: "ACM Code of Ethics and Professional Conduct"
+  date: 2018-06-22
+  url:
+    value: "https://www.acm.org/code-of-ethics"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Association for Computing Machinery"
+
+greenhouse-custom-question:
+  type: article
+  title: "Add a Custom Application Question to a Job Post"
+  date: 2026-03-02
+  url:
+    value: "https://support.greenhouse.io/hc/en-us/articles/360025222851-Add-a-custom-application-questions-to-a-job-post"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Greenhouse Support"
+
+greenhouse-ai-trust:
+  type: article
+  title: "An AI Trust Crisis: 70% of Hiring Managers Trust AI to Make Faster and Better Hiring Decisions, Only 8% of Job Seekers Call It Fair"
+  date: 2025-11-19
+  url:
+    value: "https://www.greenhouse.com/newsroom/an-ai-trust-crisis-70-of-hiring-managers-trust-ai-to-make-faster-and-better-hiring-decisions-only-8-of-job-seekers-call-it-fair"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Greenhouse"
+
+alobeid2024:
+  type: article
+  author: "Alobeid, Dinah"
+  title: "Ghosting, Ghost Jobs and Bots: Candidates Reveal Their Top Challenges in the Greenhouse 2024 State of Job Hunting Report"
+  date: 2024-12-10
+  url:
+    value: "https://www.greenhouse.com/blog/greenhouse-2024-state-of-job-hunting-report"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Greenhouse"
+
+brower2026:
+  type: article
+  author: "G. Brower et al."
+  title: "DOJ Opines that EEOC's Title VII Disparate Impact Framework Is Unconstitutional"
+  date: 2026-06-17
+  url:
+    value: "https://www.bhfs.com/insight/doj-opines-that-eeocs-title-vii-disparate-impact-framework-is-unconstitutional/"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Brownstein Hyatt Farber Schreck"
+
+cooley-mobley:
+  type: article
+  title: "California Federal Court Clears Path for Software Developers' Potential Employment Discrimination Liability"
+  date: 2024-07-24
+  url:
+    value: "https://www.cooley.com/news/insight/2024/2024-07-24-california-federal-court-clears-path-for-software-developers-potential-employment-discrimination-liability"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Cooley"
+
+careersource-tb:
+  type: article
+  title: "CareerSource Tampa Bay"
+  url:
+    value: "https://careersourcetampabay.com"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "CareerSource Tampa Bay"
+
+chen-humanizer:
+  type: repository
+  author: "Chen, Siqi"
+  title: "Humanizer (version 3.1.0)"
+  date: 2026
+  publisher: "GitHub"
+  url:
+    value: "https://github.com/blader/humanizer"
+    date: 2026-11-09
+
+duanemorris-mobley:
+  type: article
+  title: "The Class Action Weekly Wire, Episode 166: Job Applicants Seek Class Certification in Mobley v. Workday AI Bias Suit"
+  date: 2026-09-25
+  url:
+    value: "https://blogs.duanemorris.com/classactiondefense/tag/mobley-v-workday/"
+    date: 2026-11-09
+  parent:
+    type: newspaper
+    title: "Duane Morris Class Action Defense Blog"
+
+dawson2026:
+  type: article
+  author: "Dawson, Anastasia"
+  title: "CareerSource Tampa Bay to Close Brandon-Area Center"
+  date: 2026-08-11
+  url:
+    value: "https://www.businessobserverfl.com/news/2026/aug/11/careersource-close-brandon-center/"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Business Observer"
+
+ogletree-eeoc-agenda:
+  type: article
+  title: "The EEOC's Regulatory Agenda: 10 Signs of Intent"
+  date: 2026-07-07
+  url:
+    value: "https://ogletree.com/insights-resources/blog-posts/the-eeocs-regulatory-agenda-10-signs-of-intent/"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Ogletree Deakins"
+
+apsa-ejobs:
+  type: article
+  title: "eJobs Job Market Signaling"
+  url:
+    value: "https://apsanet.org/careers/ejobs/ejobs-faq/ejobs-job-market-signaling/"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "American Political Science Association"
+
+gartner-trust:
+  type: article
+  title: "Gartner Survey Shows Just 26% of Job Applicants Trust AI Will Fairly Evaluate Them"
+  date: 2025-07-31
+  url:
+    value: "https://www.gartner.com/en/newsroom/press-releases/2025-07-31-gartner-survey-shows-just-26-percent-of-job-applicants-trust-ai-will-fairly-evaluate-them"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Gartner"
+
+greenhouse-clear:
+  type: article
+  title: "Greenhouse and CLEAR Announce Partnership to Enable Candidate Verification"
+  date: 2025-06-12
+  url:
+    value: "https://www.greenhouse.com/newsroom/greenhouse-and-clear-announce-partnership-to-enable-candidate-verification"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Greenhouse"
+
+greenhouse-dream-job:
+  type: article
+  title: "Greenhouse Launches Dream Job to Fix Job Hunting and Boost Candidates' Chances of Getting Hired"
+  date: 2025-06-05
+  url:
+    value: "https://www.greenhouse.com/newsroom/greenhouse-launches-dream-job-to-fix-job-hunting-and-boost-candidates-chances-of-getting-hired"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Greenhouse"
+
+haas2026:
+  type: article
+  author:
+    - "Haas, Lukas"
+    - "Tadepalli, Srinivas"
+  title: "Deep Research Max: A Step Change for Autonomous Research Agents"
+  date: 2026-04-21
+  url:
+    value: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/next-generation-gemini-deep-research/"
+    date: 2026-11-09
+  parent:
+    type: newspaper
+    title: "The Keyword"
+    publisher: "Google"
+
+hire-standard:
+  type: report
+  title: "The Hire Standard: Greenhouse Benchmark Report"
+  date: 2026-03
+  publisher: "Greenhouse Software"
+  url:
+    value: "https://cdn.prod.website-files.com/6668a687e71e2722fccb8357/69c6a67c710b821d52b0d5d3_Greenhouse_Benchmark_Report_March2026_NorthAmerica.pdf"
+    date: 2026-10-20
+
+linkedin-premium:
+  type: article
+  title: "How to Get a Job Faster with LinkedIn Premium"
+  url:
+    value: "https://premium.linkedin.com/careers/get-hired-faster"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "LinkedIn Premium"
+
+hutchinson2023:
+  type: article
+  author: "Hutchinson, Andrew"
+  title: "Sociable: LinkedIn Looks to Help Candidates Stand Out with 'Top Choice' Job Application Option"
+  date: 2023-10-23
+  url:
+    value: "https://www.hrdive.com/news/linkedin-looks-help-candidates-stand-top-choice-job-application/697629/"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "HR Dive"
+
+ogletree-illinois:
+  type: article
+  title: "Illinois Postpones Proposed Regulations on AI in Employment"
+  date: 2026-06-04
+  url:
+    value: "https://ogletree.com/insights-resources/blog-posts/illinois-postpones-proposed-regulations-on-ai-in-employment/"
+    date: 2026-11-09
+  parent:
+    type: newspaper
+    title: "Ogletree Deakins"
+
+ebg-colorado:
+  type: article
+  title: "Inside Colorado's Senate Bill 26-189: Impacts and Implications for Employers"
+  date: 2026-05-26
+  url:
+    value: "https://www.ebglaw.com/workforce-bulletin/inside-colorados-senate-bill-26-189-impacts-and-implications-for-employers"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Epstein Becker Green Workforce Bulletin"
+
+johnson2026:
+  type: article
+  author: "Johnson, Matt"
+  title: "Workday Faces Class Bid Over AI Hiring Bias Claims"
+  date: 2026-09-21
+  url:
+    value: "https://www.lawyer-monthly.com/2026/09/workday-faces-class-bid-over-ai-hiring-bias-claims/"
+    date: 2026-11-09
+  parent:
+    type: newspaper
+    title: "Lawyer Monthly"
+
+kelly2026:
+  type: article
+  author:
+    - "Kelly, T. Scott"
+    - "Shivers, Nonnie L."
+  title: "EEOC Sends OIRA Final Rule Rescinding Uniform Guidelines on Employee Selection Procedures"
+  date: 2026-10-21
+  url:
+    value: "https://ogletree.com/insights-resources/blog-posts/eeoc-sends-oira-final-rule-rescinding-uniform-guidelines-on-employee-selection-procedures/"
+    date: 2026-11-09
+  parent:
+    type: newspaper
+    title: "Ogletree Deakins"
+
+azadian-kistler:
+  type: article
+  title: "Kistler v. Eightfold AI Lawsuit: FCRA Case Updates"
+  date: 2026-10-20
+  url:
+    value: "https://azadianlawgroup.com/ai-hiring-cases/kistler-et-al-v-eightfold-ai-inc-applicant-scores-and-consumer-reports/"
+    date: 2026-11-09
+  parent:
+    type: newspaper
+    title: "Azadian Law Group"
+
+lazzarotti2026:
+  type: article
+  author:
+    - "Lazzarotti, Joseph J."
+    - "Avelino, Débora"
+  title: "Colorado's AI Rules Come Into Focus: Draft Regulations Preview New Employer Duties"
+  date: 2026-11-03
+  url:
+    value: "https://www.workplaceprivacyreport.com/2026/11/articles/artificial-intelligence/colorados-ai-rules-come-into-focus-draft-regulations-preview-new-employer-duties/"
+    date: 2026-11-09
+  parent:
+    type: newspaper
+    title: "Workplace Privacy, Data Management & Security Report"
+    publisher: "Jackson Lewis"
+
+niderost2025:
+  type: article
+  author: "Niderost, SJ"
+  title: "Key Takeaways from the 2026 Recruiting Benchmarks Report"
+  date: 2025-12-01
+  url:
+    value: "https://www.gem.com/blog/key-takeaways-from-the-2026-recruiting-benchmarks-report"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Gem"
+
+ochs2026:
+  type: article
+  author:
+    - "Ochs, Danielle"
+    - "Zagger, Zachary V."
+  title: "California Governor Signs 3 Bills Targeting AI and Workplace Surveillance"
+  date: 2026-10-01
+  url:
+    value: "https://ogletree.com/insights-resources/blog-posts/california-governor-signs-3-bills-targeting-ai-and-workplace-surveillance/"
+    date: 2026-11-09
+  parent:
+    type: newspaper
+    title: "Ogletree Deakins"
+
+didit-pricing:
+  type: article
+  title: "Pricing"
+  url:
+    value: "https://didit.me/pricing"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Didit"
+
+greenhouse-release-notes:
+  type: article
+  title: "Release Notes February 2026"
+  date: 2026-02
+  url:
+    value: "https://support.greenhouse.io/hc/en-us/articles/47028491519387-Release-notes-February-2026"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Greenhouse Support"
+
+royle2026:
+  type: article
+  author: "Royle, Orianna Rosa"
+  title: "CEO of the Top-Rated Hiring Platform Says the Job Market Is So Bad That Candidates Are Paying \\$20 to Mass Apply and Driving Bosses Crazy with Spam"
+  date: 2026-07-27
+  url:
+    value: "https://fortune.com/2026/07/27/greenhouse-ceo-daniel-chait-ai-doom-loop-job-seekers-spam-interview-applications-unemployment/"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Fortune"
+
+veriff-plans:
+  type: article
+  title: "Self-Serve Plans"
+  url:
+    value: "https://www.veriff.com/plans/self-serve"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Veriff"
+
+sidley-bipa:
+  type: article
+  title: "Seventh Circuit Limits Potential Damages Under BIPA, Holds 2024 Amendment Applies Retroactively"
+  date: 2026-04-08
+  url:
+    value: "https://datamatters.sidley.com/2026/04/08/seventh-circuit-limits-potential-damages-under-bipa-holds-2024-amendment-applies-retroactively/"
+    date: 2026-11-09
+  parent:
+    type: newspaper
+    title: "Data Matters"
+    publisher: "Sidley Austin"
+
+aea-signal:
+  type: article
+  title: "Signaling for Interviews in the Economics Job Market"
+  url:
+    value: "https://www.aeaweb.org/joe/signal"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Job Openings for Economists"
+    publisher: "American Economic Association"
+
+sjouwerman2024:
+  type: article
+  author: "Sjouwerman, Stu"
+  title: "How a North Korean Fake IT Worker Tried to Infiltrate Us"
+  date: 2024-07-23
+  url:
+    value: "https://blog.knowbe4.com/how-a-north-korean-fake-it-worker-tried-to-infiltrate-us"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "KnowBe4 Security Awareness Training Blog"
+
+wsgr-antitrust:
+  type: article
+  title: "2026 Antitrust Year in Preview: Labor Markets"
+  date: 2026-01-22
+  url:
+    value: "https://www.wsgr.com/en/insights/2026-antitrust-year-in-preview-labor-markets.html"
+    date: 2026-11-09
+  parent:
+    type: newspaper
+    title: "Wilson Sonsini"
+
+vahdat2025:
+  type: article
+  author:
+    - "Vahdat, Amin"
+    - "Dean, Jeff"
+  title: "How Much Energy Does Google's AI Use? We Did the Math"
+  date: 2025-08-21
+  url:
+    value: "https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Google Cloud Blog"
+    publisher: "Google"
+
+mlex-workday:
+  type: article
+  title: "Workday Fights Class Certification in AI Hiring Bias Lawsuit in US"
+  date: 2026-11-10
+  url:
+    value: "https://www.mlex.com/mlex/articles/2548824"
+    date: 2026-11-19
+  parent:
+    type: newspaper
+    title: "MLex"
+
+tbp-workforce:
+  type: article
+  title: "Workforce"
+  url:
+    value: "https://www.tampabay.org/workforce/"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Tampa Bay Partnership"
+
+yona2026:
+  type: article
+  author: "Yona, Kit"
+  title: "Proposed Class Action Lawsuit Targets Eightfold's AI Hiring Platform"
+  date: 2026-01-23
+  url:
+    value: "https://www.findlaw.com/legalblogs/courtside/proposed-class-action-lawsuit-targets-eightfolds-ai-hiring-platform/"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "FindLaw"
+
+you2025:
+  type: article
+  author: "You, Josh"
+  title: "How Much Energy Does ChatGPT Use?"
+  date: 2025-02-07
+  url:
+    value: "https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use"
+    date: 2026-10-20
+  parent:
+    type: newspaper
+    title: "Gradient Updates"
+    publisher: "Epoch AI"
+
+# Generative AI use (see the appendix)
+
+claude-audit:
+  type: article
+  title: "Audit of this report and proposed edits by section"
+  url: "https://github.com/trevorflahardy/signal-report"
+  parent:
+    type: newspaper
+    title: "Claude"
+    publisher: "Claude Fable 5.2 and Claude Opus 5.5, Anthropic, Nov. 24-Dec. 1, 2026"
+
+claude-factcheck:
+  type: article
+  title: "Claim-by-claim fact-check of research reports R1 to R8 against primary sources"
+  url: "https://drive.google.com/drive/folders/1-KtzWg6RXNEzHBEuN9mMx1Iim-smH_Oh"
+  parent:
+    type: newspaper
+    title: "Claude"
+    publisher: "Claude Opus 5.5, Anthropic, Oct. 7-8, 2026"
+
+claude-closing:
+  type: article
+  title: "Closing open items, legal-status recheck, style review, and Typst typesetting for this report"
+  url: "https://claude.ai/code/session_01CFicLEqyfw1dR262pSWJpi"
+  parent:
+    type: newspaper
+    title: "Claude"
+    publisher: "Claude Opus 5.5, Anthropic, Nov. 9, 2026"
+
+claude-final-revision:
+  type: article
+  title: "Final revision of this report against the course material and the rubric, with a recheck of sources and statuses"
+  url: "https://claude.ai/code/session_01CFicLGZubDfaCvo33shece"
+  parent:
+    type: newspaper
+    title: "Claude"
+    publisher: "Claude Fable 5.2, Anthropic, Nov. 19, 2026"
+
+claude-planning:
+  type: article
+  title: "Planning tabs and an early draft of Alternate Positions Considered in the team's \"In Class Tasks\" Google Doc"
+  url: "https://claude.ai/chat/539213d7-e084-4b4f-97b9-7fc6baafe640"
+  parent:
+    type: newspaper
+    title: "Claude"
+    publisher: "Claude Opus 5.5, Anthropic, Oct. 15, 2026"
+
+claude-research-brief:
+  type: article
+  title: "Research on technology and the workforce in 2026 and a project brief ranking eight ideas"
+  url: "https://claude.ai/chat/6ca4fb55-9358-4fd4-90af-bf3d8b49aa70"
+  parent:
+    type: newspaper
+    title: "Claude"
+    publisher: "Claude Opus 5.5, Anthropic, Oct. 1, 2026"
+
+gemini-reports:
+  type: article
+  title: "Research reports R1 to R8 on the Signal proposal, generated in the Gemini app from the prompts in the team's research folder"
+  url: "https://drive.google.com/drive/folders/1-KtzWg6RXNEzHBEuN9mMx1Iim-smH_Oh"
+  parent:
+    type: newspaper
+    title: "Gemini Deep Research"
+    publisher: "Google, Oct. 7-8, 2026"
+
+claude-drafting:
+  type: article
+  title: "Source verification, report draft, and review rounds for this report"
+  url: "https://claude.ai/chat/fab64f72-5271-42d8-bd69-2a413b07f857"
+  parent:
+    type: newspaper
+    title: "Claude"
+    publisher: "Claude Opus 5.5, Anthropic, Oct. 20-27, 2026"

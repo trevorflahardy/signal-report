@@ -13,7 +13,8 @@ typst compile --font-path fonts main.typ signal-report.pdf
 ## Layout
 
 - `main.typ`: the title page fields (from the professor's proposal template), the table of contents, and the section includes, in order.
-- `template.typ`: page and type styles, matching the CNT 4419 class-notes book: 12 pt Crimson Pro body, justified, sans headings in Source Sans 3, one blue accent, and a running header with the current section. Table captions sit above the table. Works Cited uses hanging indents.
+- `template.typ`: page and type styles, matching the CNT 4419 class-notes book: 12 pt Crimson Pro body, justified, sans headings in Source Sans 3, one blue accent, and a running header with the current section. Table captions sit above the table. References are an IEEE numbered list.
+- `refs.yml`: every source, in Typst's Hayagriva bibliography format. `sections/09-references.typ` prints the ones the text cites, in IEEE style, numbered in order of first citation.
 - `fonts/`: vendored Crimson Pro and Source Sans 3 with their licenses.
 - `sections/`: one file per template section. Body paragraphs have one sentence per line, so `git diff` shows changes sentence by sentence. A single line break inside a paragraph does not show up in the PDF. A blank line starts a new paragraph.
 
@@ -23,6 +24,7 @@ typst compile --font-path fonts main.typ signal-report.pdf
 - Tables are `#figure(kind: table, caption: [...], table(...))`. The first argument after `columns:` is the header row.
 - `#table-note[...]` adds the small note under a table.
 - Web addresses are `#link("https://...")[text]`.
+- Citations are `@key`, where the key is an entry in `refs.yml`. `@key[p. 12]` adds a page, giving [n, p. 12]. To add a source, add an entry to `refs.yml` and cite it.
 
 ## History
 
