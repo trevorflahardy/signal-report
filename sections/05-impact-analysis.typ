@@ -92,8 +92,7 @@ Trust in automated evaluation is low: only 26% of job candidates in a 2025 Gartn
 For people entering work, a signal is a different kind of thing from AI evaluation, because it is information the applicant chooses to send.
 Signal also never penalizes assistive writing tools, which matters for people with a disability, whose employment-population ratio, the share of a group with a job, was 22.8% in 2025, against 65.2% for people without one, 11-month averages not strictly comparable with other years @bls-disability.
 
-There are societal risks as well.
-Signals could give insiders an advantage and leave first-generation students behind.
+Signal carries societal risks as well. It could give insiders an advantage and leave first-generation students behind.
 Coaching that starts with first-generation students and monthly expiry are meant to narrow that gap.
 Signals could also come to feel mandatory, so the portal never labels an application unsignaled.
 And a student who reveals a top choice could lose bargaining power at the offer stage, which onboarding warns about.
@@ -142,24 +141,20 @@ We checked Signal against 14 principles from all three sections of the Code (tab
 Signal still conflicts with the Code in five places.
 For each one we give the reason we accept it.
 
-The first is honesty.
-Anonymous tokens make transfers possible, which means a tag can misstate who sent a signal and strains Principle 1.3.
+The first is honesty: anonymous tokens make transfers possible, which means a tag can misstate who sent a signal and strains Principle 1.3.
 We accept that because in anonymous mode unlinkable tokens let Signal keep no record linking students to jobs, following Principle 1.6's rule that "only the minimum amount of personal information necessary should be collected in a system" @acm-code.
 
-The second is inclusion.
-The pilot excludes everyone who is not a Bellini student or recent graduate.
+The second is inclusion, because the pilot is open only to Bellini students and recent graduates.
 Principle 1.4 warns that "failure to design for inclusiveness and accessibility may constitute unfair discrimination," and Principle 3.7 asks for "policies for fair system access, including for those who may have been excluded" @acm-code.
 A small, non-biometric pilot is what 10 graduates can build and test responsibly in six months, and the alternative that reaches more people, an ID and selfie check, would exclude a different group.
 We name the groups the pilot leaves out and plan to extend eligibility in phase 2.
 
-The third and fourth are about data.
-The voluntary demographic surveys collect sensitive data that Principle 1.6 would have us avoid.
+The third and fourth are about data. The voluntary demographic surveys collect sensitive data that Principle 1.6 would have us avoid.
 We keep them, since without them no one can tell whether verification or signals work worse for some groups, as Principles 1.4 and 2.5 require, but they stay voluntary and separate from tokens.
 Employer outcome reports collect hiring data too.
 They are the only way to tell whether employers ignore signals, and they carry no applicant names.
 
-The fifth is priority.
-Principle 1.1 gives priority to the less advantaged, while Signal gives everyone the same three signals.
+The fifth is priority: Principle 1.1 puts the less advantaged first, while Signal gives everyone the same three signals.
 Extra help comes through coaching instead, because weighting signals by background would require tying sensitive data to each student's signals and would label students. Coaches learn that a student is first-generation only if the student says so.
 
 Principle 2.9 adds that "in cases where misuse or harm are predictable or unavoidable, the best option may be to not implement the system" @acm-code.
@@ -176,7 +171,7 @@ We applied it to the ID-and-selfie version, which we did not build, and we apply
     [Identity data is kept longer or used for more than eligibility (1.6)], [Keyed hashes and counts; separate approved stores (table 2); USF's retention schedule], [Weekly check of stores and retention dates by the security engineer; third-party privacy audit before launch and at the end], [Any identity-linked record outside its approved store or past its retention date pauses issuance],
     [Applicants avoid legitimate AI help out of fear (1.2)], [Onboarding says Signal does not check authorship and that employers set their own AI rules], [Onboarding and exit surveys], [Over 15% report avoiding assistive tools: onboarding is rewritten and retested],
     [Employers ignore signals (1.3)], [Publish review rates and response times; optional 10-day pledge; refunds for jobs that close unreviewed], [Share of signaled applications a person reviewed, from the outcome reports], [An employer under 50% for two reports in a row, as the participation agreement counts them, is paused; under 50% pilot-wide means redesign],
-    [Employers reject, filter out, or skip applications without a signal (1.4)], [The agreement bans it; the portal never labels an application unsignaled; onboarding check of hiring-system rules], [Unsignaled review rate versus the employer's pre-pilot rate, which can show skipping but not rejection after a read], [A drop past the table 3 threshold pauses that employer],
+    [Employers reject, filter out, or skip applications without a signal (1.4)], [The agreement bans it; the portal never labels an application unsignaled; onboarding check of hiring-system rules], [Unsignaled review rate versus the employer's pre-pilot rate, which can show skipping; a rejection after a read stays invisible], [A drop past the table 3 threshold pauses that employer],
     [Signals are sold or given away (1.3)], [Terms ban transfers; single-use tokens and codes; monthly expiry], [Mismatch reports (a lower bound) and the anonymous exit survey], [Mismatch reports past the table 3 threshold switch the pilot to account-bound signals],
     [First-generation students use fewer signals (1.4)], [Peer coaching that reaches first-generation students first; monthly expiry], [Self-reported signal use by first-generation status, in a short anonymous poll at the end of August and in the exit survey], [A gap over 15 points with 30 or more respondents adds a second coaching round; smaller groups go to the advisory board],
     [Breach of Signal's servers (2.9)], [Signal's own cloud deployment, with no identity vendor; only the records in table 2 stored], [Penetration tests and security monitoring], [Any breach of personal information pauses issuance and triggers notice under the Florida Information Protection Act],
@@ -194,5 +189,5 @@ The register follows the Responsible AI pillars from class as well.
 For the lifecycle pillar, monitoring runs from launch through handoff.
 Governance comes from the charter, which bans charging applicants, and from an advisory board of a student, a disability services representative, an employer, a privacy expert, and a labor representative, which reviews any fee or design change.
 Cross-functional dialogue happens when that board, outside counsel, and the IRB each review the design.
-Alternate Positions sets out the main objections to each of our choices, as the dialectics pillar asks, and because monthly gates can stop the pilot, the plan follows the last pillar: progression, not perfection.
+Alternate Positions sets out the main objections to each of our choices, as the dialectics pillar asks, and because monthly gates can stop the pilot, the plan follows the last pillar, progression over perfection.
 Each row also applies the liability advice from class: think about who can be harmed, take measures to reduce the risk, and document them.

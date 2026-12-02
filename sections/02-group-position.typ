@@ -17,8 +17,7 @@ Spending one on a job application tells that employer the job was one of at most
 USF confirms eligibility itself, through the university login for students and a check by its Career Services office for recent graduates, and the pilot runs at Bellini alone.
 
 Signal addresses the interest problem and nothing else.
-It is not a fraud screen; it does not stop stolen-identity schemes, and it tells employers nothing about ability.
-Employers judge both with their own checks.
+Fraud and ability stay with employers. Signal cannot stop a stolen-identity scheme or measure skill, and employers judge both with their own checks.
 
 === Five Conflicts in the Design
 
@@ -51,7 +50,8 @@ To close that hole we fixed a ranking once and held every later choice to it: ri
 
 Rights come first: consent, privacy, and equal treatment of everyone eligible, the deontological concerns, are limits that no utilitarian gain can override.
 Fair access, the Rawlsian concern, comes second.
-We treat it as a duty and not a limit, because every version we could build in six months leaves someone out; the duty shapes who gets help first and is the reason to reach past Bellini.
+A limit is something a design must never break, and every version we could build in six months leaves someone out, so fair access cannot be one.
+We treat it as a duty: it shapes who gets help first and is the reason to reach past Bellini.
 Inside those limits and under that duty we choose the design that does the most good, which is where the utilitarian count gets its say.
 
 That ranking settles both disagreements above.
@@ -60,10 +60,8 @@ On bidding, equal treatment outranks information, so every signal is worth the s
 In both cases the utilitarian gain was real, and we gave it up.
 
 The two remaining theories govern how we run the pilot.
-Virtue ethics asks for honesty and care.
-Honesty means saying plainly what Signal cannot do.
-Care means watching for the students who could get the least out of it. A student who is the first in the family to attend college may have fewer people to ask where a signal is best spent, so the pilot includes peer coaching on using signals, offered to first-generation students first.
-The capabilities approach asks what a person is actually able to do, and it bears most on the eligibility check.
+Virtue ethics asks for honesty, which means saying plainly what Signal cannot do, and for care, which means watching for the students who could get the least out of it. A student who is the first in the family to attend college may have fewer people to ask where a signal is best spent, so the pilot includes peer coaching on using signals, offered to first-generation students first.
+The capabilities approach asks what a person is able to do, and it bears most on the eligibility check.
 A student wrongly blocked at sign-in loses the ability to signal at all, so we count failed checks and act when they pass a set rate (see table 6 in Impact Analysis).
 
 Fair access, second in that ranking, is the duty our own design meets least well.
@@ -85,12 +83,11 @@ Several smaller rules follow from the same position, because showing interest is
 A missing signal is never a reason to reject an application, though an employer may read signaled applications first, so going without one can cost a place in line.
 Unused signals expire at the end of each month, but Signal never spends one on anyone's behalf.
 A signal spent by an AI agent counts if the student allowed it; only the student's login collects the month's three, which caps an agent at three, though Signal cannot tell who chose the job.
-And Signal stays free for applicants.
+Signal also stays free for applicants.
 
 === Beyond Compliance
 
-One question from class is whether complying with the law is enough.
-For Signal it is not.
+Complying with the law would still leave gaps.
 Signal could satisfy every law we review under Legal Compliance (table 4) and still disadvantage first-generation students or people outside the university, so it adds four things no law requires: a charter that keeps it free to applicants, coaching, published audits, and set thresholds that force a review.
 
 We also learned in class that code is itself a set of decisions about what its users can and cannot do.
