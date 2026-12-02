@@ -115,9 +115,9 @@ Key rotation is how unused signals expire.
 
 We should be exact about one word.
 The keyed hash is de-identified, not anonymous: anyone with the key and a list of USF IDs could re-link records.
-In class we distinguished removing an identifier from removing it irreversibly and discussed data leaks and court orders as ways stored data gets out @cf-class-10.
-The government generally obtains stored data with a warrant @cf-class-15, but the separations described above mean that in anonymous mode no stored record links students to jobs, so there is nothing of that kind to hand over.
-In table 2 we answer the four exposure questions from class (who sees the information, what details, in what context, and for how long) @cf-class-9 for each part of Signal.
+In class we distinguished removing an identifier from removing it irreversibly and discussed data leaks and court orders as ways stored data gets out.
+The government generally obtains stored data with a warrant, but the separations described above mean that in anonymous mode no stored record links students to jobs, so there is nothing of that kind to hand over.
+In table 2 we answer the four exposure questions from class (who sees the information, what details, in what context, and for how long) for each part of Signal.
 
 #figure(
   kind: table,
@@ -217,7 +217,7 @@ Students may hold back before fall classes, so outreach starts in month 4. We re
 Transfers past the 2% trigger switch the pilot to account-bound signals.
 The last problem is money: funding ends with the grant, and Continuing Support sets out the plan for after it.
 
-Two points from the risk-analysis lecture shaped this list @cf-class-21.
+Two points from the risk-analysis lecture shaped this list.
 A risk estimate can go wrong by assuming perfect human behavior, so most backups are triggered by a missed approval or by a number we collect, and not by someone deciding to speak up; the manual path and outreach run from the start. Some of those numbers come from employers, so the report asks about every code, and a missed report is itself a trigger.
 And failures that share a cause do not happen one at a time.
 The login, the registrar, Career Services, and the IRB are all USF, so a single slow quarter at the university could delay all four.
@@ -262,7 +262,7 @@ What six months can show is whether employers act on signals at all.
 If signaled applications are neither reviewed at least five points more often nor answered sooner than unsignaled ones at the same employers, we will report no evidence that signals changed employer behavior and will not recommend continuing.
 If that test passes but fewer than half of all codes made were reviewed, the comparison does not count in Signal's favor, and we would recommend continuing only with a redesigned employer side. A larger gap would still be an association, for the same reason.
 
-Because overall accuracy can hide gaps between groups @cf-class-12, we report verification in two directions: eligible people wrongly blocked, by group, and ineligible sign-ups wrongly admitted, as a test result without groups.
+Because overall accuracy can hide gaps between groups, we report verification in two directions: eligible people wrongly blocked, by group, and ineligible sign-ups wrongly admitted, as a test result without groups.
 We count people wrongly blocked at the issuer and in the manual-path log, and with consent, Career Services contacts students who fail. A student who fails at USF's own login and never asks for help appears in neither, so the count is a lower bound.
 We test wrongful admission in the simulation, with its test login, and Career Services rechecks graduate accounts at the end to catch processing mistakes.
 An error in USF's own enrollment data would pass through the login unseen, and we cannot measure that.
@@ -270,7 +270,7 @@ Group breakdowns come from the voluntary survey, which Career Services also offe
 No single fairness measure fits every decision @abuelyounes2020[p. 2].
 We look for equal failure rates in verification and measure the usage gap in signals, but we set no outcome quotas for employers.
 
-Next to each gap we report the impact ratio from class, one group's rate divided by the highest group's, where under four-fifths is the usual warning sign @cf-class-11. For verification the ratio uses success rates.
+Next to each gap we report the impact ratio from class, one group's rate divided by the highest group's, where under four-fifths is the usual warning sign. For verification the ratio uses success rates.
 Federal guidelines use that ratio as a rule of thumb @cfr-29-1607-4, though the Equal Employment Opportunity Commission (EEOC) listed them for rescission @ogletree-eeoc-agenda.
 On 16 October 2026 the EEOC sent a final rule rescinding their interpretive portions for White House review, with an effective date expected in January 2027 @kelly2026.
 The rule was still under review on 19 November 2026 @oira-ugesp.
@@ -282,7 +282,7 @@ Most hiring and privacy law regulates employers and decision tools.
 Signal is neither, but several laws still reach it.
 Table 4 assumes that USF operates Signal, with statuses current as of 19 November 2026.
 It starts with the questions most likely to decide whether Signal can run, the FCRA and discrimination law (including employment-agency status), then the other rules that reach a USF pilot, and ends with laws that reach only some jobs, other designs, or no part of the pilot.
-In class, Dr. Chagal-Feferkorn described five ways to limit technology's harms: market forces, voluntary standards, policy measures, rules set in advance (ex-ante legislation), and liability after harm (ex-post legal liability) @cf-class-5.
+Class covered five ways to limit technology's harms: market forces, voluntary standards, policy measures, rules set in advance (ex-ante legislation), and liability after harm (ex-post legal liability).
 Signal follows the rules set in advance, and its charter (the written rules that keep it free to applicants), published audits, and review triggers add voluntary standards on top of them.
 
 #figure(
@@ -299,12 +299,12 @@ Signal follows the rules set in advance, and its charter (the written rules that
     [Common Rule for human subjects research], [Research "designed to develop or contribute to generalizable knowledge" @cfr-45-46-102], [IRB approval is the month-3 gate; participants are 18 or older], [The survey and interviews may be exempt @cfr-45-46-104[§ 46.104(d)(2)]; the IRB decides how to review the live pilot],
     [ADA Title II web rule], [USF's web content and apps must meet WCAG 2.1 Level A and AA by 26 April 2027 @cfr-28-35h], [WCAG 2.2 AA audit before launch], [Low],
     [Sherman Act § 1 and the 2025 worker guidelines], [Bars restraints of trade @usc-15-1; sharing employment information "through a third party's tool or product" may be illegal @doj-ftc-antitrust], [No pay, offer, or job-terms data; the employer data shown are review rates, response times, response pledges, and where signals cluster, and counsel reviews that too; more may be obtainable as public records], [Not formally withdrawn as of January 2026 @wsgr-antitrust, and we found no withdrawal through 19 November 2026],
-    [Federal Trade Commission (FTC) Act § 5], [Bars "unfair or deceptive acts or practices" @usc-15-45[§ 45(a)(1)]; the FTC ordered Workado to back up its AI detector's accuracy claims @ftc-workado], [The tag claims only that USF confirmed eligibility and that the applicant, by their own statement, spent a limited signal on this job as a top choice; security claims match the design @cf-class-15], [Uncertain reach to a public university's free pilot; we meet its standard either way],
+    [Federal Trade Commission (FTC) Act § 5], [Bars "unfair or deceptive acts or practices" @usc-15-45[§ 45(a)(1)]; the FTC ordered Workado to back up its AI detector's accuracy claims @ftc-workado], [The tag claims only that USF confirmed eligibility and that the applicant, by their own statement, spent a limited signal on this job as a top choice; security claims match the design], [Uncertain reach to a public university's free pilot; we meet its standard either way],
     [Florida privacy and AI law], [No AI-in-employment statute; the 2026 AI Bill of Rights, which did not address hiring, died in the regular session @fl-sb482, and a version filed for an April 2026 special session also died @fl-sb2d; the Digital Bill of Rights exempts universities @fla-stat-501-703[§ 501.703(2)]], [Breach notice within 30 days if covered personal information is involved @fla-stat-501-171[§ 501.171(4)(a)]], [Graduate sign-in data is the likeliest trigger],
     [Illinois HB 3773], [Since 1 January 2026, employers may not use AI in hiring "that has the effect of subjecting employees to discrimination" and must give notice @ilcs-775-5-2-102], [No AI model in Signal; notice language for jobs located in, or open to applicants in, Illinois], [Proposed rules withdrawn in June 2026 @ogletree-illinois],
     [Colorado SB 26-189], [From 1 January 2027, notice before automated decision technology materially influences a consequential decision @ebg-colorado], [A fixed eligibility rule makes no hiring decision; notice language for Colorado jobs], [Proposed rules revised on 6 October 2026 and heard on 26 October @lazzarotti2026; no final rules posted as of 19 November 2026 @coag-ai],
     [New York City Local Law 144], [Bias audit and notice before using an automated employment decision tool @nyc-aedt], [The tag comes from a fixed rule and a code check, not a model], [New York City jobs excluded unless the employer confirms its audit position],
-    [California rules], [Automated decisionmaking rules from 1 January 2027 @cppa-regs and civil rights rules on automated-decision systems @ca-crd-regs; the "No Robo Bosses Act" @cf-class-12, signed as SB 947 on 30 September 2026 and covering discipline and termination, not hiring, from 1 July 2027 @ochs2026], [Design reference for notice and records], [Doubtful reach to a USF pilot; relevant to California jobs],
+    [California rules], [Automated decisionmaking rules from 1 January 2027 @cppa-regs and civil rights rules on automated-decision systems @ca-crd-regs; the "No Robo Bosses Act", signed as SB 947 on 30 September 2026 and covering discipline and termination, not hiring, from 1 July 2027 @ochs2026], [Design reference for notice and records], [Doubtful reach to a USF pilot; relevant to California jobs],
     [European Union (EU) AI Act], [AI "intended to be used for the recruitment or selection of natural persons" is high-risk @eu-ai-act], [Not binding in Florida; Signal evaluates no one], [High-risk duties now start 2 December 2027 @eu-digital-omnibus],
     [Illinois Biometric Information Privacy Act (BIPA; ID-and-selfie version only)], [\$1,000 per negligent and \$5,000 per intentional or reckless violation, or actual damages if greater @ilcs-740-14-20], [Signal collects no biometrics], [In April 2026 the Seventh Circuit applied a one-recovery-per-person limit retroactively @sidley-bipa],
     [North Korean IT-worker advisories], [Guidance recommends background and biometric checks @state-dprk-guidance and identity checks "throughout the employment of any remote worker" @fbi-dprk-psa], [Signal is not a fraud screen, the agreement says so, and employers keep their own identity checks], [No safe harbor],
@@ -353,15 +353,15 @@ The case would be much stronger against an ID-and-selfie version, whose biometri
 
 The liability framework from class applies to Signal in two directions.
 Students accept terms of use and employers sign the participation agreement, each a contract formed by offer, acceptance, and consideration.
-Our terms do not shift the risk of Signal's errors onto students, because courts may refuse one-sided limitation-of-liability clauses imposed on users with no bargaining power @cf-class-6.
+Our terms do not shift the risk of Signal's errors onto students, because courts may refuse one-sided limitation-of-liability clauses imposed on users with no bargaining power.
 Applicants who never use Signal are third parties whose claims fall under tort.
 Of negligence's four elements (duty, breach, damage, and causation), causation is their hard one, because the employer's own decision stands between Signal and any harm.
 Their realistic claim is disparate impact against an employer that favors signals.
 We accept a duty of care in verification accuracy and data security.
 
-Two of the reasons AI liability is hard also came up in class: the black box and "more players" @cf-class-6.
+Two of the reasons AI liability is hard also came up in class: the black box, and the number of parties who share responsibility for one system.
 The black box does not apply, since Signal's rules are fixed code that anyone can read.
-Signal reduces but does not remove the "more players" problem, so the terms and agreement say whether USF IT, Career Services, the cloud provider, or the employer answers for each part.
+Signal reduces but does not remove the many-parties problem, so the terms and agreement say whether USF IT, Career Services, the cloud provider, or the employer answers for each part.
 Rachum-Twaig argues that existing regimes fit AI-based systems poorly @rachumtwaig2020[p. 1141].
 He proposes a monitoring duty @rachumtwaig2020[p. 1169], emergency brakes @rachumtwaig2020[p. 1170], and ongoing support and patching duties @rachumtwaig2020[p. 1171].
 Signal's metrics and review triggers do the monitoring and braking, and the Continuing Support plan covers ongoing support and patching.
