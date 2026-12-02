@@ -96,13 +96,13 @@ Goodhart's law, which Strathern states as "When a measure becomes a target, it c
 Signal blocks bots and reuse, but it cannot stop a student from giving a signal away, and we measure the transfers we can detect.
 The other risk is the portability trap, in which a solution built for one social context misleads or harms in another @selbst2019.
 Abu-Elyounes makes the same point: "an algorithm that leads to fairer results in college admission cannot necessarily be used to solve problems in hiring" @abuelyounes2020[p. 54].
-Our answer is that the only thing Signal carries from the university to employers is one fact, that the student is eligible, and we treat the pilot as evidence for a next step, not as proof that the design travels.
+Our answer is that the only thing Signal carries from the university to employers is one fact, that the student is eligible, and the pilot can justify only a next step. Each new setting would have to test the design again.
 
 === What We Could Not Resolve
 
 We could not resolve two of these objections.
 Scarce signals may still do the most for applicants who are already ahead, and some employers may not act on signals at all.
-We measure the first only in part, through the first-generation gap described above, which shows who uses signals and not who benefits from them. We measure the second through the share of signaled applications a person reviewed (table 3), and each has a threshold at which we act.
+We measure the first only in part, through the first-generation gap described above, which shows who uses signals and leaves open who benefits from them. We measure the second through the share of signaled applications a person reviewed (table 3), and each has a threshold at which we act.
 All six of us have read this section and agree that it treats these views fairly.
 
 #pagebreak(weak: true)

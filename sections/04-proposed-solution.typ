@@ -56,7 +56,7 @@ Whether that cut volume is contested.
 One review counts about 86 applications each, with a median interview rate of 24.4% at signaled programs and 0.92% at others @alkhouri2025.
 NRMP researchers' slides show average orthopaedic applications falling from 86 in 2022 to 45 in 2025 @byrd2025.
 Signals also pile up at some programs @pletcher2022, which is why we keep signals few and measure where they go.
-And because signals in the interview auction were "most valuable for less desirable firms trying to hire high desirability applicants" @laschever2021[p. 5], we will recruit a mix of employers and not only the best-known names.
+And because signals in the interview auction were "most valuable for less desirable firms trying to hire high desirability applicants" @laschever2021[p. 5], we will recruit mid-size and lesser-known employers alongside the best-known names.
 
 The other way to put a cost back is to charge for each application, and that approach has been tried.
 Charging senders a computing cost per message was proposed against junk mail @dwork1993[p. 139], but Laurie and Clayton concluded that this "proof-of-work" approach "will not be a solution to the problem of spam," because a cost high enough to stop spammers also blocks legitimate senders @laurie2004[p. 1].
@@ -71,8 +71,7 @@ That is a company claim that does not control for who chooses to flag.
 Greenhouse also offers Real Talent, a suite that includes a check by the identity company CLEAR comparing a selfie with a government ID @greenhouse-clear @greenhouse-release-notes.
 LinkedIn lets paying Premium members mark openings as a top choice @linkedin-premium, up to three a month at its 2023 launch @hutchinson2023.
 
-Signal differs from each of them.
-Unlike Dream Job, it works on any hiring system and gives three signals a month instead of one.
+Unlike Dream Job, Signal works on any hiring system and gives three signals a month instead of one.
 It is free, where LinkedIn's top-choice flag requires Premium.
 It asks for no selfie or ID, which Real Talent's CLEAR check uses.
 And it publishes employers' review rates and our own verification failure rates by group, which a vendor has little reason to do.
@@ -108,7 +107,7 @@ Codes are single-use, bound to one job, checked only against the employer's own 
 When the app makes a code it also keeps a private receipt for refunds, and the redemption service stores only a hash of it.
 Key rotation is how unused signals expire.
 
-The keyed hash is de-identified, not anonymous: anyone with the key and a list of USF IDs could re-link records.
+The keyed hash is de-identified, which is weaker than anonymous: anyone with the key and a list of USF IDs could re-link records.
 In class we distinguished removing an identifier from removing it irreversibly and discussed data leaks and court orders as ways stored data gets out.
 The government generally obtains stored data with a warrant, but the separations described above mean that in anonymous mode no stored record links students to jobs, so there is nothing of that kind to hand over.
 In table 2 we answer the four exposure questions from class (who sees the information, what details, in what context, and for how long) for each part of Signal.
@@ -148,7 +147,7 @@ In that mode the portal shows the recruiter the email the signal is bound to, an
 Signals are collected monthly, so a switch in August would take effect with September's signals, and one in September would only shape the next pilot.
 Account-bound mode exposes most transfers, but it tells Signal where each student signaled, which is the record we designed the tokens to avoid.
 The switch is built in month 3 and tested in month 4.
-The consent form and IRB protocol describe both modes from the start, so a switch needs notice, not new consent, and results are reported by mode.
+The consent form and IRB protocol describe both modes from the start, so students have already consented to either one and a switch needs only notice. Results are reported by mode.
 Students hear about a switch before it happens, it covers only signals collected after it, and anyone who does not want to be linked can stop using Signal and keep applying as usual.
 That is how the switch stays inside the rights limit in Group Position: it links no one who did not agree to it.
 
@@ -174,8 +173,8 @@ Employers sign a one-page participation agreement.
 It lets them review signaled applications first, but it bars them from rejecting, filtering out, scoring down, or skipping an application because it lacks a signal, and at onboarding they confirm that no hiring-system rule screens on the code.
 They also agree to list only open jobs.
 
-What a signal buys is an earlier read and a better chance of one, on top of the employer's usual reading.
-It does not buy the recruiter a smaller pile.
+A signal buys the applicant an earlier read and a better chance of one, on top of the employer's usual reading.
+The recruiter's pile stays the same size.
 About 750 signals across 12 employers is roughly 60 each, or 10 a week over six weeks, and an employer that reads fewer than half of them, or fewer of the rest than before, is paused under the rules below.
 The cost falls on applications without a signal, which can lose their place in line.
 
@@ -190,8 +189,7 @@ An optional pledge to answer signaled applications within 10 business days earns
 In return, Signal publishes each employer's review rate and median response time every week, so students can see which employers act on signals.
 An employer is paused if it misses two reports in a row, if it reviews fewer than half of its signaled applications for two reports in a row (with at least 10 across the two), or if its unsignaled review rate falls more than five points below its pre-pilot rate (counting at least 100).
 An application counts once it is a week old, so employers have time to read it.
-A pause ends when the employer fixes the problem.
-Pausing is the only penalty.
+Pausing is the only penalty, and a pause ends when the employer fixes the problem.
 A refund (table 1, step 5) issues no new token and needs no identity link, because only the student's app holds the receipt; the employer sees just the code.
 The new code keeps the original signal's month, which the portal shows, so it still counts as one of that month's three. Signal does not record which old code a new one replaced.
 Onboarding also warns students that revealing a top choice could weaken their bargaining position at the offer stage.
@@ -210,7 +208,7 @@ Transfers past the 2% trigger switch the pilot to account-bound signals.
 The last problem is money: funding ends with the grant, and Continuing Support sets out the plan for after it.
 
 Two points from the risk-analysis lecture shaped this list.
-A risk estimate can go wrong by assuming perfect human behavior, so most backups are triggered by a missed approval or by a number we collect, and not by someone deciding to speak up; the manual path and outreach run from the start. Some of those numbers come from employers, so the report asks about every code, and a missed report is itself a trigger.
+A risk estimate can go wrong by assuming perfect human behavior, so most backups fire on a missed approval or on a number we collect, without waiting for someone to speak up; the manual path and outreach run from the start. Some of those numbers come from employers, so the report asks about every code, and a missed report is itself a trigger.
 And failures that share a cause do not happen one at a time.
 The login, the registrar, Career Services, and the IRB are all USF, so a single slow quarter at the university could delay all four.
 That is why every approval request is filed in month 1 and why the simulation, the core of the fallback, needs none of them.
@@ -238,7 +236,7 @@ We judge the pilot on 11 measures, each with a target and a failure threshold (s
     [Simulation security tests: requests without a valid login, duplicate token requests, reused tokens and codes], [All rejected], [Any accepted],
   ),
 )
-#table-note[_Note_: Group comparisons apply only to groups with at least 30 survey respondents; smaller groups are reported as counts and reviewed by the advisory board, five members described under Relevant Ethical Codes. Signal use by group comes from the survey, because Signal does not link signals to people, and employer figures are self-reported but compared with the codes made for its jobs and the codes it checks in the portal. Nothing checks the unsignaled figures, which rest on the employer's word. The comparison of signaled with unsignaled applications uses only codes an employer checked, since codes that were never sent would bias it. Leaving out codes an employer ignored tilts it the other way, so the comparison counts in Signal's favor only if at least half of all codes made were also reviewed. The share of applications that carried a signal tests scarcity, since a share near 100% would mean a signal tells employers little about which jobs a student wants most; a student who finds only a few suitable jobs among 12 employers will score high for that reason alone, so we read it next to total applications. Recruiter time comes from the recruiter interviews and applications sent per student from the exit survey; both are reported without a threshold. Thresholds are tripwires for action, not statistical tests.]
+#table-note[_Note_: Group comparisons apply only to groups with at least 30 survey respondents; smaller groups are reported as counts and reviewed by the advisory board, five members described under Relevant Ethical Codes. Signal use by group comes from the survey, because Signal does not link signals to people, and employer figures are self-reported but compared with the codes made for its jobs and the codes it checks in the portal. Nothing checks the unsignaled figures, which rest on the employer's word. The comparison of signaled with unsignaled applications uses only codes an employer checked, since codes that were never sent would bias it. Leaving out codes an employer ignored tilts it the other way, so the comparison counts in Signal's favor only if at least half of all codes made were also reviewed. The share of applications that carried a signal tests scarcity, since a share near 100% would mean a signal tells employers little about which jobs a student wants most; a student who finds only a few suitable jobs among 12 employers will score high for that reason alone, so we read it next to total applications. Recruiter time comes from the recruiter interviews and applications sent per student from the exit survey; both are reported without a threshold. Thresholds are tripwires for action, and we make no statistical claim from them.]
 
 Before real students use Signal, a month-4 simulation runs 10,000 virtual applicants and 100 virtual employers through it, with bot swarms, shared accounts, and reused and transferred codes.
 With a test login in place of USF's, it tests Signal's own limits, single-use tokens and codes, load, and whether an insider with server logs could link sign-ins to signals.
@@ -250,7 +248,7 @@ About 750 signaled applications, at a baseline interview rate we assume to be 3%
 Hires, which take about two months in Greenhouse's vendor data @hire-standard[p. 6], fall mostly after the pilot.
 For those reasons we report interview rates descriptively at month 6 and test the hypothesis in the first full academic year, if Signal continues, with an analysis plan registered in advance.
 Even then, students signal the jobs they fit best, so the comparison shows an association, like Greenhouse's five-times figure, unless employers begin seeing tags in a randomly assigned order.
-What six months can show is whether employers act on signals at all.
+Six months can show whether employers act on signals at all.
 If signaled applications are neither reviewed at least five points more often nor answered sooner than unsignaled ones at the same employers, we will report no evidence that signals changed employer behavior and will not recommend continuing.
 If that test passes but fewer than half of all codes made were reviewed, the comparison does not count in Signal's favor, and we would recommend continuing only with a redesigned employer side. A larger gap would still be an association, for the same reason.
 
@@ -295,8 +293,8 @@ Signal follows the rules set in advance, and its charter (the written rules that
     [Florida privacy and AI law], [No AI-in-employment statute; the 2026 AI Bill of Rights, which did not address hiring, died in the regular session @fl-sb482, and a version filed for an April 2026 special session also died @fl-sb2d; the Digital Bill of Rights exempts universities @fla-stat-501-703[§ 501.703(2)]], [Breach notice within 30 days if covered personal information is involved @fla-stat-501-171[§ 501.171(4)(a)]], [Graduate sign-in data is the likeliest trigger],
     [Illinois HB 3773], [Since 1 January 2026, employers may not use AI in hiring "that has the effect of subjecting employees to discrimination" and must give notice @ilcs-775-5-2-102], [No AI model in Signal; notice language for jobs located in, or open to applicants in, Illinois], [Proposed rules withdrawn in June 2026 @ogletree-illinois],
     [Colorado SB 26-189], [From 1 January 2027, notice before automated decision technology materially influences a consequential decision @ebg-colorado], [A fixed eligibility rule makes no hiring decision; notice language for Colorado jobs], [Proposed rules revised on 6 October 2026 and heard on 26 October @lazzarotti2026; no final rules posted as of 19 November 2026 @coag-ai],
-    [New York City Local Law 144], [Bias audit and notice before using an automated employment decision tool @nyc-aedt], [The tag comes from a fixed rule and a code check, not a model], [New York City jobs excluded unless the employer confirms its audit position],
-    [California rules], [Automated decisionmaking rules from 1 January 2027 @cppa-regs and civil rights rules on automated-decision systems @ca-crd-regs; the "No Robo Bosses Act", signed as SB 947 on 30 September 2026 and covering discipline and termination, not hiring, from 1 July 2027 @ochs2026], [Design reference for notice and records], [Doubtful reach to a USF pilot; relevant to California jobs],
+    [New York City Local Law 144], [Bias audit and notice before using an automated employment decision tool @nyc-aedt], [The tag comes from a fixed rule and a code check; no model is involved], [New York City jobs excluded unless the employer confirms its audit position],
+    [California rules], [Automated decisionmaking rules from 1 January 2027 @cppa-regs and civil rights rules on automated-decision systems @ca-crd-regs; the "No Robo Bosses Act", signed as SB 947 on 30 September 2026 and covering only discipline and termination, from 1 July 2027 @ochs2026], [Design reference for notice and records], [Doubtful reach to a USF pilot; relevant to California jobs],
     [European Union (EU) AI Act], [AI "intended to be used for the recruitment or selection of natural persons" is high-risk @eu-ai-act], [Not binding in Florida; Signal evaluates no one], [High-risk duties now start 2 December 2027 @eu-digital-omnibus],
     [Illinois Biometric Information Privacy Act (BIPA; ID-and-selfie version only)], [\$1,000 per negligent and \$5,000 per intentional or reckless violation, or actual damages if greater @ilcs-740-14-20], [Signal collects no biometrics], [In April 2026 the Seventh Circuit applied a one-recovery-per-person limit retroactively @sidley-bipa],
     [North Korean IT-worker advisories], [Guidance recommends background and biometric checks @state-dprk-guidance and identity checks "throughout the employment of any remote worker" @fbi-dprk-psa], [Signal is not a fraud screen, the agreement says so, and employers keep their own identity checks], [No safe harbor],
@@ -327,7 +325,7 @@ The _Mobley_ court dismissed this theory against a software vendor @cooley-moble
 Signal refers, selects, and ranks no one, and every eligible student carries the same tag.
 Both facts lower the risk, though some remains. Counsel decides this with the FCRA question, and if counsel finds that USF would be an employment agency, employer-facing tags pause in the same way.
 
-Apart from the 18-or-older research minimum, which students confirm on the consent screen, eligibility rests on enrollment and graduation, not age, and the tag shows no graduation date.
+Apart from the 18-or-older research minimum, which students confirm on the consent screen, eligibility rests on enrollment and graduation alone, and the tag shows no graduation date.
 But enrollment correlates with age, and an employer that favors tagged applicants could therefore favor younger people.
 The agreement bars using tags as a proxy for age, and the CareerSource stage of phase 2 would bring in job seekers who are not students.
 In the Eleventh Circuit, which covers Florida, applicants cannot bring age disparate-impact claims under the ADEA @villarreal-v-rjr, though a California court allowed them in 2026 @mobley-v-workday.
@@ -358,5 +356,5 @@ Rachum-Twaig argues that existing regimes fit AI-based systems poorly @rachumtwa
 He proposes a monitoring duty @rachumtwaig2020[p. 1169], emergency brakes @rachumtwaig2020[p. 1170], and ongoing support and patching duties @rachumtwaig2020[p. 1171].
 Signal's metrics and review triggers do the monitoring and braking, and the Continuing Support plan covers ongoing support and patching.
 
-This is our own analysis as non-lawyers, not legal advice.
+We wrote this analysis as non-lawyers, and nothing in it is legal advice.
 Before launch, outside counsel reviews the FCRA position, employment-agency status, the FERPA route, the records retention schedule, whether advisory board meetings must be public, and the antitrust terms of the participation agreement.

@@ -5,7 +5,7 @@
 === Budget and Resources
 
 We ask for \$100,000, and the team is 10 recent graduates of USF's computer science and engineering program.
-Our main budget assumes their labor is provided alongside the award and not paid from it.
+Our main budget assumes their labor comes in addition to the award, so none of the \$100,000 pays wages.
 The arithmetic leaves little choice: paying 10 people Florida's \$15.00 minimum wage @fla-const-x-24 full time for 26 weeks would cost \$156,000, more than the whole award.
 So the award pays for what the team cannot produce itself.
 
@@ -97,7 +97,6 @@ Under that plan Career Services owns the service and, with tCAP, runs coaching a
 If coaching and the by-group reports cannot continue, Signal pauses instead of running without its safeguards.
 Security patches follow library changes, the ongoing support duty Rachum-Twaig proposes @rachumtwaig2020[p. 1171].
 
-What happens next depends on the results.
 Signal opens to all USF students in phase 2 if the pilot meets its table 3 targets for verification, the first-generation gap, signaled applications reviewed, the signaled-versus-unsignaled comparison, and the unsignaled review rate pooled across employers. A CareerSource route would need its own funding.
 A result between a target and its failure threshold goes to the advisory board, which recommends repeating the pilot, changing it, or stopping.
 If any of those five passes its failure threshold, phase 2 does not open, and we still publish the specification and results for any hiring platform to use. Failures on the other measures are reported and set off the action tables 3 and 6 name, if any.
