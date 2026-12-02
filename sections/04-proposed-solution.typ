@@ -72,12 +72,12 @@ We are not the first to let applicants flag interest, and we do not claim to be.
 Greenhouse's Dream Job lets candidates mark one application a month for free @greenhouse-dream-job.
 By July 2026 its chief executive put Dream Job applications at "nearly half a million" and said those candidates were hired at roughly five times the rate of others @royle2026.
 That is a company claim that does not control for who chooses to flag.
-Greenhouse also offers Real Talent, a suite that includes a CLEAR check comparing a selfie with a government ID @greenhouse-clear @greenhouse-release-notes.
+Greenhouse also offers Real Talent, a suite that includes a check by the identity company CLEAR comparing a selfie with a government ID @greenhouse-clear @greenhouse-release-notes.
 LinkedIn lets paying Premium members mark openings as a top choice @linkedin-premium, up to three a month at its 2023 launch @hutchinson2023.
 
 Signal differs from each of them in a specific way.
 Unlike Dream Job, it works on any hiring system and gives three signals a month instead of one.
-It is free, where Top Choice requires Premium.
+It is free, where LinkedIn's top-choice flag requires Premium.
 It asks for no selfie or ID, which Real Talent's CLEAR check uses.
 And it publishes employers' review rates and our own verification failure rates by group, which a vendor has little reason to do.
 
@@ -92,11 +92,12 @@ None of this is our invention.
 Signal follows Privacy Pass, an anonymous-token design from the Internet Engineering Task Force, which sets Internet standards @rfc9576 @rfc9577 @rfc9578.
 It uses blind RSA signatures, a standard public-key method, from Request for Comments (RFC) 9474 @rfc9474.
 The Privacy Pass working group lists open-source implementations in Go, Rust, and TypeScript, built against draft versions @privacypass-drafts.
-With those implementations available, the month-4 cryptography review targets the parts we write ourselves: binding tokens to job codes, key rotation, and the spent-token list.
+With those implementations available, the outside cryptography review in month 4 targets the parts we write ourselves: binding tokens to job codes, key rotation, and the spent-token list.
 
 To fit six months, we cut scope on purpose.
 The pilot includes no live integrations with hiring software, no biometric check, and no second credential format.
-The three backend engineers build the issuer and redemption service in month 2, and that month's gate requires tokens to issue and redeem correctly in test (see table 8).
+Each month of the plan ends in a go or no-go gate (see table 8 under Timeline).
+The team's three backend engineers build the issuer and redemption service in month 2, and that month's gate requires tokens to issue and redeem correctly in test.
 
 Cryptography protects students from employers and outsiders.
 Protection from Signal's own operator is a different matter; it rests on design and policy, because USF runs both services.
@@ -137,7 +138,7 @@ In table 2 we answer the four exposure questions from class (who sees the inform
 )
 
 Signal collects no ID documents or biometrics.
-Identity-linked records are kept only as long as USF's records retention schedule requires and then deleted, and counsel confirms that schedule, including whether it lets us delete spent tokens, by the month-2 gate.
+Identity-linked records are kept only as long as USF's records retention schedule requires and then deleted, and the outside counsel we budget for confirms that schedule, including whether it lets us delete spent tokens, by the month-2 gate.
 The app and portal aim to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA, above the 2.1 level the ADA web rule requires of USF (see table 4).
 Career Services offers a manual verification path for anyone who cannot complete the USF login; it ends in a Signal account tied to the same hashed USF ID, so the limit of three still holds.
 
@@ -208,11 +209,11 @@ Onboarding also warns students that revealing a top choice could weaken their ba
 Eleven problems could stop the pilot, and each has a backup.
 The first six are approvals and sign-ups we do not control.
 No live pilot starts without IRB approval.
-If USF IT has not approved single sign-on and the data release, or the registrar the student-records (FERPA) route, or Career Services its part in the checks, or if counsel has not signed off on the FCRA position and employment-agency status (see Legal Compliance for all three), by month 2, we run the simulation plus, if the IRB allows it, a usability study instead, and the same fallback applies if fewer than eight employers on two hiring systems sign by month 3.
+If USF IT has not approved single sign-on and the data release, or the registrar the student-records (FERPA) route, or Career Services its part in the checks, or if counsel has not signed off on our position under the Fair Credit Reporting Act (FCRA) and on employment-agency status (see Legal Compliance for all three), by month 2, we fall back. The fallback is a simulation with virtual applicants and employers (described under Measuring Progress) plus, if the IRB allows it, a usability study. The same fallback applies if fewer than eight employers on two hiring systems sign by month 3.
 The next four are about behavior once the pilot is live.
 We pause employers who ignore signals, and if fewer than half of signaled applications are reviewed pilot-wide, we redesign the employer side.
 The manual path opens on the first day in case verification fails some group.
-Students may hold back before fall classes, so outreach starts in month 4, we report students who collect signals, codes made, and an exit-survey estimate of active users against 250. If fewer than 125 students collect signals or fewer than 250 codes are made, we report the pilot as a usability study.
+Students may hold back before fall classes, so outreach starts in month 4. We report students who collect signals, codes made, and an exit-survey estimate of active users against the 250 we plan for. If fewer than 125 students collect signals or fewer than 250 codes are made, we report the pilot as a usability study.
 Transfers past the 2% trigger switch the pilot to account-bound signals.
 The last problem is money: funding ends with the grant, and Continuing Support sets out the plan for after it.
 
@@ -251,8 +252,8 @@ Before real students use Signal, a month-4 simulation runs 10,000 virtual applic
 With a test login in place of USF's, it tests Signal's own limits, single-use tokens and codes, load, and whether an insider with server logs could link sign-ins to signals.
 It can show that anonymous mode accepts a transferred code and that account-bound mode exposes one, but it cannot test USF's login, real employer behavior, or how often students will transfer signals.
 
-The number a funder most wants is interview lift, and six months cannot deliver it.
-Interview lift is a hypothesis, not a six-month result.
+The number a funder most wants is interview lift, meaning how many more interviews a signaled application earns, and six months cannot deliver it.
+We treat it as a hypothesis, not a result.
 About 750 signaled applications, at a baseline interview rate we assume to be 3% to 5%, cannot separate a modest lift from noise.
 Hires, which take about two months in Greenhouse's vendor data @hire-standard[p. 6], fall mostly after the pilot.
 For those reasons we report interview rates descriptively at month 6 and test the hypothesis in the first full academic year, if Signal continues, with an analysis plan registered in advance.
@@ -365,5 +366,5 @@ Rachum-Twaig argues that existing regimes fit AI-based systems poorly @rachumtwa
 He proposes a monitoring duty @rachumtwaig2020[p. 1169], emergency brakes @rachumtwaig2020[p. 1170], and ongoing support and patching duties @rachumtwaig2020[p. 1171].
 Signal's metrics and review triggers do the monitoring and braking, and the Continuing Support plan covers ongoing support and patching.
 
-This is a class proposal's analysis, not legal advice.
+This is our own analysis as non-lawyers, not legal advice.
 Before launch, outside counsel reviews the FCRA position, employment-agency status, the FERPA route, the records retention schedule, whether advisory board meetings must be public, and the antitrust terms of the participation agreement.

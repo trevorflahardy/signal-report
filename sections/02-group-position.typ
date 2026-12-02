@@ -11,10 +11,15 @@ They should not have to give up privacy, hand over biometrics, pay, or be judged
 Employers still make every hiring decision.
 
 "Signal" is our way to do that.
-Each month an eligible student or recent graduate signs in to an application, called Signal, agrees on a consent screen that the university may confirm eligibility, and collects three signals, which are anonymous digital tokens.
-Spending one on an application tells that employer the job was one of at most three top choices that month.
-The design we chose, V1, checks eligibility through the university: its login for students and a Career Services check for recent graduates. The main alternative, V2, is a government ID plus a selfie check.
-The pilot covers one college, and phase 2 is the expansion after it.
+It is a free app that we propose to pilot at USF. We ask for \$100,000 and six months, with a team of 10 recent USF computing graduates to build and run it.
+Each month a student or recent graduate of Bellini College, USF's computing college, signs in to the app, consents to USF confirming that they are eligible, and collects three signals, which are anonymous digital tokens.
+Spending one on a job application tells that employer the job was one of at most three top choices that month.
+
+Three pairs of terms recur from here on.
+We call the design we chose V1. It confirms eligibility through USF itself, using the university login for students and a check by the Career Services office for recent graduates.
+The main alternative, which we call V2, would open Signal to anyone by matching a government ID against a selfie.
+The pilot is the six-month test of V1 at Bellini alone, and phase 2 is the expansion that follows if the pilot succeeds: first the rest of USF, then CareerSource Tampa Bay, the regional workforce board.
+Recruiters check signals in an employer portal, and each employer signs a participation agreement before it sees any.
 
 Signal addresses the interest problem and nothing else.
 It is not a fraud screen; it does not stop stolen-identity schemes, and it tells employers nothing about ability.
@@ -36,7 +41,7 @@ We added two tests from outside the lecture.
 Rawls asks whether an arrangement works to the benefit of the least advantaged @rawls2001[pp. 42-43], and the capabilities approach asks, "What is each person able to do and to be?" @nussbaum2013[p. 18].
 
 The frameworks do not always agree, and this is where we had to make a choice instead of a list.
-A utilitarian count favors V2, the government ID plus a selfie check, over our design, V1, which relies on the university's own checks.
+A utilitarian count favors V2, the ID-and-selfie check, over our own V1.
 V2 reaches more people and makes invented and duplicate accounts harder across that wider group, though it would not stop stolen-identity schemes, and its privacy and exclusion costs fall on a minority.
 The same count favors letting applicants bid more on the jobs they want most, since larger bids tell employers more.
 But bidding conflicts with equal standing, and a face scan as the price of entry conflicts with privacy, so we rank the frameworks.
@@ -44,14 +49,14 @@ Rights come first: consent, privacy, and equal treatment of everyone eligible, t
 Fair access, the Rawlsian concern, comes second.
 We treat it as a duty and not a limit, because every version we could build in six months leaves someone out; the duty shapes who gets help first and is the reason to reach past the first college.
 Inside those limits and under that duty we choose the design that does the most good.
-Virtue and care then govern how we run the pilot: honesty about Signal's limits, and coaching that reaches first-generation students first.
+Virtue and care then govern how we run the pilot: honesty about Signal's limits, and peer coaching on how to use signals, offered to first-generation students first.
 
 The Rawlsian test counts against one of our own choices, and we would rather say so than hide it.
-Computing students in Bellini College at the University of South Florida (USF) are not the least advantaged job seekers in Tampa Bay.
+Bellini's computing students are not the least advantaged job seekers in Tampa Bay.
 We start with them because the university login, Career Services, and an Institutional Review Board (IRB), which approves research with people, are all at USF, and that is where we can test the mechanism safely.
 V2 would reach more of the people the pilot leaves out, and losing that is a real cost.
-Inside the pilot, the first-generation coaching meets part of the duty, and it is met in full only if phase 2 takes Signal beyond Bellini. Even then, the order (the rest of USF, then CareerSource Tampa Bay, the regional workforce board) does not put the least advantaged first, which limits how well we meet it.
-Under the capabilities approach, a check that blocks a real person shrinks what that person can do, which is why verification failures trigger action (table 6).
+Inside the pilot, the first-generation coaching meets part of the duty, and it is met in full only if phase 2 takes Signal beyond Bellini. Even then, the order (the rest of USF, then CareerSource Tampa Bay) does not put the least advantaged first, which limits how well we meet it.
+Under the capabilities approach, a check that blocks a real person shrinks what that person can do, which is why we count failed eligibility checks and act when they pass a set rate (see table 6 in Impact Analysis).
 
 Signal checks one thing: that a real, unique, eligible person received the signal.
 It does not check who wrote the application, and it does not test skill.
@@ -62,17 +67,17 @@ So leaving authorship unchecked is an accessibility decision as much as a techni
 Onboarding tells students that Signal does not check how an application was written and that each employer sets its own rules on AI use.
 
 Several smaller rules follow from our position that showing interest is the applicant's choice.
-A missing signal is never a reason to reject an application, and the portal never labels one as unsignaled. An employer may read signaled applications first, though, so going without a signal can cost a place in line.
+A missing signal is never a reason to reject an application, and the employer portal never labels one as unsignaled. An employer may read signaled applications first, though, so going without a signal can cost a place in line.
 We tell students that unused signals expire at the end of each month, which makes saving them pointless, but Signal never spends a signal on anyone's behalf.
 A signal spent by an AI agent counts if the student allowed it; only the student's login collects the month's three, which caps an agent at three, though Signal cannot tell who chose the job.
 And Signal stays free for applicants.
 
 In class, Dr. Chagal-Feferkorn asked whether complying with the law is enough @cf-class-5.
 For Signal it is not.
-Signal could satisfy every law in table 4 and still disadvantage first-generation students or people outside the university, so it adds coaching, review triggers, and published audits that no law requires.
+Signal could satisfy every law we review under Legal Compliance (table 4) and still disadvantage first-generation students or people outside the university, so it adds three things no law requires: coaching, published audits, and set thresholds that force a review.
 We also learned in class that every line of code "encodes decisions about what users can and cannot do" @cf-class-2.
-Where Signal's own code runs, we write the safeguards into it: the portal never displays "unsignaled," and the issuer never issues a fourth signal in a month (a refund only restores one already spent on a job the employer never reviewed).
-Inside employers' hiring software, which Signal does not control, we rely on the agreement and a review-rate check.
-We do not count recruiter review as a safeguard against unfair rejection. (Catching transfers does depend partly on recruiters' reports.)
+Where Signal's own code runs, we write the safeguards into it: the portal never displays "unsignaled," and the service that issues signals never gives anyone a fourth in a month (a refund only restores one already spent on a job the employer never reviewed).
+Inside employers' hiring software, which Signal does not control, we rely on the participation agreement and on checking what share of signaled applications each employer reviews.
+We do not count recruiter review as a safeguard against unfair rejection. (Catching signals that changed hands does depend partly on recruiters' reports.)
 A human in the loop shifts responsibility to the person who understands the system least @cf-class-8, and we did not want our safety case to rest on that person.
 Nor can we pass responsibility to a vendor: if a later version bought face matching and that tool turned out to be biased, the bias would be ours, because we would still answer for a tool we chose.
