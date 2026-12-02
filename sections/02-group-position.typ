@@ -39,7 +39,7 @@ Virtue ethics looks at character: it asks applicants to be honest about where th
 We added two theories from outside the lecture, both about the people a design can leave out.
 Rawls asks whether an arrangement works to the benefit of the least advantaged @rawls2001[pp. 42-43], and the capabilities approach asks, "What is each person able to do and to be?" @nussbaum2013[p. 18].
 
-These five do not always agree, though.
+These five theories do not always agree, though.
 On the second and third conflicts, the utilitarian and deontological readings give opposite answers, and a design can only be built one way.
 On security against access, a utilitarian count favors the ID-and-selfie version over ours.
 It reaches more people and makes invented and duplicate accounts harder across that wider group, though it would not stop stolen-identity schemes, and its privacy and exclusion costs fall on a minority.
@@ -59,12 +59,12 @@ On identity checks, privacy outranks reach, so Signal uses USF's own checks inst
 On bidding, equal treatment outranks information, so every signal is worth the same, and employers learn less.
 In both cases the utilitarian gain was real, and we gave it up.
 
-The two remaining theories govern how we would run the pilot.
+The two remaining theories govern how we run the pilot.
 Virtue ethics asks for honesty and care.
 Honesty means saying plainly what Signal cannot do.
-Care means watching for the students who could get the least out of it. A student who is the first in the family to attend college may have fewer people to ask where a signal is best spent, so the pilot would include peer coaching on using signals, offered to first-generation students first.
+Care means watching for the students who could get the least out of it. A student who is the first in the family to attend college may have fewer people to ask where a signal is best spent, so the pilot includes peer coaching on using signals, offered to first-generation students first.
 The capabilities approach asks what a person is actually able to do, and it bears most on the eligibility check.
-A student wrongly blocked at sign-in loses the ability to signal at all, so we would count failed checks and act when they pass a set rate (see table 6 in Impact Analysis).
+A student wrongly blocked at sign-in loses the ability to signal at all, so we count failed checks and act when they pass a set rate (see table 6 in Impact Analysis).
 
 Fair access, second in that ranking, is the duty our own design meets least well.
 By the Rawlsian test, Bellini's computing students are not the least advantaged job seekers in Tampa Bay.
@@ -91,10 +91,10 @@ And Signal stays free for applicants.
 
 One question from class is whether complying with the law is enough.
 For Signal it is not.
-Signal could satisfy every law we review under Legal Compliance (table 4) and still disadvantage first-generation students or people outside the university, so it adds three things no law requires: coaching, published audits, and set thresholds that force a review.
+Signal could satisfy every law we review under Legal Compliance (table 4) and still disadvantage first-generation students or people outside the university, so it adds four things no law requires: a charter that keeps it free to applicants, coaching, published audits, and set thresholds that force a review.
 
 We also learned in class that code is itself a set of decisions about what its users can and cannot do.
-Where Signal's own code runs, we write the safeguards into it: the employer portal, where recruiters check signals, never displays "unsignaled," and the service that issues signals never gives anyone a fourth in a month (a refund only restores one already spent on a job the employer never reviewed).
+Where Signal's own code runs, we write the safeguards into it: the employer portal, where recruiters check signals, never displays "unsignaled," and the service that issues signals never gives anyone a fourth in a month (a refund only replaces one already spent).
 Inside employers' hiring software, which Signal does not control, we rely on the participation agreement each employer signs and on checking what share of signaled applications each employer reviews.
 
 That leaves the question of who answers when something goes wrong.
