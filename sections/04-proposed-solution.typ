@@ -306,7 +306,7 @@ Signal follows the rules set in advance, and its charter (the written rules that
     [New York City Local Law 144], [Bias audit and notice before using an automated employment decision tool @nyc-aedt], [The tag comes from a fixed rule and a code check, not a model], [New York City jobs excluded unless the employer confirms its audit position],
     [California rules], [Automated decisionmaking rules from 1 January 2027 @cppa-regs and civil rights rules on automated-decision systems @ca-crd-regs; the "No Robo Bosses Act" @cf-class-12, signed as SB 947 on 30 September 2026 and covering discipline and termination, not hiring, from 1 July 2027 @ochs2026], [Design reference for notice and records], [Doubtful reach to a USF pilot; relevant to California jobs],
     [European Union (EU) AI Act], [AI "intended to be used for the recruitment or selection of natural persons" is high-risk @eu-ai-act], [Not binding in Florida; Signal evaluates no one], [High-risk duties now start 2 December 2027 @eu-digital-omnibus],
-    [Illinois Biometric Information Privacy Act (BIPA; V2 only)], [\$1,000 per negligent and \$5,000 per intentional or reckless violation, or actual damages if greater @ilcs-740-14-20], [V1 collects no biometrics], [In April 2026 the Seventh Circuit applied a one-recovery-per-person limit retroactively @sidley-bipa],
+    [Illinois Biometric Information Privacy Act (BIPA; ID-and-selfie version only)], [\$1,000 per negligent and \$5,000 per intentional or reckless violation, or actual damages if greater @ilcs-740-14-20], [Signal collects no biometrics], [In April 2026 the Seventh Circuit applied a one-recovery-per-person limit retroactively @sidley-bipa],
     [North Korean IT-worker advisories], [Guidance recommends background and biometric checks @state-dprk-guidance and identity checks "throughout the employment of any remote worker" @fbi-dprk-psa], [Signal is not a fraud screen, the agreement says so, and employers keep their own identity checks], [No safe harbor],
   ),
 )
@@ -348,8 +348,8 @@ A credential employers rely on also makes USF an agent or employment agency in h
 Our reply is the FCRA defense above: an eligibility tag says little, if anything, about the listed traits, and for eligibility USF reports only its own records.
 Signal also does not perform the delegated screening that kept the agent theory alive in _Mobley_.
 Attaching a signal changes what an employer knows about one application; Signal does not choose among applicants.
-We think the reply is stronger for V1.
-The case against Signal is much stronger for V2, whose biometric check would reject some real people more often than others, and that is one more reason we did not build it.
+We think the reply holds for the design we propose.
+The case would be much stronger against an ID-and-selfie version, whose biometric check would reject some real people more often than others, and that is one more reason we did not build it.
 
 The liability framework from class applies to Signal in two directions.
 Students accept terms of use and employers sign the participation agreement, each a contract formed by offer, acceptance, and consideration.

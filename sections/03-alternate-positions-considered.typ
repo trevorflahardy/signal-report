@@ -36,12 +36,12 @@ Our own hiring platform would compete with Greenhouse and LinkedIn and hold the 
 Partnering with an incumbent would reach more employers, but it would test one vendor's design with outcomes the vendor controls.
 
 Verification was the hardest of these choices.
-V1, our design, uses USF's login for students and a Career Services check for recent graduates.
-We weighed V2 seriously because the utilitarian count in Group Position favors it: it would reach people outside the university and make invented accounts harder there, and it resembles what some employers already buy @greenhouse-clear.
+Our design uses USF's login for students and a Career Services check for recent graduates.
+We weighed the ID-and-selfie version seriously because the utilitarian count in Group Position favors it: it would reach people outside the university and make invented accounts harder there, and it resembles what some employers already buy @greenhouse-clear.
 Against it, 2019 tests by the National Institute of Standards and Technology (NIST) found that face-matching errors differ by demographic group.
 False-positive rates, which decide how easily an impostor passes, "often vary by factors of 10 to beyond 100 times."
 The false-negative differences that decide how often a real person is rejected were much smaller, and both depend on the algorithm @grother2019[p. 2].
-V2 would also bring in biometric privacy law and shut out people without a standard photo ID.
+An ID-and-selfie check would also bring in biometric privacy law and shut out people without a standard photo ID.
 And that extra protection would not extend to the schemes in the Problem Description, which are built on real stolen identities.
 
 We decided against detecting AI writing because of the detector results in Group Position.
@@ -89,7 +89,7 @@ So the pilot measures the gap in signal use between first-generation and other s
 Privacy advocates would argue that a registry of verified workers becomes surveillance infrastructure, and that "nothing to hide" ignores identity theft, profiling, and chilling effects @cf-class-9.
 The anonymous tokens described above are our answer.
 Disability-rights lawyers would treat a selfie check as a legal risk and not only an ethical one.
-Under the Americans with Disabilities Act (ADA), criteria that "screen out or tend to screen out" people with disabilities can be unlawful @usc-42-12112[§ 12112(b)(6)], which is part of why V2 stays out.
+Under the Americans with Disabilities Act (ADA), criteria that "screen out or tend to screen out" people with disabilities can be unlawful @usc-42-12112[§ 12112(b)(6)], which is part of why the selfie check stays out.
 People outside the university would point out that a USF login leaves them out.
 They are right.
 Phase 2 is the first step toward them, opening Signal to all USF students and then to CareerSource Tampa Bay.
