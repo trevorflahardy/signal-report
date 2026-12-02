@@ -40,6 +40,8 @@ Virtue ethics asks applicants to be honest about where they most want to work, a
 We added two tests from outside the lecture, both about the people a design can leave out.
 Rawls asks whether an arrangement works to the benefit of the least advantaged @rawls2001[pp. 42-43], and the capabilities approach asks, "What is each person able to do and to be?" @nussbaum2013[p. 18].
 
+// TODO: is frameworks the right word here? Why did we have to make a choice?
+// TODO: "they split" is a bit unclear who "they" is
 These frameworks do not always agree, though, and this is where we had to make a choice.
 They split on the second and third conflicts.
 On security against access, a utilitarian count favors the ID-and-selfie version over ours.
@@ -47,11 +49,21 @@ It reaches more people and makes invented and duplicate accounts harder across t
 On equality against expression, the same count favors letting applicants bid, putting more weight on the jobs they want most, since larger bids tell employers more.
 But a face scan as the price of entry conflicts with privacy, and bidding conflicts with equal standing, so we had to rank the frameworks.
 
+// TODO: WHy did our team have to settle on an order? Why not just say "we considered all three and chose the one that best fit our goals"? Answer this question in the text.
+The order we settled on is rights, then fair access, then the most good, and it is the conclusion the rest of this report stands on.
 Rights come first: consent, privacy, and equal treatment of everyone eligible, the deontological concerns, are limits that no utilitarian gain can override.
 Fair access, the Rawlsian concern, comes second.
 We treat it as a duty and not a limit, because every version we could build in six months leaves someone out; the duty shapes who gets help first and is the reason to reach past Bellini.
 Inside those limits and under that duty we choose the design that does the most good, which is where the utilitarian count gets its say.
-Virtue ethics then governs how we run the pilot: honesty about Signal's limits, and care for the students most likely to be left behind, which is why peer coaching on how to use signals is offered to first-generation students first.
+
+// TODO: The usage of "order" here feels redundant from the paragraph above.
+That order decides both splits.
+A face scan as the price of entry breaks the privacy limit, so Signal uses USF's own checks and reaches fewer people.
+Bidding breaks equal treatment, so every signal is worth the same and employers learn less.
+In both cases the utilitarian gain was real, and we gave it up.
+
+The two remaining frameworks govern how we run the pilot, not what we build.
+Virtue ethics asks for honesty about Signal's limits and care for the students most likely to be left behind, which is why peer coaching on how to use signals is offered to first-generation students first.
 The capabilities approach works as a check on our own checks. An eligibility check that blocks a real person shrinks what that person can do, so we count failed checks and act when they pass a set rate (see table 6 in Impact Analysis).
 
 That ranking counts against one of our own choices, and we would rather say so than hide it.
