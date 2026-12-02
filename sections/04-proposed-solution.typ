@@ -5,7 +5,7 @@
 == Description
 
 USF operates Signal.
-The grant goes to USF with a Bellini College faculty member as principal investigator, and the 10 graduates build and run Signal as a USF project; we plan for Career Services to take it over after the grant, if it agrees (see Continuing Support).
+The grant goes to USF with a Bellini College faculty member as principal investigator, and the 10 graduates build and run Signal as a USF project; we plan for Career Services and Bellini College to take it over after the grant, if they agree (see Continuing Support).
 Signal has three parts: an issuer that gives each eligible person three signals a month, a redemption service that turns a signal into a one-time code for one job, and an employer portal that checks codes.
 
 === How Signal Works
@@ -275,7 +275,7 @@ Signal is neither, but several laws still reach it.
 Table 4 assumes that USF operates Signal, with statuses current as of 19 November 2026.
 It starts with the questions most likely to decide whether Signal can run, the FCRA and discrimination law (including employment-agency status), then the other rules that reach a USF pilot, and ends with laws that reach only some jobs, other designs, or no part of the pilot.
 Class covered five ways to limit technology's harms: market forces, voluntary standards, policy measures, rules set in advance (ex-ante legislation), and liability after harm (ex-post legal liability).
-Signal follows the rules set in advance, and its charter (the written rules that keep it free to applicants), published audits, and review triggers add voluntary standards on top of them.
+Signal follows the rules set in advance, and its charter (the written rules that keep it free to applicants), coaching, published audits, and review triggers add voluntary standards on top of them.
 
 #figure(
   kind: table,
@@ -302,7 +302,7 @@ Signal follows the rules set in advance, and its charter (the written rules that
     [North Korean IT-worker advisories], [Guidance recommends background and biometric checks @state-dprk-guidance and identity checks "throughout the employment of any remote worker" @fbi-dprk-psa], [Signal is not a fraud screen, the agreement says so, and employers keep their own identity checks], [No safe harbor],
   ),
 )
-#table-note[_Note_: We could not access the court dockets or California's legislative site, so the statuses of _Mobley_'s class-certification motion, _Kistler_, the Illinois rules, the antitrust guidelines, the Seventh Circuit BIPA ruling, and SB 947 rest on the law-firm and legal news reports cited. The July 2024 _Mobley_ ruling, Colorado SB 26-189, and the EEOC rescission are also cited at least partly to law-firm reports.]
+#table-note[_Note_: We could not access the court dockets or California's legislative site, so the statuses of _Mobley_'s class-certification motion, _Kistler_ (discussed below the table), the Illinois rules, the antitrust guidelines, the Seventh Circuit BIPA ruling, and SB 947 rest on the law-firm and legal news reports cited. The July 2024 _Mobley_ ruling, Colorado SB 26-189, and the EEOC rescission are also cited at least partly to law-firm reports.]
 
 The Fair Credit Reporting Act is our largest open question.
 A consumer report is information bearing on "character, general reputation, personal characteristics, or mode of living" that is used for employment @usc-15-1681a[§ 1681a(d)].
@@ -314,7 +314,7 @@ And the Act excludes reports "solely as to transactions or experiences between t
 The other part, that the job is a top choice, is the applicant's own statement, and counsel will have to say whether the exclusion reaches it.
 
 The question is live in court.
-In _Kistler v. Eightfold AI_, applicants allege that an AI hiring vendor is an unregistered consumer reporting agency @yona2026, and the court had not ruled on dismissal as of 20 October 2026 @azadian-kistler.
+In _Kistler v. Eightfold AI_, applicants allege that an AI hiring vendor is an unregistered consumer reporting agency @yona2026, and the court had not ruled on dismissal as of 20 October 2026, the date of the case summary we cite @azadian-kistler.
 Federal guidance that called algorithmic worker scores often consumer reports @cfpb-circular was withdrawn in May 2025 @cfpb-withdrawn.
 We think our position can be defended, but the law is not settled.
 Counsel reviews it before the month-2 gate, and the design limits help, because Signal uses no outside data, score, or ranking.

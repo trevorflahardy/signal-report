@@ -23,7 +23,7 @@ Our planning notes named two large risks for it, that employers may ignore signa
 The problem reaches every entry-level applicant, including our own classmates, and other job markets already use scarce signals.
 It also raises questions the course covers: who benefits from scarcity, who identity checks leave out, and how much personal data a hiring tool should hold.
 
-The second round, on 7 and 8 October, produced eight research reports from Gemini Deep Research, an AI research tool, including comparisons of two verification designs and three ways of delivering Signal.
+The second round, on 7 and 8 October, produced eight research reports from Gemini Deep Research, an AI research tool, including comparisons of two verification designs and of ways to deliver Signal.
 We did not trust them as written.
 Before relying on anything in them, we had a second AI system, Claude, check every claim against its source.
 Of 297 claims, 104 were only partly right and 29 were disputed (see table 9 in the appendix), so the body of this report cites none of those reports.
