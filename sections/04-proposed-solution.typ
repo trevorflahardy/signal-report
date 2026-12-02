@@ -39,9 +39,7 @@ A recruiter uploads the code column to the employer portal, which shows "Top cho
 Unused signals expire at the end of the month.
 Normal applications stay unlimited, and a signal works at any participating employer.
 Students agree not to sell or give signals away.
-Just as important is what Signal does not do.
-It is not a fraud screen, and employers keep their own identity checks.
-It does not detect AI writing, assess qualifications, rank applicants, or guarantee a review, and it never sends employers biometrics or ID images.
+Signal does not screen for fraud, detect AI writing, assess qualifications, rank applicants, or guarantee a review, and it never sends employers biometrics or ID images.
 
 #mock-screens()
 
@@ -157,7 +155,7 @@ That is how the switch stays inside the rights limit in Group Position: it links
 === Pilot Scope and Employer Participation Agreement
 
 The pilot is open to enrolled Bellini College students, undergraduate and graduate, who are 18 or older, and to Bellini graduates from the past 12 months.
-Phase 2, if the pilot earns it (see Continuing Support), extends Signal to all USF students and then to CareerSource Tampa Bay, the regional workforce board.
+Phase 2, if the pilot earns it (see Continuing Support), extends Signal to all USF students and then to CareerSource Tampa Bay.
 Recent graduates use a Signal account, because USF has closed alumni email accounts one year after a student's final semester since December 2023 @usf-alumni-m365 and USF does not publish whether alumni keep single sign-on.
 The graduate account means the design does not depend on the answer.
 Career Services confirms the degree in the registrar's record and sends a one-time sign-in code to the phone number or address on that record, the non-biometric pathway in NIST's identity-proofing guidelines @nist-800-63a[sec. 4.2.6].
@@ -179,7 +177,7 @@ They also agree to list only open jobs.
 What a signal buys is an earlier read and a better chance of one, on top of the employer's usual reading.
 It does not buy the recruiter a smaller pile.
 About 750 signals across 12 employers is roughly 60 each, or 10 a week over six weeks, and an employer that reads fewer than half of them, or fewer of the rest than before, is paused under the rules below.
-A missing signal is never a reason for rejection, but an application without one can lose its place in line.
+The cost falls on applications without a signal, which can lose their place in line.
 
 Every week of the live pilot each employer uploads a spreadsheet of codes, dates, counts, and yes or no answers, with no applicant names.
 It lists every code made for that employer's jobs, and a code still unchecked after a week counts as unreviewed, so ignoring signals shows up as a low rate.
@@ -194,8 +192,7 @@ An employer is paused if it misses two reports in a row, if it reviews fewer tha
 An application counts once it is a week old, so employers have time to read it.
 A pause ends when the employer fixes the problem.
 Pausing is the only penalty.
-If a job closes unreviewed, or its employer is paused with the code still unchecked, the code is voided and the student's app trades its receipt for one new code at another job.
-No new token is issued and no identity link is needed, because only that app holds the receipt; the employer sees just the code.
+A refund (table 1, step 5) issues no new token and needs no identity link, because only the student's app holds the receipt; the employer sees just the code.
 The new code keeps the original signal's month, which the portal shows, so it still counts as one of that month's three. Signal does not record which old code a new one replaced.
 Onboarding also warns students that revealing a top choice could weaken their bargaining position at the offer stage.
 
@@ -340,7 +337,7 @@ We also tried to write the strongest case that Signal is unlawful, the way an op
 It starts from the FCRA.
 A tag saying a person is eligible bears on employability, and a university service shared by employers operates on a cooperative nonprofit basis, so Signal is a consumer reporting agency.
 A credential employers rely on also makes USF an agent or employment agency in hiring, which could create a disparate impact for older or disabled applicants.
-Our reply is the FCRA defense above: an eligibility tag says little, if anything, about the listed traits, and for eligibility USF reports only its own records.
+Our reply is the FCRA defense above.
 Signal also does not perform the delegated screening that kept the agent theory alive in _Mobley_.
 Attaching a signal changes what an employer knows about one application; Signal does not choose among applicants.
 We think the reply holds for the design we propose.

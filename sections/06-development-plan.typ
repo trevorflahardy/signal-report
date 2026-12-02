@@ -70,8 +70,7 @@ Analysis, the final report, and the handoff use the rest of month 6.
   ),
 )
 
-The schedule is built around the slowest steps, and none of them is code.
-We file the four approvals that take the longest in month 1: USF IT's approval for single sign-on and the data release, the registrar's FERPA review, the IRB protocol, and counsel's engagement.
+The schedule is built around the slowest steps, the approvals filed in month 1, and none of them is code.
 Without IRB approval and at least eight employers on two hiring systems by month 3, the live pilot moves out of the grant period and into the following academic year, if it can be funded.
 
 A funder gets something usable even in that case.

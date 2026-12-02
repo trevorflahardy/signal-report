@@ -25,16 +25,15 @@ Professional and business services employ 284,800 people in the metro, and finan
 The regulation, reputation, and revenue frame from class explains why one of them would join.
 On regulation, Signal supplies notice language for jobs under state AI laws; on reputation, it gives the employer an accurate claim to make; on revenue, it may help recruiters reach interested applicants sooner, which we ask about in the recruiter interviews.
 Because signals in an interview auction helped less desirable firms most @laschever2021[p. 5], mid-size employers may have the most to gain if that result carries over, and the Tampa Bay Partnership, whose UpSkill Tampa Bay pilot promoted skills-based hiring, is one channel to them @tbp-workforce.
-Joining costs an employer reporting time and some extra reading.
-The portal pre-fills each report, and we aim to keep the work under an hour a report.
+Joining costs an employer some extra reading and reporting time, which we aim to keep under an hour a report.
 
-On the government side, CareerSource Tampa Bay, the regional workforce board, serves job seekers and employers in Hillsborough and Pinellas counties @careersource-tb.
+On the government side, CareerSource Tampa Bay serves job seekers and employers in Hillsborough and Pinellas counties @careersource-tb.
 It announced that its Brandon-area center would close on 28 August 2026, leaving six centers @dawson2026, which limits in-person capacity for phase 2.
 Phase 2 does not rely on those centers at first: all USF students become eligible before the CareerSource route, which would need its own funding (see Continuing Support).
 Because USF operates Signal, its employer-side records are likely public records (see table 4), and employers are told so before they sign.
 
 Inside the university, Signal depends on USF IT, the registrar, Career Services, Bellini College, and the IRB, and we would ask Student Accessibility Services to help with accessibility testing.
-We file all approval requests in month 1 and will ask each office the pilot depends on for a letter of support before the grant starts (see Timeline).
+The approvals and letters of support we need from them are listed under Timeline.
 Every Bellini student already belongs to tCAP, announced in September 2026 @maready2026, and peer coaching can run through it.
 
 ==== Weather
@@ -69,7 +68,6 @@ Signal therefore verifies people through institutions they already belong to, of
 Search time is costly.
 The national median duration of unemployment was 11.9 weeks in October 2026, up from 11.5 weeks in September @bls-a12.
 Signal's main economic benefit would be timing: a signal lets a recruiter reach likely sincere applications sooner, and an applicant may spend more effort on fewer, better-chosen jobs.
-It does not shrink the pile, because employers agree not to skip applications without a signal.
 Both effects are expectations; the recruiter interviews and the exit survey ask about them.
 
 Signal shifts some cost to employers, as extra reading and reporting time, which the pre-filled reports keep small.
@@ -92,12 +90,11 @@ Whether Signal saves or costs energy overall, the effect is negligible, and we c
 
 Trust in automated evaluation is low: only 26% of job candidates in a 2025 Gartner survey trusted AI to evaluate them fairly @gartner-trust.
 For people entering work, a signal is a different kind of thing from AI evaluation, because it is information the applicant chooses to send.
-Signal also never penalizes assistive writing tools.
-That matters for people with a disability, whose employment-population ratio, the share of a group with a job, was 22.8% in 2025, against 65.2% for people without one, 11-month averages not strictly comparable with other years @bls-disability.
+Signal also never penalizes assistive writing tools, which matters for people with a disability, whose employment-population ratio, the share of a group with a job, was 22.8% in 2025, against 65.2% for people without one, 11-month averages not strictly comparable with other years @bls-disability.
 
 There are societal risks as well.
 Signals could give insiders an advantage and leave first-generation students behind.
-Coaching that starts with first-generation students, together with monthly expiry, which leaves no reason to hold signals back, is meant to narrow that gap.
+Coaching that starts with first-generation students and monthly expiry are meant to narrow that gap.
 Signals could also come to feel mandatory, so the portal never labels an application unsignaled.
 And a student who reveals a top choice could lose bargaining power at the offer stage, which onboarding warns about.
 Table 3 tracks the first-generation gap in signal use and any drop in the review rate for unsignaled applications.
@@ -159,7 +156,7 @@ The third and fourth are about data.
 The voluntary demographic surveys collect sensitive data that Principle 1.6 would have us avoid.
 We keep them, since without them no one can tell whether verification or signals work worse for some groups, as Principles 1.4 and 2.5 require, but they stay voluntary and separate from tokens.
 Employer outcome reports collect hiring data too.
-They are the only way to tell whether employers ignore signals, and they carry codes, dates, counts, and yes or no answers only.
+They are the only way to tell whether employers ignore signals, and they carry no applicant names.
 
 The fifth is priority.
 Principle 1.1 gives priority to the less advantaged, while Signal gives everyone the same three signals.

@@ -26,7 +26,7 @@ It also raises questions the course covers: who benefits from scarcity, who iden
 The second round, on 7 and 8 October, produced eight research reports from Gemini Deep Research, an AI research tool, including comparisons of two verification designs and three ways of delivering Signal.
 We did not trust them as written.
 Before relying on anything in them, we had a second AI system, Claude, check every claim against its source.
-Of 297 claims, 104 were only partly right and 29 were disputed (see table 9 in the appendix), which is why the body of this report cites none of those reports. It cites original sources where they could be opened, and a law-firm or news report where they could not (the note under table 4 lists the legal ones).
+Of 297 claims, 104 were only partly right and 29 were disputed (see table 9 in the appendix), so the body of this report cites none of those reports.
 
 === Choices Inside Signal
 
@@ -37,12 +37,11 @@ Partnering with an incumbent would reach more employers, but it would test one v
 
 Verification was the hardest of these choices.
 Our design uses USF's login for students and a Career Services check for recent graduates.
-We weighed the ID-and-selfie version because the utilitarian count in Group Position favors it: it would reach people outside the university and make invented accounts harder there, and it resembles what some employers already buy @greenhouse-clear.
+We weighed the ID-and-selfie version because the utilitarian count in Group Position favors it and because it resembles what some employers already buy @greenhouse-clear.
 Against it, 2019 tests by the National Institute of Standards and Technology (NIST) found that face-matching errors differ by demographic group.
 False-positive rates, which decide how easily an impostor passes, "often vary by factors of 10 to beyond 100 times."
 The false-negative differences that decide how often a real person is rejected were much smaller, and both depend on the algorithm @grother2019[p. 2].
 An ID-and-selfie check would also bring in biometric privacy law and shut out people without a standard photo ID.
-And that extra protection would not extend to the schemes in the Problem Description, which are built on real stolen identities.
 
 We decided against detecting AI writing because of the detector results in Group Position.
 On the number of signals, we looked at what other markets allow.
@@ -74,7 +73,7 @@ We agree, and it is one more reason Signal never checks authorship.
 Labor advocates would say the burden belongs on employers, who created much of the problem with ghost jobs and thin recruiting staffs, and that a signal spent on a posting with no intent to hire is lost.
 We agree, so employers list only open jobs, students see each employer's review rate, and a signal sent to a job that closes unreviewed is refunded.
 Employers themselves would object from the other side: a third party should not tell them how to read applications or ask for their hiring data.
-The participation agreement does both, and we kept it small for that reason. The data it asks for is limited to codes, dates, counts, and yes or no answers, and its only penalty is a pause.
+The participation agreement does both, and we kept it small for that reason: it asks for no applicant names, and its only penalty is a pause.
 Burned-out recruiters would want a filter.
 We will not offer one, because a filter turns a missing signal into a rejection.
 
@@ -90,8 +89,7 @@ The anonymous tokens described above are our answer.
 Disability-rights lawyers would treat a selfie check as a legal risk as well as an ethical one.
 Under the Americans with Disabilities Act (ADA), criteria that "screen out or tend to screen out" people with disabilities can be unlawful @usc-42-12112[§ 12112(b)(6)], which is part of why the selfie check stays out.
 People outside the university would point out that a USF login leaves them out.
-They are right.
-Phase 2 is the first step toward them, opening Signal to all USF students and then to CareerSource Tampa Bay.
+It does, and phase 2 is only a first step toward them.
 
 Two objections are about what happens to any measure once people care about it.
 Goodhart's law, which Strathern states as "When a measure becomes a target, it ceases to be a good measure" @strathern1997[p. 308], suggests that people will trade signals once signals matter.
