@@ -4,7 +4,6 @@
 
 We ask for \$100,000 and six months for 10 recent graduates to run a free Signal pilot for Bellini College students and recent graduates with 12 Tampa Bay employers.
 A funder's decision comes down to four questions: is the problem worth addressing, is the solution well thought out, does it properly consider the ethical and legal dimensions, and is it technically sound?
-We end by answering each one.
 
 The problem is worth addressing.
 Vendor data show applications per job roughly doubling since 2022 while applying became nearly free, and an application that costs nothing to send tells an employer almost nothing about who wants the job.
@@ -20,8 +19,7 @@ It is technically sound because almost none of it is new.
 Signal rests on published token standards and a login students already have, and it runs in simulation before any real student depends on it.
 
 We have not ruled out two risks: that signals favor students who are already ahead, and that employers ignore them.
-We did not design those risks away, because we could not.
-What we did was give each one a measurement and a failure threshold in table 3, though for the first it shows who uses signals and not who benefits, and we will report the result either way.
+Each has a measurement and a failure threshold in table 3, though for the first it shows who uses signals and not who benefits, and we will report the result either way.
 If Signal works, Bellini's entry-level applicants get a way to be noticed without paying, giving up biometrics, or changing how they write, and Tampa Bay gets a tested design to extend.
 If it does not, the funder still gets audited open-source software, a reviewed legal analysis, and evidence about why.
 

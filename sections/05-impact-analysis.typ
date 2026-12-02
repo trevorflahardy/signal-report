@@ -12,7 +12,6 @@ USF enrolled 49,875 students in fall 2025, 9.5% of them international @usf-factb
 It counted more than 4,300 first-generation students in 2023, an undercount because students report that status voluntarily @smith2023.
 Bellini College graduates nearly 500 students a year @delamarter2025.
 
-Those numbers describe who Signal can help and who it cannot.
 Bellini students and recent graduates are entry-level job seekers in a metro where unemployment ran above the national rate (see the Problem Description).
 A signal gives them a way to show local employers, who otherwise see only volume, which jobs they want most.
 We expect that benefit and will measure it through review rates and response times.
@@ -23,8 +22,7 @@ Phase 2 would bring in the rest of USF and then CareerSource Tampa Bay, which al
 
 If the national vendor data in the Problem Description hold in Tampa, local employers face the same high application volume and need a usable signal.
 Professional and business services employ 284,800 people in the metro, and financial activities employ 142,200, in preliminary September 2026 figures @bls-tampa-eag.
-Why would one of them join?
-We use the regulation, reputation, and revenue frame from class to answer.
+The regulation, reputation, and revenue frame from class explains why one of them would join.
 On regulation, Signal supplies notice language for jobs under state AI laws; on reputation, it gives the employer an accurate claim to make; on revenue, it may help recruiters reach interested applicants sooner, which we ask about in the recruiter interviews.
 Because signals in an interview auction helped less desirable firms most @laschever2021[p. 5], mid-size employers may have the most to gain if that result carries over, and the Tampa Bay Partnership, whose UpSkill Tampa Bay pilot promoted skills-based hiring, is one channel to them @tbp-workforce.
 Joining costs an employer reporting time and some extra reading.
@@ -46,8 +44,7 @@ USF closed all campuses for Hurricane Helene from 25 to 27 September 2024 @usf-h
 It closed them again for Hurricane Milton on 7 October 2024 and expected normal operations only on 21 October @usf-milton.
 
 A storm is the clearest example of what the risk lecture called a common-cause failure, one event that takes out several parts of a system at once.
-So we designed around it.
-A closure like these would not stop issued tokens or code checks from working: tokens already issued keep working and employers can still check codes, because Signal runs in a cloud region outside Florida and checking a code does not touch USF systems.
+Tokens already issued would keep working through a closure like these, and employers could still check codes, because Signal runs in a cloud region outside Florida and checking a code does not touch USF systems.
 New sign-ins still depend on USF's login and Career Services staff, though, and a closure would put the pilot's timing at risk.
 For that case we adopt a storm rule.
 If USF closes for a declared emergency, the expiring month's key stays valid and employer deadlines slip for the length of the closure, but never past the month-6 data cutoff.
@@ -75,11 +72,9 @@ Signal's main economic benefit would be timing: a signal lets a recruiter reach 
 It does not shrink the pile, because employers agree not to skip applications without a signal.
 Both effects are expectations; the recruiter interviews and the exit survey ask about them.
 
-There are costs on the other side of the ledger.
-Part of the cost shifts to employers as extra reading and as reporting time, which the pre-filled reports keep small.
+Signal shifts some cost to employers, as extra reading and reporting time, which the pre-filled reports keep small.
 A project under budget pressure could also start selling extra signals, as LinkedIn does through Premium @hutchinson2023.
 Signal's charter keeps it free to applicants, and any employer fee buys no visibility or data.
-Some of what is at stake does not have a price at all.
 The social cost-benefit analysis from class counts harms that money does not measure well, such as losing a job, and a student wrongly blocked by verification bears a cost of that kind.
 That is why table 3 counts those students directly instead of folding them into a dollar figure.
 
@@ -100,7 +95,7 @@ For people entering work, a signal is a different kind of thing from AI evaluati
 Signal also never penalizes assistive writing tools.
 That matters for people with a disability, whose employment-population ratio, the share of a group with a job, was 22.8% in 2025, against 65.2% for people without one, 11-month averages not strictly comparable with other years @bls-disability.
 
-The societal risks are real, too.
+There are societal risks as well.
 Signals could give insiders an advantage and leave first-generation students behind.
 Coaching that starts with first-generation students, together with monthly expiry, which leaves no reason to hold signals back, is meant to narrow that gap.
 Signals could also come to feel mandatory, so the portal never labels an application unsignaled.
@@ -171,7 +166,6 @@ Principle 1.1 gives priority to the less advantaged, while Signal gives everyone
 Extra help comes through coaching instead, because weighting signals by background would require tying sensitive data to each student's signals and would label students. Coaches learn that a student is first-generation only if the student says so.
 
 Principle 2.9 adds that "in cases where misuse or harm are predictable or unavoidable, the best option may be to not implement the system" @acm-code.
-We took that seriously.
 We applied it to the ID-and-selfie version, which we did not build, and we apply it to our own design through the triggers in table 6.
 
 #figure(

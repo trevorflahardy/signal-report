@@ -2,7 +2,7 @@
 
 == Group Position
 
-The question we took from these facts is simple to ask and hard to answer: when applying costs almost nothing, how can an employer tell which applicants want the job, without anyone giving up fairness, access, or privacy to prove it?
+These facts leave one question: when applying costs almost nothing, how can an employer tell which applicants want the job, without anyone giving up fairness, access, or privacy to prove it?
 We treat it mainly as a problem of information.
 A nearly free application says little about interest, and screening more of them, by people or by software, does not put that information back.
 
@@ -70,14 +70,13 @@ A student wrongly blocked at sign-in loses the ability to signal at all, so we w
 Fair access, second in that ranking, is the duty our own design meets least well.
 By the Rawlsian test, Bellini's computing students are not the least advantaged job seekers in Tampa Bay.
 We start with them because the university login, Career Services, and an Institutional Review Board (IRB), which approves research with people, are all at USF, and that is where we can test the mechanism safely.
-The ID-and-selfie version would reach more of the people the pilot leaves out, and losing that is a real cost.
+The ID-and-selfie version would reach more of the people the pilot leaves out, and our design gives that up.
 Inside the pilot, the first-generation coaching meets part of the duty, and it is met in full only if phase 2, the expansion we plan if the pilot succeeds, takes Signal beyond Bellini. Even then, the order (the rest of USF, then CareerSource Tampa Bay, the regional workforce board) does not put the least advantaged first, which limits how well we meet it.
 
 === Rules That Follow from Our Position
 
 Our position says no one should be judged on how they wrote an application, so Signal checks one thing: that a real, unique, eligible person received the signal.
 It does not check who wrote the application, and it does not test skill.
-The reason is evidence, not convenience.
 In 2023 tests, seven widely used AI detectors flagged an average of 61.3% of 91 essays written for the TOEFL, an English test for non-native speakers, as AI-generated @liang2023.
 Detectors like these can wrongly flag writing by non-native English speakers, and in our judgment they would also penalize applicants who use assistive writing tools.
 So leaving authorship unchecked is an accessibility decision as much as a technical one.

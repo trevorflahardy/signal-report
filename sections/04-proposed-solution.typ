@@ -36,7 +36,6 @@ A recruiter uploads the code column to the employer portal, which shows "Top cho
   ),
 )
 
-A few rules hold the system together.
 Unused signals expire at the end of the month.
 Normal applications stay unlimited, and a signal works at any participating employer.
 Students agree not to sell or give signals away.
@@ -48,7 +47,7 @@ It does not detect AI writing, assess qualifications, rank applicants, or guaran
 
 === Why Scarce Signals Work and How Signal Differs
 
-The idea is borrowed, and we think that is a strength.
+Scarce signals are a borrowed idea.
 In the economics PhD market, applications with a signal led to interviews 31.5% of the time, against 24.7% without one, though the authors say their design "cannot prove" the signal caused the difference @coles2010[pp. 197-98].
 A theoretical model finds that signaling makes workers better off and raises the number of matches, with an unclear effect on employers, and that it "adds the most value for balanced markets" @coles2013[p. 99].
 The American Political Science Association piloted signaling in 2024 and now allows up to three signals @apsa-ejobs.
@@ -61,21 +60,20 @@ NRMP researchers' slides show average orthopaedic applications falling from 86 i
 Signals also pile up at some programs @pletcher2022, which is why we keep signals few and measure where they go.
 And because signals in the interview auction were "most valuable for less desirable firms trying to hire high desirability applicants" @laschever2021[p. 5], we will recruit a mix of employers and not only the best-known names.
 
-Why limit signals per person instead of making each application cost something?
-That approach has been tried.
+The other way to put a cost back is to charge for each application, and that approach has been tried.
 Charging senders a computing cost per message was proposed against junk mail @dwork1993[p. 139], but Laurie and Clayton concluded that this "proof-of-work" approach "will not be a solution to the problem of spam," because a cost high enough to stop spammers also blocks legitimate senders @laurie2004[p. 1].
 So Signal limits signals per person.
 A per-person limit has its own requirement: it needs a central authority that vouches for each identity, or one person can pose as many @douceur2002[p. 251].
 In the pilot the university plays that role.
 
-We are not the first to let applicants flag interest, and we do not claim to be.
+We are not the first to let applicants flag interest.
 Greenhouse's Dream Job lets candidates mark one application a month for free @greenhouse-dream-job.
 By July 2026 its chief executive put Dream Job applications at "nearly half a million" and said those candidates were hired at roughly five times the rate of others @royle2026.
 That is a company claim that does not control for who chooses to flag.
 Greenhouse also offers Real Talent, a suite that includes a check by the identity company CLEAR comparing a selfie with a government ID @greenhouse-clear @greenhouse-release-notes.
 LinkedIn lets paying Premium members mark openings as a top choice @linkedin-premium, up to three a month at its 2023 launch @hutchinson2023.
 
-Signal differs from each of them in a specific way.
+Signal differs from each of them.
 Unlike Dream Job, it works on any hiring system and gives three signals a month instead of one.
 It is free, where LinkedIn's top-choice flag requires Premium.
 It asks for no selfie or ID, which Real Talent's CLEAR check uses.
@@ -88,13 +86,12 @@ The student's app disguises each token, the issuer checks eligibility and signs 
 The signature still checks out, but the issuer never saw the token, so it cannot be traced to a student.
 A rough comparison is a notary who stamps a sealed envelope: the stamp is real, and the notary never read what was inside.
 
-None of this is our invention.
 Signal follows Privacy Pass, an anonymous-token design from the Internet Engineering Task Force, which sets Internet standards @rfc9576 @rfc9577 @rfc9578.
 It uses blind RSA signatures, a standard public-key method, from Request for Comments (RFC) 9474 @rfc9474.
 The Privacy Pass working group lists open-source implementations in Go, Rust, and TypeScript, built against draft versions @privacypass-drafts.
 With those implementations available, the outside cryptography review in month 4 targets the parts we write ourselves: binding tokens to job codes, key rotation, and the spent-token list.
 
-To fit six months, we cut scope on purpose.
+To fit six months, we cut scope.
 The pilot includes no live integrations with hiring software, no biometric check, and no second credential format.
 Each month of the plan ends in a go or no-go gate (see table 8 under Timeline).
 The team's three backend engineers build the issuer and redemption service in month 2, and that month's gate requires tokens to issue and redeem correctly in test.
@@ -113,7 +110,6 @@ Codes are single-use, bound to one job, checked only against the employer's own 
 When the app makes a code it also keeps a private receipt for refunds, and the redemption service stores only a hash of it.
 Key rotation is how unused signals expire.
 
-We should be exact about one word.
 The keyed hash is de-identified, not anonymous: anyone with the key and a list of USF IDs could re-link records.
 In class we distinguished removing an identifier from removing it irreversibly and discussed data leaks and court orders as ways stored data gets out.
 The government generally obtains stored data with a warrant, but the separations described above mean that in anonymous mode no stored record links students to jobs, so there is nothing of that kind to hand over.
@@ -142,8 +138,7 @@ Identity-linked records are kept only as long as USF's records retention schedul
 The app and portal aim to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA, above the 2.1 level the ADA web rule requires of USF (see table 4).
 Career Services offers a manual verification path for anyone who cannot complete the USF login; it ends in a Signal account tied to the same hashed USF ID, so the limit of three still holds.
 
-What Signal stops and what it cannot stop are two separate lists, and we keep them separate.
-It keeps bots and invented accounts from obtaining signals, because each signal starts with a USF login, a checked graduate account, or a manual check, and it blocks token and code reuse.
+Signal keeps bots and invented accounts from obtaining signals, because each signal starts with a USF login, a checked graduate account, or a manual check, and it blocks token and code reuse.
 It cannot stop a real student from giving or selling a signal.
 In anonymous mode a seller cannot be identified, which limits enforcement to voiding a code and switching modes.
 An outsider using a signal produces a mismatch between tag and application, which the participation agreement requires the employer to flag in its outcome report.
@@ -184,7 +179,7 @@ They also agree to list only open jobs.
 What a signal buys is an earlier read and a better chance of one, on top of the employer's usual reading.
 It does not buy the recruiter a smaller pile.
 About 750 signals across 12 employers is roughly 60 each, or 10 a week over six weeks, and an employer that reads fewer than half of them, or fewer of the rest than before, is paused under the rules below.
-A missing signal is never a reason for rejection, but an application without one can lose its place in line, and we would rather say so than imply that signals cost no one anything.
+A missing signal is never a reason for rejection, but an application without one can lose its place in line.
 
 Every week of the live pilot each employer uploads a spreadsheet of codes, dates, counts, and yes or no answers, with no applicant names.
 It lists every code made for that employer's jobs, and a code still unchecked after a week counts as unreviewed, so ignoring signals shows up as a low rate.
@@ -197,7 +192,7 @@ An optional pledge to answer signaled applications within 10 business days earns
 In return, Signal publishes each employer's review rate and median response time every week, so students can see which employers act on signals.
 An employer is paused if it misses two reports in a row, if it reviews fewer than half of its signaled applications for two reports in a row (with at least 10 across the two), or if its unsignaled review rate falls more than five points below its pre-pilot rate (counting at least 100).
 An application counts once it is a week old, so employers have time to read it.
-We do not treat these counts as statistical tests; they are tripwires, and a pause ends when the employer fixes the problem.
+A pause ends when the employer fixes the problem.
 Pausing is the only penalty.
 If a job closes unreviewed, or its employer is paused with the code still unchecked, the code is voided and the student's app trades its receipt for one new code at another job.
 No new token is issued and no identity link is needed, because only that app holds the receipt; the employer sees just the code.
@@ -253,7 +248,7 @@ With a test login in place of USF's, it tests Signal's own limits, single-use to
 It can show that anonymous mode accepts a transferred code and that account-bound mode exposes one, but it cannot test USF's login, real employer behavior, or how often students will transfer signals.
 
 The number a funder most wants is interview lift, meaning how many more interviews a signaled application earns, and six months cannot deliver it.
-We treat it as a hypothesis, not a result.
+We treat it as a hypothesis.
 About 750 signaled applications, at a baseline interview rate we assume to be 3% to 5%, cannot separate a modest lift from noise.
 Hires, which take about two months in Greenhouse's vendor data @hire-standard[p. 6], fall mostly after the pilot.
 For those reasons we report interview rates descriptively at month 6 and test the hypothesis in the first full academic year, if Signal continues, with an analysis plan registered in advance.
@@ -312,7 +307,7 @@ Signal follows the rules set in advance, and its charter (the written rules that
 )
 #table-note[_Note_: We could not access the court dockets or California's legislative site, so the statuses of _Mobley_'s class-certification motion, _Kistler_, the Illinois rules, the antitrust guidelines, the Seventh Circuit BIPA ruling, and SB 947 rest on the law-firm and legal news reports cited. The July 2024 _Mobley_ ruling, Colorado SB 26-189, and the EEOC rescission are also cited at least partly to law-firm reports.]
 
-The Fair Credit Reporting Act is our largest open question, so we lay it out in full.
+The Fair Credit Reporting Act is our largest open question.
 A consumer report is information bearing on "character, general reputation, personal characteristics, or mode of living" that is used for employment @usc-15-1681a[§ 1681a(d)].
 A consumer reporting agency furnishes such reports to third parties "for monetary fees, dues, or on a cooperative nonprofit basis" @usc-15-1681a[§ 1681a(f)].
 Being free is no defense, since a university service shared by employers could be read as cooperative and nonprofit.
