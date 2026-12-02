@@ -1,4 +1,9 @@
 *.pdf
+!main.pdf
 .DS_Store
 /png/
 *.bundle
+.remember*
+.vscode*
+.claude*
+!.claude/skills*
