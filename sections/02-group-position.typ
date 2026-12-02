@@ -47,23 +47,27 @@ It reaches more people and makes invented and duplicate accounts harder across t
 On equality against expression, the same count favors letting applicants bid, putting more weight on the jobs they want most, since larger bids tell employers more.
 The deontological answer is no to both: a face scan as the price of entry conflicts with privacy, and bidding conflicts with equal standing.
 
-We could have said that we considered every theory and chose what fit our goals best.
-That would hide the real decision, which is which theory wins when two of them collide, and it would let us side with whichever one backed the answer we already liked.
-The same collisions also come back later in the design, so we fixed a ranking once and held every later choice to it: rights, then fair access, then the most good.
+The easy way out would have been to say that we considered every theory and chose what fit our goals best... but that reasoning has a hole in it. It never says which theory wins when two of them collide, so each time we could have sided with whichever one backed the answer we already liked.
+To close that hole we fixed a ranking once and held every later choice to it: rights, then fair access, then the most good.
+
 Rights come first: consent, privacy, and equal treatment of everyone eligible, the deontological concerns, are limits that no utilitarian gain can override.
 Fair access, the Rawlsian concern, comes second.
 We treat it as a duty and not a limit, because every version we could build in six months leaves someone out; the duty shapes who gets help first and is the reason to reach past Bellini.
 Inside those limits and under that duty we choose the design that does the most good, which is where the utilitarian count gets its say.
 
-Applied to the two disagreements, rights win both.
-Signal uses USF's own checks and reaches fewer people, and every signal is worth the same, so employers learn less.
+That ranking settles both disagreements above.
+On identity checks, privacy outranks reach, so Signal uses USF's own checks instead of an ID and a selfie, and it reaches fewer people.
+On bidding, equal treatment outranks information, so every signal is worth the same, and employers learn less.
 In both cases the utilitarian gain was real, and we gave it up.
 
-The two remaining theories govern how we run the pilot, not what we build.
-Virtue ethics asks for honesty about Signal's limits and care for the students most likely to be left behind, which is why peer coaching on how to use signals is offered to first-generation students first.
-The capabilities approach works as a check on our own checks. An eligibility check that blocks a real person shrinks what that person can do, so we count failed checks and act when they pass a set rate (see table 6 in Impact Analysis).
+The two remaining theories govern how we would run the pilot, not what we build.
+Virtue ethics asks for honesty and care.
+Honesty means saying plainly what Signal cannot do.
+Care means watching for the students who could get the least out of it. A student who is the first in the family to attend college may have fewer people to ask where a signal is best spent, so the pilot would include peer coaching on using signals, offered to first-generation students first.
+The capabilities approach asks what a person is actually able to do, and it bears most on the eligibility check.
+A student wrongly blocked at sign-in loses the ability to signal at all, so we would count failed checks and act when they pass a set rate (see table 6 in Impact Analysis).
 
-That ranking counts against one of our own choices, and we would rather say so than hide it.
+Fair access, second in that ranking, is the duty our own design meets least well.
 By the Rawlsian test, Bellini's computing students are not the least advantaged job seekers in Tampa Bay.
 We start with them because the university login, Career Services, and an Institutional Review Board (IRB), which approves research with people, are all at USF, and that is where we can test the mechanism safely.
 The ID-and-selfie version would reach more of the people the pilot leaves out, and losing that is a real cost.
