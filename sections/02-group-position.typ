@@ -24,7 +24,7 @@ We chose to do one narrow thing and be clear about the rest.
 === Five Conflicts in the Design
 
 The design forced us through five conflicts.
-The first is information against privacy: employers want to know more about applicants, and applicants want to be known less. We handle it with anonymous tokens on the technical side and a consent screen on the legal side @cf-class-9.
+The first is information against privacy: employers want to know more about applicants, and applicants want to be known less. We handle it with anonymous tokens on the technical side and a consent screen on the legal side.
 The second is equality against expression, because giving everyone identical signals keeps a person from showing how much more they want one job than another.
 The third is security against access. Our design relies on USF's own checks, and the main alternative we weighed would instead open Signal to anyone by matching a government ID against a selfie.
 Stronger identity checks stop more invented and duplicate accounts, but they also shut out more real people.
@@ -33,7 +33,7 @@ The fifth is accountability against adoption; every duty we put on employers mak
 
 === How We Ranked the Ethical Theories
 
-To settle those conflicts we tested the design against the three ethical theories taught in class @cf-class-3.
+To settle those conflicts we tested the design against the three ethical theories taught in class.
 A utilitarian reading, which judges a choice by the total good it does, favors Signal because it helps recruiters find interested applicants sooner and lets applicants show where their interest lies.
 A deontological reading, which judges it by rights and duties whatever the outcome, supports its equal treatment and consent: everyone eligible gets the same three signals, nobody surrenders a face scan, and Signal never decides where a signal goes.
 Virtue ethics looks at character: it asks applicants to be honest about where they most want to work, and we owe the same honesty about what Signal cannot do.
@@ -91,15 +91,15 @@ And Signal stays free for applicants.
 
 === Beyond Compliance
 
-In class, Dr. Chagal-Feferkorn asked whether complying with the law is enough @cf-class-5.
+One question from class is whether complying with the law is enough.
 For Signal it is not.
 Signal could satisfy every law we review under Legal Compliance (table 4) and still disadvantage first-generation students or people outside the university, so it adds three things no law requires: coaching, published audits, and set thresholds that force a review.
 
-We also learned in class that every line of code "encodes decisions about what users can and cannot do" @cf-class-2.
+We also learned in class that code is itself a set of decisions about what its users can and cannot do.
 Where Signal's own code runs, we write the safeguards into it: the portal never displays "unsignaled," and the service that issues signals never gives anyone a fourth in a month (a refund only restores one already spent on a job the employer never reviewed).
 Inside employers' hiring software, which Signal does not control, we rely on the participation agreement each employer signs and on checking what share of signaled applications each employer reviews.
 
 That leaves the question of who answers when something goes wrong.
 We do not count recruiter review as a safeguard against unfair rejection. (Catching signals that changed hands does depend partly on recruiters' reports.)
-A human in the loop shifts responsibility to the person who understands the system least @cf-class-8, and we did not want our safety case to rest on that person.
+A human in the loop shifts responsibility to the person who understands the system least, and we did not want our safety case to rest on that person.
 Nor can we pass responsibility to a vendor: if a later version bought face matching and that tool turned out to be biased, the bias would be ours, because we would still answer for a tool we chose.

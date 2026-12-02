@@ -13,7 +13,7 @@ We compared the eight on four things: whether 10 graduates could build it in six
 
 We first had to ask whether a tool was the right answer at all.
 Regulation, such as limits on auto-apply tools or ghost postings, might do more than another piece of software.
-Rules may come, but law lags behind technology @cf-class-2, and a pilot can produce evidence in six months that a future rule could use.
+Rules may come, but law lags behind technology, and a pilot can produce evidence in six months that a future rule could use.
 
 The brief ranked ShiftProof first and Second Look second.
 ShiftProof, a tool for gig nurses to record shift offers and compare pay anonymously, depended on screenshots inside apps that can block them, and it needed a worker organization as a partner before it could help anyone.
@@ -64,7 +64,7 @@ Account-bound signals would expose most transfers, though, so that version stays
 
 === Objections from Outside the Group
 
-This part does for Signal what the last step of the RESOLVEDD strategy from class asks for: each group the decision affects makes its strongest argument against it, and we either show how we considered the argument or change the design @cf-class-23.
+This part does for Signal what the last step of the RESOLVEDD strategy from class asks for: each group the decision affects makes its strongest argument against it, and we either show how we considered the argument or change the design.
 
 Job seekers in a weak market would say that volume matters more to them than a way to show interest.
 They have a point, and normal applications stay unlimited.
@@ -86,7 +86,7 @@ In general surgery, signals raised the odds of being ranked for every applicant 
 We cannot predict which pattern Signal will follow.
 So the pilot measures the gap in signal use between first-generation and other students, coaching starts with first-generation students, and a large gap is a review trigger (table 6).
 
-Privacy advocates would argue that a registry of verified workers becomes surveillance infrastructure, and that "nothing to hide" ignores identity theft, profiling, and chilling effects @cf-class-9.
+Privacy advocates would argue that a registry of verified workers becomes surveillance infrastructure, and that the nothing-to-hide argument ignores identity theft, profiling, and chilling effects.
 The anonymous tokens described above are our answer.
 Disability-rights lawyers would treat a selfie check as a legal risk and not only an ethical one.
 Under the Americans with Disabilities Act (ADA), criteria that "screen out or tend to screen out" people with disabilities can be unlawful @usc-42-12112[§ 12112(b)(6)], which is part of why the selfie check stays out.
