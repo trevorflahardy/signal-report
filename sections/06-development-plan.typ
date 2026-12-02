@@ -84,11 +84,13 @@ Signal is built to continue after the grant without charging applicants.
 Our plan is for Career Services and Bellini College to run it from their budgets plus grants.
 Neither has committed, so the letters of support will ask about it.
 If they decline, Signal pauses instead of closing at once: issuing stops and the servers go offline while we look for another USF office to run it on the same terms, and if none agrees within one semester, Signal ends. Identity-linked records stay with USF under the retention schedule, and we publish the code and specification either way.
+
 One grant could fit later, with conditions.
 The National Science Foundation's Pathways to Enable Secure Open-Source Ecosystems program offers Track 1 awards of up to \$300,000, with a next deadline of 2 March 2027.
 Its principal investigator, however, must hold a faculty, full-time research, or open-source program office role, and it funds organizations that manage open-source ecosystems @nsf-pesose.
 So it fits only once other universities use Signal's specification, and the March deadline falls before our pilot starts; we would need a later deadline.
-If they agree to run it but neither budgets nor grants cover it, employers pay a flat fee that covers operating costs and buys no visibility or data.
+
+If Career Services and Bellini agree to run it but neither budgets nor grants cover it, employers pay a flat fee that covers operating costs and buys no visibility or data.
 Counsel re-reviews the FCRA position first, because a fee strengthens the reading that Signal is a reporting agency.
 
 Our own estimate for yearly maintenance is about \$23,750, built from the pilot's lines.
