@@ -12,7 +12,6 @@ USF enrolled 49,875 students in fall 2025, 9.5% of them international @usf-factb
 It counted more than 4,300 first-generation students in 2023, an undercount because students report that status voluntarily @smith2023.
 Bellini College graduates nearly 500 students a year @delamarter2025.
 
-Those numbers describe who Signal can help and who it cannot.
 Bellini students and recent graduates are entry-level job seekers in a metro where unemployment ran above the national rate (see the Problem Description).
 A signal gives them a way to show local employers, who otherwise see only volume, which jobs they want most.
 We expect that benefit and will measure it through review rates and response times.
@@ -23,20 +22,18 @@ Phase 2 would bring in the rest of USF and then CareerSource Tampa Bay, which al
 
 If the national vendor data in the Problem Description hold in Tampa, local employers face the same high application volume and need a usable signal.
 Professional and business services employ 284,800 people in the metro, and financial activities employ 142,200, in preliminary September 2026 figures @bls-tampa-eag.
-Why would one of them join?
-We use the regulation, reputation, and revenue frame from class @cf-class-2 to answer.
+The regulation, reputation, and revenue frame from class explains why one of them would join.
 On regulation, Signal supplies notice language for jobs under state AI laws; on reputation, it gives the employer an accurate claim to make; on revenue, it may help recruiters reach interested applicants sooner, which we ask about in the recruiter interviews.
 Because signals in an interview auction helped less desirable firms most @laschever2021[p. 5], mid-size employers may have the most to gain if that result carries over, and the Tampa Bay Partnership, whose UpSkill Tampa Bay pilot promoted skills-based hiring, is one channel to them @tbp-workforce.
-Joining costs an employer reporting time and some extra reading.
-The portal pre-fills each report, and we aim to keep the work under an hour a report.
+Joining costs an employer some extra reading and reporting time, which we aim to keep under an hour a report.
 
-On the government side, CareerSource Tampa Bay, the regional workforce board, serves job seekers and employers in Hillsborough and Pinellas counties @careersource-tb.
+On the government side, CareerSource Tampa Bay serves job seekers and employers in Hillsborough and Pinellas counties @careersource-tb.
 It announced that its Brandon-area center would close on 28 August 2026, leaving six centers @dawson2026, which limits in-person capacity for phase 2.
 Phase 2 does not rely on those centers at first: all USF students become eligible before the CareerSource route, which would need its own funding (see Continuing Support).
 Because USF operates Signal, its employer-side records are likely public records (see table 4), and employers are told so before they sign.
 
 Inside the university, Signal depends on USF IT, the registrar, Career Services, Bellini College, and the IRB, and we would ask Student Accessibility Services to help with accessibility testing.
-We file all approval requests in month 1 and will ask each office the pilot depends on for a letter of support before the grant starts (see Timeline).
+The approvals and letters of support we need from them are listed under Timeline.
 Every Bellini student already belongs to tCAP, announced in September 2026 @maready2026, and peer coaching can run through it.
 
 ==== Weather
@@ -45,9 +42,8 @@ The live pilot runs in hurricane season, and USF's recent history shows what tha
 USF closed all campuses for Hurricane Helene from 25 to 27 September 2024 @usf-helene.
 It closed them again for Hurricane Milton on 7 October 2024 and expected normal operations only on 21 October @usf-milton.
 
-A storm is the clearest example of what the risk lecture called a common-cause failure, one event that takes out several parts of a system at once @cf-class-21.
-So we designed around it.
-A closure like these would not stop issued tokens or code checks from working: tokens already issued keep working and employers can still check codes, because Signal runs in a cloud region outside Florida and checking a code does not touch USF systems.
+A storm is the clearest example of what the risk lecture called a common-cause failure, one event that takes out several parts of a system at once.
+Tokens already issued would keep working through a closure like these, and employers could still check codes, because Signal runs in a cloud region outside Florida and checking a code does not touch USF systems.
 New sign-ins still depend on USF's login and Career Services staff, though, and a closure would put the pilot's timing at risk.
 For that case we adopt a storm rule.
 If USF closes for a declared emergency, the expiring month's key stays valid and employer deadlines slip for the length of the closure, but never past the month-6 data cutoff.
@@ -72,15 +68,12 @@ Signal therefore verifies people through institutions they already belong to, of
 Search time is costly.
 The national median duration of unemployment was 11.9 weeks in October 2026, up from 11.5 weeks in September @bls-a12.
 Signal's main economic benefit would be timing: a signal lets a recruiter reach likely sincere applications sooner, and an applicant may spend more effort on fewer, better-chosen jobs.
-It does not shrink the pile, because employers agree not to skip applications without a signal.
 Both effects are expectations; the recruiter interviews and the exit survey ask about them.
 
-There are costs on the other side of the ledger.
-Part of the cost shifts to employers as extra reading and as reporting time, which the pre-filled reports keep small.
+Signal shifts some cost to employers, as extra reading and reporting time, which the pre-filled reports keep small.
 A project under budget pressure could also start selling extra signals, as LinkedIn does through Premium @hutchinson2023.
 Signal's charter keeps it free to applicants, and any employer fee buys no visibility or data.
-Some of what is at stake does not have a price at all.
-The social cost-benefit analysis from class counts harms that money does not measure well, such as losing a job @cf-class-21, and a student wrongly blocked by verification bears a cost of that kind.
+The social cost-benefit analysis from class counts harms that money does not measure well, such as losing a job, and a student wrongly blocked by verification bears a cost of that kind.
 That is why table 3 counts those students directly instead of folding them into a dollar figure.
 
 ==== Environmental
@@ -97,12 +90,11 @@ Whether Signal saves or costs energy overall, the effect is negligible, and we c
 
 Trust in automated evaluation is low: only 26% of job candidates in a 2025 Gartner survey trusted AI to evaluate them fairly @gartner-trust.
 For people entering work, a signal is a different kind of thing from AI evaluation, because it is information the applicant chooses to send.
-Signal also never penalizes assistive writing tools.
-That matters for people with a disability, whose employment-population ratio, the share of a group with a job, was 22.8% in 2025, against 65.2% for people without one, 11-month averages not strictly comparable with other years @bls-disability.
+Signal also never penalizes assistive writing tools, which matters for people with a disability, whose employment-population ratio, the share of a group with a job, was 22.8% in 2025, against 65.2% for people without one, 11-month averages not strictly comparable with other years @bls-disability.
 
-The societal risks are real, too.
+There are societal risks as well.
 Signals could give insiders an advantage and leave first-generation students behind.
-Coaching that starts with first-generation students, together with monthly expiry, which leaves no reason to hold signals back, is meant to narrow that gap.
+Coaching that starts with first-generation students and monthly expiry are meant to narrow that gap.
 Signals could also come to feel mandatory, so the portal never labels an application unsignaled.
 And a student who reveals a top choice could lose bargaining power at the offer stage, which onboarding warns about.
 Table 3 tracks the first-generation gap in signal use and any drop in the review rate for unsignaled applications.
@@ -164,14 +156,13 @@ The third and fourth are about data.
 The voluntary demographic surveys collect sensitive data that Principle 1.6 would have us avoid.
 We keep them, since without them no one can tell whether verification or signals work worse for some groups, as Principles 1.4 and 2.5 require, but they stay voluntary and separate from tokens.
 Employer outcome reports collect hiring data too.
-They are the only way to tell whether employers ignore signals, and they carry codes, dates, counts, and yes or no answers only.
+They are the only way to tell whether employers ignore signals, and they carry no applicant names.
 
 The fifth is priority.
 Principle 1.1 gives priority to the less advantaged, while Signal gives everyone the same three signals.
 Extra help comes through coaching instead, because weighting signals by background would require tying sensitive data to each student's signals and would label students. Coaches learn that a student is first-generation only if the student says so.
 
 Principle 2.9 adds that "in cases where misuse or harm are predictable or unavoidable, the best option may be to not implement the system" @acm-code.
-We took that seriously.
 We applied it to the ID-and-selfie version, which we did not build, and we apply it to our own design through the triggers in table 6.
 
 #figure(
@@ -188,20 +179,20 @@ We applied it to the ID-and-selfie version, which we did not build, and we apply
     [Employers reject, filter out, or skip applications without a signal (1.4)], [The agreement bans it; the portal never labels an application unsignaled; onboarding check of hiring-system rules], [Unsignaled review rate versus the employer's pre-pilot rate, which can show skipping but not rejection after a read], [A drop past the table 3 threshold pauses that employer],
     [Signals are sold or given away (1.3)], [Terms ban transfers; single-use tokens and codes; monthly expiry], [Mismatch reports (a lower bound) and the anonymous exit survey], [Mismatch reports past the table 3 threshold switch the pilot to account-bound signals],
     [First-generation students use fewer signals (1.4)], [Peer coaching that reaches first-generation students first; monthly expiry], [Self-reported signal use by first-generation status, in a short anonymous poll at the end of August and in the exit survey], [A gap over 15 points with 30 or more respondents adds a second coaching round; smaller groups go to the advisory board],
-    [Breach of Signal's servers (2.9)], [Signal's own servers, with no identity vendor; only the records in table 2 stored], [Penetration tests and security monitoring], [Any breach of personal information pauses issuance and triggers notice under the Florida Information Protection Act],
+    [Breach of Signal's servers (2.9)], [Signal's own cloud deployment, with no identity vendor; only the records in table 2 stored], [Penetration tests and security monitoring], [Any breach of personal information pauses issuance and triggers notice under the Florida Information Protection Act],
     [Pressure to sell extra signals (3.1)], [The charter bans charging applicants for signals], [Advisory board review of every revenue plan], [Any proposal to charge applicants for more signals is rejected],
   ),
 )
 
-The register is also how we answer the ACM CARE questions from class, which walk a project through four stages: consider, analyze, review, and evaluate @cf-class-22.
+The register is also how we answer the ACM CARE questions from class, which walk a project through four stages: consider, analyze, review, and evaluate.
 We considered who is affected in the impact sections above, including the people the pilot leaves out.
 We analyzed which rights and which parts of the Code are in play in table 5.
 We reviewed the alternatives and their mitigations in Alternate Positions, where the ID-and-selfie version and bidding lost.
 The last stage asks how the chosen alternative will be monitored, and table 6 is that answer: every row names what we watch, the point at which we act, and the action, which ranges from a second round of coaching to pausing Signal.
 
-The register follows the Responsible AI pillars from class as well @cf-class-2.
+The register follows the Responsible AI pillars from class as well.
 For the lifecycle pillar, monitoring runs from launch through handoff.
 Governance comes from the charter, which bans charging applicants, and from an advisory board of a student, a disability services representative, an employer, a privacy expert, and a labor representative, which reviews any fee or design change.
 Cross-functional dialogue happens when that board, outside counsel, and the IRB each review the design.
 Alternate Positions sets out the main objections to each of our choices, as the dialectics pillar asks, and because monthly gates can stop the pilot, the plan follows the last pillar: progression, not perfection.
-Each row also applies the liability advice from class: think about who can be harmed, take measures to reduce the risk, and document them @cf-class-8.
+Each row also applies the liability advice from class: think about who can be harmed, take measures to reduce the risk, and document them.
