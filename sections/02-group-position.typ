@@ -23,18 +23,18 @@ Employers judge both with their own checks.
 We chose to do one narrow thing and be clear about the rest.
 
 The design forced us through five conflicts, and none of them resolved cleanly.
-The first is information against privacy: employers want to know more about applicants, and applicants want to be known less. We handle it with anonymous tokens on the technical side and a consent screen on the legal side (Chagal-Feferkorn, "Class 9").
+The first is information against privacy: employers want to know more about applicants, and applicants want to be known less. We handle it with anonymous tokens on the technical side and a consent screen on the legal side @cf-class-9.
 The second is equality against expression, because giving everyone identical signals keeps a person from showing how much more they want one job than another.
 The third is security against access: stronger identity checks would stop more invented and duplicate accounts, but they would also shut out more real people.
 The fourth is privacy against enforcement, since tokens that cannot be traced to a student also cannot be stopped from changing hands.
 The fifth is accountability against adoption; every duty we put on employers makes them less willing to join.
 
-We tested the design against the three ethical approaches taught in class (Chagal-Feferkorn, "Class 3").
+We tested the design against the three ethical approaches taught in class @cf-class-3.
 A utilitarian reading favors Signal because it helps recruiters find interested applicants sooner and lets applicants show where their interest lies.
 A deontological reading supports its equal treatment and consent: everyone eligible gets the same three signals, nobody surrenders a face scan, and Signal never decides where a signal goes.
 Virtue ethics asks applicants to be honest about where they most want to work, and we owe the same honesty about what Signal cannot do.
 We added two tests from outside the lecture.
-Rawls asks whether an arrangement works to the benefit of the least advantaged (42-43), and the capabilities approach asks, "What is each person able to do and to be?" (Nussbaum 18).
+Rawls asks whether an arrangement works to the benefit of the least advantaged @rawls2001[pp. 42-43], and the capabilities approach asks, "What is each person able to do and to be?" @nussbaum2013[p. 18].
 
 The frameworks do not always agree, and this is where we had to make a choice instead of a list.
 A utilitarian count favors V2, the government ID plus a selfie check, over our design, V1, which relies on the university's own checks.
@@ -57,7 +57,7 @@ Under the capabilities approach, a check that blocks a real person shrinks what 
 Signal checks one thing: that a real, unique, eligible person received the signal.
 It does not check who wrote the application, and it does not test skill.
 The reason is evidence, not convenience.
-In 2023 tests, seven widely used AI detectors flagged an average of 61.3% of 91 essays written for the TOEFL, an English test for non-native speakers, as AI-generated (Liang et al.).
+In 2023 tests, seven widely used AI detectors flagged an average of 61.3% of 91 essays written for the TOEFL, an English test for non-native speakers, as AI-generated @liang2023.
 Detectors like these can wrongly flag writing by non-native English speakers, and in our judgment they would also penalize applicants who use assistive writing tools.
 So leaving authorship unchecked is an accessibility decision as much as a technical one.
 Onboarding tells students that Signal does not check how an application was written and that each employer sets its own rules on AI use.
@@ -68,12 +68,12 @@ We tell students that unused signals expire at the end of each month, which make
 A signal spent by an AI agent counts if the student allowed it; only the student's login collects the month's three, which caps an agent at three, though Signal cannot tell who chose the job.
 And Signal stays free for applicants.
 
-In class, Dr. Chagal-Feferkorn asked whether complying with the law is enough (Chagal-Feferkorn, "Class 5").
+In class, Dr. Chagal-Feferkorn asked whether complying with the law is enough @cf-class-5.
 For Signal it is not.
 Signal could satisfy every law in table 4 and still disadvantage first-generation students or people outside the university, so it adds coaching, review triggers, and published audits that no law requires.
-We also learned in class that every line of code "encodes decisions about what users can and cannot do" (Chagal-Feferkorn, "Class 2").
+We also learned in class that every line of code "encodes decisions about what users can and cannot do" @cf-class-2.
 Where Signal's own code runs, we write the safeguards into it: the portal never displays "unsignaled," and the issuer never issues a fourth signal in a month (a refund only restores one already spent on a job the employer never reviewed).
 Inside employers' hiring software, which Signal does not control, we rely on the agreement and a review-rate check.
 We do not count recruiter review as a safeguard against unfair rejection. (Catching transfers does depend partly on recruiters' reports.)
-A human in the loop shifts responsibility to the person who understands the system least (Chagal-Feferkorn, "Class 8"), and we did not want our safety case to rest on that person.
+A human in the loop shifts responsibility to the person who understands the system least @cf-class-8, and we did not want our safety case to rest on that person.
 Nor can we pass responsibility to a vendor: if a later version bought face matching and that tool turned out to be biased, the bias would be ours, because we would still answer for a tool we chose.

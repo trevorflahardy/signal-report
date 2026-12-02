@@ -174,11 +174,12 @@
   #body
 ]
 
-// Works Cited: centered heading (kept in the outline), hanging indents.
-#let works-cited(body) = {
+// References: centered heading (kept in the outline), IEEE numbered list.
+// The list itself comes from refs.yml through bibliography().
+#let references(body) = {
   pagebreak(weak: true)
   show heading.where(level: 1): set align(center)
-  set par(first-line-indent: 0pt, hanging-indent: 0.5in, justify: false)
+  set par(first-line-indent: 0pt, justify: false)
   body
 }
 
