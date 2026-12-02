@@ -4,9 +4,9 @@
 
 === Budget and Resources
 
-The project has to fit the \$100,000 budget "with the manpower provided (10 recent graduates of USF's CSE program)" @licato-template.
-We read this as providing the team's labor.
-The arithmetic supports that reading: paying 10 people Florida's \$15.00 minimum wage @fla-const-x-24 full time for 26 weeks would cost \$156,000, more than the whole award.
+We ask for \$100,000, and the team is 10 recent graduates of USF's computer science and engineering program.
+Our main budget assumes their labor is provided alongside the award and not paid from it.
+The arithmetic leaves little choice: paying 10 people Florida's \$15.00 minimum wage @fla-const-x-24 full time for 26 weeks would cost \$156,000, more than the whole award.
 So the award pays for what the team cannot produce itself.
 
 The 10 roles are one product manager, three backend engineers, one integrations engineer (employer portal, code checks, and outcome reports across hiring systems), one security and operations (DevOps) engineer, two frontend engineers, one data and evaluation researcher, and one user experience (UX) and accessibility researcher.
@@ -39,7 +39,7 @@ The team lacks legal expertise, which the budget buys from outside counsel, and 
   ),
 )
 
-We also priced the other reading, in case labor must come from the award.
+We also priced the other case, in which labor must come from the award.
 In that case we pay the 10 graduates as half-time fellows.
 At 20 hours a week for 26 weeks and \$15.00 an hour, that is \$78,000, plus roughly \$8,000 in payroll taxes.
 The remaining \$14,000 covers a smaller security review (\$5,000), legal review (\$4,000), hosting (\$2,000), incentives (\$2,000), and contingency (\$1,000).
@@ -72,7 +72,7 @@ Analysis, the final report, and the handoff use the rest of month 6.
 
 The schedule is built around the slowest steps, and none of them is code.
 We file the four approvals that take the longest in month 1: USF IT's approval for single sign-on and the data release, the registrar's FERPA review, the IRB protocol, and counsel's engagement.
-Without IRB approval and at least eight employers on two hiring systems by month 3, the live pilot becomes the first-year plan, if it can be funded.
+Without IRB approval and at least eight employers on two hiring systems by month 3, the live pilot moves out of the grant period and into the following academic year, if it can be funded.
 
 A funder gets something usable even in that case.
 If the live pilot cannot run, the grant still produces audited, open-source software (the token issuer, student app, and employer portal) and a participation agreement and legal analysis reviewed by counsel.
@@ -105,4 +105,4 @@ If any of those five passes its failure threshold, phase 2 does not open, and we
 
 === Individual Written Response
 
-This group report holds no individual text, because each member submits an individual written response separately, as the _Final Project Instructions_ @final-project-instructions require for the 20-point individual reflection.
+This group report holds no individual text. Each member submits an individual written response separately.
