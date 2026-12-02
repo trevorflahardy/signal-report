@@ -29,4 +29,4 @@
 #include "sections/06-development-plan.typ"
 #include "sections/07-conclusion.typ"
 #include "sections/08-appendix-generative-ai-use-disclosure.typ"
-#include "sections/09-works-cited.typ"
+#include "sections/09-references.typ"
