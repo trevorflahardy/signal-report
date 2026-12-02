@@ -9,10 +9,9 @@ A nearly free application says little about interest, and screening more of them
 Our position is that an applicant should be able to show an employer which jobs they want most, in a way the employer can believe.
 They should not have to give up privacy, hand over biometrics, pay, or be judged on how they wrote the application to do it.
 Employers still make every hiring decision.
-And preventing abuse is Signal's job, not the applicant's.
 
-Signal is our way to do that, and a short summary helps here because the Proposed Solution comes later.
-Each month an eligible student or recent graduate signs in, agrees on a consent screen that the university may confirm eligibility, and collects three signals, which are anonymous digital tokens.
+"Signal" is our way to do that.
+Each month an eligible student or recent graduate signs in to an application, called Signal, agrees on a consent screen that the university may confirm eligibility, and collects three signals, which are anonymous digital tokens.
 Spending one on an application tells that employer the job was one of at most three top choices that month.
 The design we chose, V1, checks eligibility through the university: its login for students and a Career Services check for recent graduates. The main alternative, V2, is a government ID plus a selfie check.
 The pilot covers one college, and phase 2 is the expansion after it.
