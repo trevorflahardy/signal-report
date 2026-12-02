@@ -108,9 +108,9 @@ When the app makes a code it also keeps a private receipt for refunds, and the r
 Key rotation is how unused signals expire.
 
 The keyed hash is de-identified, which is weaker than anonymous: anyone with the key and a list of USF IDs could re-link records.
-In class we distinguished removing an identifier from removing it irreversibly and discussed data leaks and court orders as ways stored data gets out.
+Removing an identifier is different from removing it irreversibly, and stored data gets out through leaks and court orders.
 The government generally obtains stored data with a warrant, but the separations described above mean that in anonymous mode no stored record links students to jobs, so there is nothing of that kind to hand over.
-In table 2 we answer the four exposure questions from class (who sees the information, what details, in what context, and for how long) for each part of Signal.
+In table 2 we answer four questions about exposure (who sees the information, what details, in what context, and for how long) for each part of Signal.
 
 #figure(
   kind: table,
@@ -207,7 +207,7 @@ Students may hold back before fall classes, so outreach starts in month 4. We re
 Transfers past the 2% trigger switch the pilot to account-bound signals.
 The last problem is money: funding ends with the grant, and Continuing Support sets out the plan for after it.
 
-Two points from the risk-analysis lecture shaped this list.
+Two principles of risk analysis shaped this list.
 A risk estimate can go wrong by assuming perfect human behavior, so most backups fire on a missed approval or on a number we collect, without waiting for someone to speak up; the manual path and outreach run from the start. Some of those numbers come from employers, so the report asks about every code, and a missed report is itself a trigger.
 And failures that share a cause do not happen one at a time.
 The login, the registrar, Career Services, and the IRB are all USF, so a single slow quarter at the university could delay all four.
@@ -260,7 +260,7 @@ Group breakdowns come from the voluntary survey, which Career Services also offe
 No single fairness measure fits every decision @abuelyounes2020[p. 2].
 We look for equal failure rates in verification and measure the usage gap in signals, but we set no outcome quotas for employers.
 
-Next to each gap we report the impact ratio from class, one group's rate divided by the highest group's, where under four-fifths is the usual warning sign. For verification the ratio uses success rates.
+Next to each gap we report the impact ratio, one group's rate divided by the highest group's, where under four-fifths is the usual warning sign. For verification the ratio uses success rates.
 Federal guidelines use that ratio as a rule of thumb @cfr-29-1607-4, though the Equal Employment Opportunity Commission (EEOC) listed them for rescission @ogletree-eeoc-agenda.
 On 16 October 2026 the EEOC sent a final rule rescinding their interpretive portions for White House review, with an effective date expected in January 2027 @kelly2026.
 The rule was still under review on 19 November 2026 @oira-ugesp.
@@ -272,7 +272,7 @@ Most hiring and privacy law regulates employers and decision tools.
 Signal is neither, but several laws still reach it.
 Table 4 assumes that USF operates Signal, with statuses current as of 19 November 2026.
 It starts with the questions most likely to decide whether Signal can run, the FCRA and discrimination law (including employment-agency status), then the other rules that reach a USF pilot, and ends with laws that reach only some jobs, other designs, or no part of the pilot.
-Class covered five ways to limit technology's harms: market forces, voluntary standards, policy measures, rules set in advance (ex-ante legislation), and liability after harm (ex-post legal liability).
+Technology's harms can be limited in five ways: market forces, voluntary standards, policy measures, rules set in advance (ex-ante legislation), and liability after harm (ex-post legal liability).
 Signal follows the rules set in advance, and its charter (the written rules that keep it free to applicants), coaching, published audits, and review triggers add voluntary standards on top of them.
 
 #figure(
@@ -341,7 +341,7 @@ Attaching a signal changes what an employer knows about one application; Signal 
 We think the reply holds for the design we propose.
 The case would be much stronger against an ID-and-selfie version, whose biometric check would reject some real people more often than others, and that is one more reason we did not build it.
 
-The liability framework from class applies to Signal in two directions.
+Contract and tort law apply to Signal in two directions.
 Students accept terms of use and employers sign the participation agreement, each a contract formed by offer, acceptance, and consideration.
 Our terms do not shift the risk of Signal's errors onto students, because courts may refuse one-sided limitation-of-liability clauses imposed on users with no bargaining power.
 Applicants who never use Signal are third parties whose claims fall under tort.
@@ -349,7 +349,7 @@ Of negligence's four elements (duty, breach, damage, and causation), causation i
 Their realistic claim is disparate impact against an employer that favors signals.
 We accept a duty of care in verification accuracy and data security.
 
-Two of the reasons AI liability is hard also came up in class: the black box, and the number of parties who share responsibility for one system.
+AI liability is hard for two reasons that bear on Signal: the black box, and the number of parties who share responsibility for one system.
 The black box does not apply, since Signal's rules are fixed code that anyone can read.
 Signal reduces but does not remove the many-parties problem, so the terms and agreement say whether USF IT, Career Services, the cloud provider, or the employer answers for each part.
 Rachum-Twaig argues that existing regimes fit AI-based systems poorly @rachumtwaig2020[p. 1141].

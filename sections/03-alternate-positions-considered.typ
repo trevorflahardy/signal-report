@@ -21,7 +21,7 @@ Second Look would have measured human review of AI hiring decisions, but only if
 We chose Signal over both.
 Our planning notes named two large risks for it, that employers may ignore signals and that Greenhouse and LinkedIn already offer similar features, but neither product is both free to applicants and usable on any hiring system, so there is still something to test.
 The problem reaches every entry-level applicant, including our own classmates, and other job markets already use scarce signals.
-It also raises questions the course covers: who benefits from scarcity, who identity checks leave out, and how much personal data a hiring tool should hold.
+It also raises ethical questions we wanted to work on: who benefits from scarcity, who identity checks leave out, and how much personal data a hiring tool should hold.
 
 The second round, on 7 and 8 October, produced eight research reports from Gemini Deep Research, an AI research tool, including comparisons of two verification designs and of ways to deliver Signal.
 We did not trust them as written.
@@ -63,7 +63,7 @@ Account-bound signals would expose most transfers, though, so that version stays
 
 === Objections from Outside the Group
 
-This part does for Signal what the last step of the RESOLVEDD strategy from class asks for: each group the decision affects makes its strongest argument against it, and we either show how we considered the argument or change the design.
+This part does for Signal what the last step of the RESOLVEDD strategy for ethical decisions asks for: each group the decision affects makes its strongest argument against it, and we either show how we considered the argument or change the design.
 
 Job seekers in a weak market would say that volume matters more to them than a way to show interest.
 Normal applications stay unlimited for that reason.
