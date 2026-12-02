@@ -1,10 +1,14 @@
 // Page, type, and block styles for the Team 12 Signal proposal.
-// MLA 9 conventions (Times, 12 pt, double spacing, half-inch indents,
-// hanging Works Cited) laid out on the professor's proposal template.
+// Typography follows the CNT 4419 class-notes book (Crimson Pro body,
+// Source Sans 3 headings, one accent color) laid out as a US-letter
+// academic report on the professor's proposal template. Fonts are
+// vendored under fonts/; build with `--font-path fonts`.
 
-#let serif = ("Times New Roman", "TeX Gyre Termes", "Liberation Serif")
-#let rule-color = luma(165)
-#let header-fill = luma(232)
+#let serif = ("Crimson Pro", "Times New Roman")
+#let sans = ("Source Sans 3", "Helvetica Neue", "Helvetica")
+#let accent = rgb("#0E7FB8")
+#let rule-color = luma(175)
+#let header-fill = rgb("#EAF3F9")
 
 #let report(
   title: none,
@@ -14,47 +18,75 @@
 ) = {
   set document(title: title, author: authors)
   set text(font: serif, size: 12pt, lang: "en", region: "us")
+
+  // 1 in top and bottom, 1.2 in sides: a 6.1 in column holds about 75
+  // characters of 12 pt Crimson Pro, close to the book's measure.
   set page(
     paper: "us-letter",
-    margin: 1in,
-    header: context {
-      let n = counter(page).get().first()
-      if n > 1 {
-        set text(size: 12pt)
-        align(right)[#short-title #counter(page).display()]
-      }
+    margin: (top: 1in, bottom: 1in, x: 1.2in),
+    header-ascent: 14pt,
+    // Title page: thin full-bleed accent strip on the top edge, as on the
+    // book's chapter openers.
+    background: context if counter(page).get().first() == 1 {
+      place(top, block(width: 100%, height: 6mm, fill: accent))
     },
-    header-ascent: 0.5in - 12pt,
+    header: context {
+      let here-page = counter(page).get().first()
+      if here-page == 1 { return [] }
+      // Running label: the most recent top-level section on or before this
+      // page (the book's "Chapter N · Title" strip, minus the number).
+      let sections = query(heading.where(level: 1).before(here()))
+      let on-page = query(heading.where(level: 1)).filter(
+        h => h.location().page() == here().page(),
+      )
+      let current = if on-page.len() > 0 { on-page.first() } else if sections.len() > 0 { sections.last() } else { none }
+      let label = if current == none { short-title } else { current.body }
+      set text(font: sans, size: 8.5pt, weight: "semibold", fill: accent)
+      grid(
+        columns: (1fr, auto),
+        align: (left + bottom, right + bottom),
+        text(tracking: 0.1em)[#smallcaps[#short-title] #h(0.4em)·#h(0.4em) #smallcaps[#label]],
+        text(size: 9pt)[#here-page],
+      )
+      v(3pt, weak: true)
+      line(length: 100%, stroke: 0.5pt + accent)
+    },
   )
 
-  // Double spacing. Typst's leading is the gap between lines, so 1.5em
-  // gives roughly Word's "double" for 12 pt Times.
-  set par(
-    leading: 1.5em,
-    spacing: 1.5em,
-    first-line-indent: (amount: 0.5in, all: true),
-    justify: false,
-  )
+  // Book spacing: open leading, small first-line indent (skipped after
+  // headings), justified text.
+  set par(leading: 0.85em, first-line-indent: 1.2em, justify: true)
 
-  // Headings: bold, then bold, then bold italic, then italic.
+  // Headings: sans, unnumbered (the section names come from the
+  // professor's template). Size steps roughly 1.25× per level.
   set heading(numbering: none)
-  show heading: set text(size: 12pt, weight: "bold")
-  show heading: set block(above: 1.5em, below: 1.5em, sticky: true)
-  show heading.where(level: 1): set text(size: 14pt)
-  show heading.where(level: 3): set text(style: "italic")
-  show heading.where(level: 4): set text(weight: "regular", style: "italic")
+  show heading: set text(font: sans, hyphenate: false)
+  show heading: set par(justify: false, leading: 0.45em, first-line-indent: 0pt)
+  show heading.where(level: 1): it => block(above: 2.2em, below: 1.1em, sticky: true, {
+    set text(size: 20pt, weight: "bold", fill: black)
+    it.body
+    v(0.35em, weak: true)
+    line(length: 2.2em, stroke: 2pt + accent)
+  })
+  show heading.where(level: 2): set text(size: 15pt, weight: "semibold")
+  show heading.where(level: 2): set block(above: 1.8em, below: 0.75em, sticky: true)
+  show heading.where(level: 3): set text(size: 12.5pt, weight: "semibold", style: "italic", fill: accent)
+  show heading.where(level: 3): set block(above: 1.4em, below: 0.6em, sticky: true)
+  show heading.where(level: 4): set text(size: 11pt, weight: "semibold")
+  show heading.where(level: 4): set block(above: 1.2em, below: 0.5em, sticky: true)
 
-  // Tables: caption above (MLA), single-spaced 10 pt cells, light rules,
-  // a shaded header row that repeats when a table crosses a page.
+  // Tables: caption above, sans header row on a pale accent tint, light
+  // inner rules, heavier top and bottom rules. Header repeats on page breaks.
   show figure.where(kind: table): set figure.caption(position: top)
   show figure.where(kind: table): set block(breakable: true)
   show figure.where(kind: table): set align(left)
   show figure.caption: it => block(width: 100%, below: 0.7em, sticky: true)[
-    #set par(first-line-indent: 0pt, leading: 0.65em)
+    #set par(first-line-indent: 0pt, leading: 0.6em, justify: false)
     #set align(left)
-    #strong[#it.supplement #context it.counter.display(it.numbering)]#it.separator#emph(it.body)
+    #text(font: sans, size: 10.5pt, weight: "semibold", fill: accent)[#it.supplement #context it.counter.display(it.numbering)]#h(0.6em)#emph(it.body)
   ]
   set figure(gap: 0.6em)
+  show figure: set block(above: 1.6em, below: 1.6em)
   set table(
     inset: (x: 5pt, y: 4.5pt),
     fill: (x, y) => if y == 0 { header-fill },
@@ -64,13 +96,20 @@
     ),
     align: left + top,
   )
-  show table: set text(size: 10pt)
+  show table: set text(size: 10.5pt)
   set table.cell(breakable: false)
-  show table: set par(leading: 0.5em, spacing: 0.7em, first-line-indent: 0pt)
-  show table.cell.where(y: 0): set text(weight: "bold")
+  show table: set par(leading: 0.5em, spacing: 0.7em, first-line-indent: 0pt, justify: false)
+  show table.cell.where(y: 0): set text(font: sans, size: 9.5pt, weight: "semibold")
 
-  show link: set text(fill: rgb("#1a4f8b"))
-  show outline.entry.where(level: 1): set text(weight: "bold")
+  show raw: set text(font: "DejaVu Sans Mono", size: 0.9em)
+  show link: set text(fill: accent)
+
+  // Table of contents in the heading face.
+  show outline.entry: set text(font: sans, size: 10.5pt)
+  show outline.entry.where(level: 1): it => {
+    v(0.7em, weak: true)
+    text(weight: "semibold", size: 11.5pt, it)
+  }
 
   body
 }
@@ -86,47 +125,52 @@
   members: none,
   group: none,
 ) = {
-  set par(first-line-indent: 0pt, leading: 0.9em, spacing: 1.1em)
-  v(1.2in)
+  set par(first-line-indent: 0pt, leading: 0.7em, spacing: 1em, justify: false)
   // Break a "Name: subtitle" title into two lines.
   let (head, sub) = if type(title) == str and title.contains(": ") {
     let parts = title.split(": ")
-    (parts.first() , parts.slice(1).join(": "))
+    (parts.first(), parts.slice(1).join(": "))
   } else { (title, none) }
-  align(center)[
-    #text(size: 24pt, weight: "bold")[#head]
-    #if sub != none [
-      #v(0.15in)
-      #text(size: 15pt)[#sub]
-    ]
-    #v(0.4in)
-    #text(size: 12pt)[#group]
-  ]
-  v(0.7in)
-  let field(label, value) = block(below: 1.1em)[#strong[#label:] #value]
-  block(inset: (x: 0.25in))[
-    #field("Proposal title", title)
-    #field("Date", date)
-    #field("Course number and section", course)
-    #field("Course instructor", instructor)
-    #field("Problem addressed", problem)
-    #field("Proposed solution", solution)
-    #field("Group members", members)
-    #field("Group number", group)
-  ]
+
+  v(0.9in)
+  text(font: sans, size: 11pt, weight: "semibold", tracking: 0.12em, fill: accent)[#smallcaps[#group]]
+  v(0.5em)
+  text(font: sans, size: 40pt, weight: "bold")[#head]
+  if sub != none {
+    v(0.45em)
+    block(width: 88%, text(size: 17pt, style: "italic")[#sub])
+  }
+  v(0.4in)
+  line(length: 100%, stroke: 0.5pt + accent)
+  v(0.25in)
+
+  let label(body) = text(font: sans, size: 9pt, weight: "semibold", tracking: 0.1em, fill: accent)[#upper(body)]
+  grid(
+    columns: (1.55in, 1fr),
+    column-gutter: 0.2in,
+    row-gutter: 1.05em,
+    label[Proposal title], title,
+    label[Date], date,
+    label[Course], course,
+    label[Instructor], instructor,
+    label[Problem addressed], problem,
+    label[Proposed solution], solution,
+    label[Group members], members,
+    label[Group number], group,
+  )
   pagebreak()
 }
 
 #let contents() = {
-  set par(first-line-indent: 0pt, leading: 0.8em)
-  outline(title: [Table of Contents], depth: 4, indent: 1.5em)
+  set par(first-line-indent: 0pt, leading: 0.6em, justify: false)
+  outline(title: [Table of Contents], depth: 4, indent: 1.4em)
   pagebreak()
 }
 
 // Notes and source lines that sit under a table.
 #let table-note(body) = block(above: 0.6em, below: 1.4em, width: 100%)[
   #set text(size: 10pt)
-  #set par(first-line-indent: 0pt, leading: 0.55em)
+  #set par(first-line-indent: 0pt, leading: 0.55em, justify: false)
   #body
 ]
 
@@ -134,14 +178,14 @@
 #let works-cited(body) = {
   pagebreak(weak: true)
   show heading.where(level: 1): set align(center)
-  set par(first-line-indent: 0pt, hanging-indent: 0.5in)
+  set par(first-line-indent: 0pt, hanging-indent: 0.5in, justify: false)
   body
 }
 
 // Figure 1: mock screens of the student app and the employer portal.
 // All labels come from the report; rates, dates, and codes are illustrative.
-#let ui-font = ("Helvetica Neue", "Helvetica", "Liberation Sans", "DejaVu Sans")
-#let ui-accent = rgb("#1a4f8b")
+#let ui-font = sans
+#let ui-accent = accent
 #let ui-muted = luma(110)
 
 #let ui-chip(body, fill: luma(238)) = box(
@@ -175,7 +219,7 @@
       stroke: none, inset: (x: 2pt, y: 2.5pt), fill: none,
       align: (left, right, right),
       text(fill: ui-muted)[Employer], text(fill: ui-muted)[Reviewed], text(fill: ui-muted)[Median reply],
-      [Employer A #ui-chip(fill: rgb("#dcebf7"))[10-day pledge]], [86%], [5 days],
+      [Employer A #ui-chip(fill: header-fill)[10-day pledge]], [86%], [5 days],
       [Employer B], [71%], [9 days],
     )
     #v(1pt)
