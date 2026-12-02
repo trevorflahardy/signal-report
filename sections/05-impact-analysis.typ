@@ -155,7 +155,7 @@ Anonymous tokens make transfers possible, which means a tag can misstate who sen
 We accept that because in anonymous mode unlinkable tokens let Signal keep no record linking students to jobs, following Principle 1.6's rule that "only the minimum amount of personal information necessary should be collected in a system" @acm-code.
 
 The second is inclusion.
-V1 excludes everyone who is not a Bellini student or recent graduate.
+The pilot excludes everyone who is not a Bellini student or recent graduate.
 Principle 1.4 warns that "failure to design for inclusiveness and accessibility may constitute unfair discrimination," and Principle 3.7 asks for "policies for fair system access, including for those who may have been excluded" @acm-code.
 A small, non-biometric pilot is what 10 graduates can build and test responsibly in six months, and the alternative that reaches more people, an ID and selfie check, would exclude a different group.
 We name the groups the pilot leaves out and plan to extend eligibility in phase 2.
@@ -172,7 +172,7 @@ Extra help comes through coaching instead, because weighting signals by backgrou
 
 Principle 2.9 adds that "in cases where misuse or harm are predictable or unavoidable, the best option may be to not implement the system" @acm-code.
 We took that seriously.
-We applied it to V2, which we did not build, and we apply it to V1 through the triggers in table 6.
+We applied it to the ID-and-selfie version, which we did not build, and we apply it to our own design through the triggers in table 6.
 
 #figure(
   kind: table,
@@ -188,7 +188,7 @@ We applied it to V2, which we did not build, and we apply it to V1 through the t
     [Employers reject, filter out, or skip applications without a signal (1.4)], [The agreement bans it; the portal never labels an application unsignaled; onboarding check of hiring-system rules], [Unsignaled review rate versus the employer's pre-pilot rate, which can show skipping but not rejection after a read], [A drop past the table 3 threshold pauses that employer],
     [Signals are sold or given away (1.3)], [Terms ban transfers; single-use tokens and codes; monthly expiry], [Mismatch reports (a lower bound) and the anonymous exit survey], [Mismatch reports past the table 3 threshold switch the pilot to account-bound signals],
     [First-generation students use fewer signals (1.4)], [Peer coaching that reaches first-generation students first; monthly expiry], [Self-reported signal use by first-generation status, in a short anonymous poll at the end of August and in the exit survey], [A gap over 15 points with 30 or more respondents adds a second coaching round; smaller groups go to the advisory board],
-    [Breach of Signal's servers (2.9)], [Signal's own servers, with no identity vendor in V1; only the records in table 2 stored], [Penetration tests and security monitoring], [Any breach of personal information pauses issuance and triggers notice under the Florida Information Protection Act],
+    [Breach of Signal's servers (2.9)], [Signal's own servers, with no identity vendor; only the records in table 2 stored], [Penetration tests and security monitoring], [Any breach of personal information pauses issuance and triggers notice under the Florida Information Protection Act],
     [Pressure to sell extra signals (3.1)], [The charter bans charging applicants for signals], [Advisory board review of every revenue plan], [Any proposal to charge applicants for more signals is rejected],
   ),
 )
@@ -196,7 +196,7 @@ We applied it to V2, which we did not build, and we apply it to V1 through the t
 The register is also how we answer the ACM CARE questions from class, which walk a project through four stages: consider, analyze, review, and evaluate @cf-class-22.
 We considered who is affected in the impact sections above, including the people the pilot leaves out.
 We analyzed which rights and which parts of the Code are in play in table 5.
-We reviewed the alternatives and their mitigations in Alternate Positions, where V2 and bidding lost.
+We reviewed the alternatives and their mitigations in Alternate Positions, where the ID-and-selfie version and bidding lost.
 The last stage asks how the chosen alternative will be monitored, and table 6 is that answer: every row names what we watch, the point at which we act, and the action, which ranges from a second round of coaching to pausing Signal.
 
 The register follows the Responsible AI pillars from class as well @cf-class-2.

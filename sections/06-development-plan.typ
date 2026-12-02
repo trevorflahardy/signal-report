@@ -14,7 +14,7 @@ The team lacks legal expertise, which the budget buys from outside counsel, and 
 
 #figure(
   kind: table,
-  caption: [Budget for the V1 Pilot],
+  caption: [Budget for the Pilot],
   table(
     columns: (1.9fr, 1.0fr, 3.3fr),
     table.header([Line], [Amount], [Notes]),
@@ -47,7 +47,7 @@ The accessibility audit, evaluation review, and coaching move to in-kind USF sup
 The privacy audit, graduate verification, and employer recruitment also move to in-kind support, the advisory board serves unpaid, and insurance depends on USF's own coverage. The fellows write the documentation and report and use free tools.
 The month-2 legal gate then relies on USF's own counsel.
 Without that, or without a waiver of indirect costs, the fallback shrinks to the simulation and, if the IRB allows it, the usability study.
-Neither budget includes V2, which would add per-check fees from \$0.33 @didit-pricing to \$1.89 @veriff-plans.
+Neither budget includes an ID-and-selfie check, which would add per-check fees from \$0.33 @didit-pricing to \$1.89 @veriff-plans.
 
 === Timeline
 
