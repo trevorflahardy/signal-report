@@ -14,7 +14,10 @@ Employers still make every hiring decision.
 It is a free app that we propose to pilot at USF. We ask for \$100,000 and six months, with a team of 10 recent USF computing graduates to build and run it.
 Each month a student or recent graduate of Bellini College, USF's computing college, signs in to the app, consents to USF confirming that they are eligible, and collects three signals, which are anonymous digital tokens.
 Spending one on a job application tells that employer the job was one of at most three top choices that month.
-USF confirms eligibility itself, through the university login for students and a check by its Career Services office for recent graduates, and the pilot runs at Bellini alone.
+USF confirms eligibility itself, from records it already holds.
+For a current student, the university login reports whether that student is enrolled in Bellini.
+For a recent graduate, the Career Services office checks the degree in the registrar's record.
+The pilot runs at Bellini alone.
 
 Signal addresses the interest problem and nothing else.
 Fraud and ability stay with employers. Signal cannot stop a stolen-identity scheme or measure skill, and employers judge both with their own checks.
@@ -24,7 +27,7 @@ Fraud and ability stay with employers. Signal cannot stop a stolen-identity sche
 The design forced us through five conflicts.
 The first is information against privacy: employers want to know more about applicants, and applicants want to be known less. We handle it with anonymous tokens on the technical side and a consent screen on the legal side.
 The second is equality against expression, because giving everyone identical signals keeps a person from showing how much more they want one job than another.
-The third is security against access. Our design relies on USF's own checks, and the main alternative we weighed would instead open Signal to anyone by matching a government ID against a selfie.
+The third is security against access. Our design relies on those two USF checks, the enrollment check at login and the degree check, and the main alternative we weighed would instead open Signal to anyone by matching a government ID against a selfie.
 Stronger identity checks stop more invented and duplicate accounts, but they also shut out more real people.
 The fourth is privacy against enforcement, since tokens that cannot be traced to a student also cannot be stopped from changing hands.
 The fifth is accountability against adoption; every duty we put on employers makes them less willing to join.
@@ -55,7 +58,7 @@ We treat it as a duty: it shapes who gets help first and is the reason to reach 
 Inside those limits and under that duty we choose the design that does the most good, which is where the utilitarian count gets its say.
 
 That ranking settles both disagreements above.
-On identity checks, privacy outranks reach, so Signal uses USF's own checks instead of an ID and a selfie, and it reaches fewer people.
+On identity checks, privacy outranks reach, so Signal uses USF's enrollment and degree checks instead of an ID and a selfie, and it reaches fewer people.
 On bidding, equal treatment outranks information, so every signal is worth the same, and employers learn less.
 In both cases the utilitarian gain was real, and we gave it up.
 
