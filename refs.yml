@@ -268,7 +268,15 @@ abuelyounes2020:
 
 alkhouri2025:
   type: article
-  author: "S. Alkhouri et al."
+  author:
+    - "Alkhouri, Samir"
+    - "Michelberger, Matthew"
+    - "Parikh, Jay"
+    - "Fang, Christopher J."
+    - "Harris, Cameron"
+    - "Nelson, Karen"
+    - "Maitra, Sukanta"
+    - "Wentz, Brock"
   title: "The Impact of Preference Signaling on Interview Invitations and Match Outcomes in the 2023 to 2024 Orthopaedic Residency Cycle: A Retrospective Review"
   date: 2025
   serial-number:
@@ -282,7 +290,10 @@ alkhouri2025:
 
 byrd2025:
   type: article
-  author: "K. Byrd et al."
+  author:
+    - "Byrd, Katie"
+    - "Dunleavy, Dana"
+    - "Jurich, Daniel"
   title: "Exploring the Effects of Program Signaling on Interview Invitation, Ranking and Match Outcomes"
   date: 2025-10-11
   url:
@@ -295,7 +306,11 @@ byrd2025:
 
 rfc9578:
   type: report
-  author: "S. Celi et al."
+  author:
+    - "Celi, S."
+    - "Davidson, A."
+    - "Valdez, S."
+    - "Wood, C. A."
   title: "Privacy Pass Issuance Protocols"
   date: 2024-06
   genre: "RFC"
@@ -306,7 +321,10 @@ rfc9578:
 
 rfc9576:
   type: report
-  author: "A. Davidson et al."
+  author:
+    - "Davidson, A."
+    - "Iyengar, J."
+    - "Wood, C. A."
   title: "The Privacy Pass Architecture"
   date: 2024-06
   genre: "RFC"
@@ -317,7 +335,10 @@ rfc9576:
 
 rfc9577:
   type: report
-  author: "T. Pauly et al."
+  author:
+    - "Pauly, T."
+    - "Valdez, S."
+    - "Wood, C. A."
   title: "The Privacy Pass HTTP Authentication Scheme"
   date: 2024-06
   genre: "RFC"
@@ -328,7 +349,10 @@ rfc9577:
 
 rfc9474:
   type: report
-  author: "F. Denis et al."
+  author:
+    - "Denis, F."
+    - "Jacobs, F."
+    - "Wood, C. A."
   title: "RSA Blind Signatures"
   date: 2023-10
   genre: "RFC"
@@ -339,7 +363,10 @@ rfc9474:
 
 clark2022:
   type: report
-  author: "J. Clark et al."
+  author:
+    - "Clark, Julia"
+    - "Metz, Anna"
+    - "Casher, Claire"
   title: "ID4D Global Dataset 2021, Volume 1: Global ID Coverage Estimates"
   date: 2022
   publisher: "World Bank"
@@ -349,7 +376,13 @@ clark2022:
 
 coles2010:
   type: article
-  author: "P. Coles et al."
+  author:
+    - "Coles, Peter"
+    - "Cawley, John"
+    - "Levine, Phillip B."
+    - "Niederle, Muriel"
+    - "Roth, Alvin E."
+    - "Siegfried, John J."
   title: "The Job Market for New Economists: A Market Design Perspective"
   date: 2010
   page-range: 187-206
@@ -363,7 +396,10 @@ coles2010:
 
 coles2013:
   type: article
-  author: "P. Coles et al."
+  author:
+    - "Coles, Peter"
+    - "Kushnir, Alexey"
+    - "Niederle, Muriel"
   title: "Preference Signaling in Matching Markets"
   date: 2013
   page-range: 99-134
@@ -419,7 +455,10 @@ galdin2025:
 
 grother2019:
   type: report
-  author: "P. Grother et al."
+  author:
+    - "Grother, Patrick"
+    - "Ngan, Mei"
+    - "Hanaoka, Kayee"
   title: "Face Recognition Vendor Test (FRVT) Part 3: Demographic Effects"
   date: 2019-12
   genre: "NISTIR"
@@ -456,7 +495,12 @@ laurie2004:
 
 liang2023:
   type: article
-  author: "W. Liang et al."
+  author:
+    - "Liang, Weixin"
+    - "Yuksekgonul, Mert"
+    - "Mao, Yining"
+    - "Wu, Eric"
+    - "Zou, James"
   title: "GPT Detectors Are Biased against Non-Native English Writers"
   date: 2023
   serial-number:
@@ -477,7 +521,15 @@ nussbaum2013:
 
 pakdaman2025:
   type: article
-  author: "S. Pakdaman et al."
+  author:
+    - "Pakdaman, Sheila"
+    - "LaFemina, Jennifer"
+    - "Byrd, Katie S."
+    - "Dunleavy, Dana M."
+    - "Balestrieri, Sara G."
+    - "Jurich, Daniel P."
+    - "Dowden, Aileen J."
+    - "Lamb, Donna L."
   title: "Understanding the Ranking and Matching Behaviors During the 2023 and 2024 General Surgery Match Cycles: A Program Signaling Approach"
   date: 2025
   serial-number:
@@ -491,10 +543,16 @@ pakdaman2025:
 
 pletcher2022:
   type: article
-  author: "S. D. Pletcher et al."
+  author:
+    - "Pletcher, Steven D."
+    - "Chang, C. W. David"
+    - "Thorne, Marc C."
+    - "Malekzadeh, Sonya"
   title: "The Otolaryngology Residency Program Preference Signaling Experience"
   date: 2022
   page-range: 664-668
+  serial-number:
+    doi: "10.1097/ACM.0000000000004441"
   url:
     value: "https://escholarship.org/uc/item/4ng475nv"
     date: 2026-10-20
@@ -526,7 +584,12 @@ rawls2001:
 
 selbst2019:
   type: article
-  author: "A. D. Selbst et al."
+  author:
+    - "Selbst, Andrew D."
+    - "Boyd, Danah"
+    - "Friedler, Sorelle A."
+    - "Venkatasubramanian, Suresh"
+    - "Vertesi, Janet"
   title: "Fairness and Abstraction in Sociotechnical Systems"
   page-range: 59-68
   serial-number:
@@ -553,7 +616,16 @@ strathern1997:
 
 nist-800-63a:
   type: report
-  author: "D. Temoshok et al."
+  author:
+    - "Temoshok, David"
+    - "Abruzzi, Christine"
+    - "Choong, Yee-Yin"
+    - "Fenton, James L."
+    - "Galluzzo, Ryan"
+    - "LaSalle, Connie"
+    - "Lefkovitz, Naomi"
+    - "Regenscheid, Andrew"
+    - "Vachino, Maria"
   title: "Digital Identity Guidelines: Identity Proofing and Enrollment"
   date: 2025-07
   genre: "NIST Special Publication"
@@ -792,7 +864,10 @@ doj-ftc-antitrust:
 
 state-dprk-guidance:
   type: report
-  author: "U.S. Department of State et al."
+  author:
+    - "U.S. Department of State"
+    - "U.S. Department of the Treasury"
+    - "Federal Bureau of Investigation"
   title: "Guidance on the Democratic People's Republic of Korea Information Technology Workers"
   date: 2022-05-16
   publisher: "Office of Foreign Assets Control"
@@ -1169,7 +1244,10 @@ alobeid2024:
 
 brower2026:
   type: article
-  author: "G. Brower et al."
+  author:
+    - "Brower, Greg"
+    - "Brookhyser, Amanda"
+    - "Smith, Brianna"
   title: "DOJ Opines that EEOC's Title VII Disparate Impact Framework Is Unconstitutional"
   date: 2026-06-17
   url:
