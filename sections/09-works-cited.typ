@@ -51,6 +51,8 @@ Alkhouri, Samir, et al. "The Impact of Preference Signaling on Interview Invitat
 
 Alobeid, Dinah. "Ghosting, Ghost Jobs and Bots: Candidates Reveal Their Top Challenges in the Greenhouse 2024 State of Job Hunting Report." _Greenhouse_, 10 Dec. 2024, #link("https://www.greenhouse.com/blog/greenhouse-2024-state-of-job-hunting-report")[www.greenhouse.com/blog/greenhouse-2024-state-of-job-hunting-report]. Accessed 20 Oct. 2026.
 
+Audit of this report and proposed edits by section. _Claude_, Claude Fable 5.2 and Claude Opus 5.5, Anthropic, 24 Nov.-1 Dec. 2026, #link("https://github.com/trevorflahardy/signal-report")[github.com/trevorflahardy/signal-report].
+
 Brower, Greg, et al. "DOJ Opines that EEOC's Title VII Disparate Impact Framework Is Unconstitutional." _Brownstein Hyatt Farber Schreck_, 17 June 2026, #link("https://www.bhfs.com/insight/doj-opines-that-eeocs-title-vii-disparate-impact-framework-is-unconstitutional/")[www.bhfs.com/insight/doj-opines-that-eeocs-title-vii-disparate-impact-framework-is-unconstitutional/]. Accessed 20 Oct. 2026.
 
 Byrd, Katie, et al. "Exploring the Effects of Program Signaling on Interview Invitation, Ranking and Match Outcomes." _2025 NRMP Transition to Residency Conference_, 11 Oct. 2025, National Resident Matching Program, #link("https://www.nrmp.org/wp-content/uploads/2025/11/NRMP-conference-program-signaling-for-dissemination.pdf")[www.nrmp.org/wp-content/uploads/2025/11/NRMP-conference-program-signaling-for-dissemination.pdf]. Accessed 20 Oct. 2026.
