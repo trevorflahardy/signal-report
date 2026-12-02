@@ -5,15 +5,16 @@ CIS 4250 final project, Group 12 (LinkedIn Warriors). The report is due 4 Decemb
 ## Build
 
 ```sh
-typst compile main.typ signal-report.pdf
+typst compile --font-path fonts main.typ signal-report.pdf
 ```
 
-`typst watch main.typ signal-report.pdf` rebuilds the PDF every time a file is saved. The body font is Times New Roman, which ships with macOS. If Times New Roman is missing, the build falls back to TeX Gyre Termes, then Liberation Serif.
+`typst watch --font-path fonts main.typ signal-report.pdf` rebuilds the PDF every time a file is saved. The body font is Crimson Pro and the heading font is Source Sans 3, both vendored under `fonts/` (SIL Open Font License), so `--font-path fonts` is required. `.vscode/settings.json` points the Tinymist extension at the same folder.
 
 ## Layout
 
 - `main.typ`: the title page fields (from the professor's proposal template), the table of contents, and the section includes, in order.
-- `template.typ`: page and type styles. Body text is MLA 9 (12 pt, double spaced, half-inch indents). Table captions sit above the table. Works Cited uses hanging indents.
+- `template.typ`: page and type styles, matching the CNT 4419 class-notes book: 12 pt Crimson Pro body, justified, sans headings in Source Sans 3, one blue accent, and a running header with the current section. Table captions sit above the table. Works Cited uses hanging indents.
+- `fonts/`: vendored Crimson Pro and Source Sans 3 with their licenses.
 - `sections/`: one file per template section. Body paragraphs have one sentence per line, so `git diff` shows changes sentence by sentence. A single line break inside a paragraph does not show up in the PDF. A blank line starts a new paragraph.
 
 ## Typst markup used here
