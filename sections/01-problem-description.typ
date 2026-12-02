@@ -32,3 +32,7 @@ Since November 2006 the American Economic Association has let candidates signal 
 
 Locally, unemployment in the Tampa-St. Petersburg-Clearwater metro area was 4.3% in September 2026, a preliminary figure that is not seasonally adjusted (United States, Bureau of Labor Statistics, "Tampa").
 The national rate on the same basis was 4.0% (United States, Bureau of Labor Statistics, "Metropolitan Area").
+
+These facts describe several problems at once: volume, fraud, weaker evidence of ability, and postings that are not real.
+This report takes on one that follows from nearly free applications, which is that an application no longer shows whether the applicant wants the job.
+The others are the setting Signal has to work in, and we do not claim to solve them.
