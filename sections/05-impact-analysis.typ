@@ -22,7 +22,7 @@ Phase 2 would bring in the rest of USF and then CareerSource Tampa Bay, which al
 
 If the national vendor data in the Problem Description hold in Tampa, local employers face the same high application volume and need a usable signal.
 Professional and business services employ 284,800 people in the metro, and financial activities employ 142,200, in preliminary September 2026 figures @bls-tampa-eag.
-The regulation, reputation, and revenue frame from class explains why one of them would join.
+An employer has three reasons to join: regulation, reputation, and revenue.
 On regulation, Signal supplies notice language for jobs under state AI laws; on reputation, it gives the employer an accurate claim to make; on revenue, it may help recruiters reach interested applicants sooner, which we ask about in the recruiter interviews.
 Because signals in an interview auction helped less desirable firms most @laschever2021[p. 5], mid-size employers may have the most to gain if that result carries over, and the Tampa Bay Partnership, whose UpSkill Tampa Bay pilot promoted skills-based hiring, is one channel to them @tbp-workforce.
 Joining costs an employer some extra reading and reporting time, which we aim to keep under an hour a report.
@@ -42,7 +42,7 @@ The live pilot runs in hurricane season, and USF's recent history shows what tha
 USF closed all campuses for Hurricane Helene from 25 to 27 September 2024 @usf-helene.
 It closed them again for Hurricane Milton on 7 October 2024 and expected normal operations only on 21 October @usf-milton.
 
-A storm is the clearest example of what the risk lecture called a common-cause failure, one event that takes out several parts of a system at once.
+A storm is the clearest example of a common-cause failure, one event that takes out several parts of a system at once.
 Tokens already issued would keep working through a closure like these, and employers could still check codes, because Signal runs in a cloud region outside Florida and checking a code does not touch USF systems.
 New sign-ins still depend on USF's login and Career Services staff, though, and a closure would put the pilot's timing at risk.
 For that case we adopt a storm rule.
@@ -73,7 +73,7 @@ Both effects are expectations; the recruiter interviews and the exit survey ask 
 Signal shifts some cost to employers, as extra reading and reporting time, which the pre-filled reports keep small.
 A project under budget pressure could also start selling extra signals, as LinkedIn does through Premium @hutchinson2023.
 Signal's charter keeps it free to applicants, and any employer fee buys no visibility or data.
-The social cost-benefit analysis from class counts harms that money does not measure well, such as losing a job, and a student wrongly blocked by verification bears a cost of that kind.
+A social cost-benefit analysis counts harms that money does not measure well, such as losing a job, and a student wrongly blocked by verification bears a cost of that kind.
 That is why table 3 counts those students directly instead of folding them into a dollar figure.
 
 ==== Environmental
@@ -179,15 +179,15 @@ We applied it to the ID-and-selfie version, which we did not build, and we apply
   ),
 )
 
-The register is also how we answer the ACM CARE questions from class, which walk a project through four stages: consider, analyze, review, and evaluate.
+The register is also how we answer the ACM's CARE questions, which walk a project through four stages: consider, analyze, review, and evaluate.
 We considered who is affected in the impact sections above, including the people the pilot leaves out.
 We analyzed which rights and which parts of the Code are in play in table 5.
 We reviewed the alternatives and their mitigations in Alternate Positions, where the ID-and-selfie version and bidding lost.
 The last stage asks how the chosen alternative will be monitored, and table 6 is that answer: every row names what we watch, the point at which we act, and the action, which ranges from a second round of coaching to pausing Signal.
 
-The register follows the Responsible AI pillars from class as well.
+The register also follows five pillars of responsible AI.
 For the lifecycle pillar, monitoring runs from launch through handoff.
 Governance comes from the charter, which bans charging applicants, and from an advisory board of a student, a disability services representative, an employer, a privacy expert, and a labor representative, which reviews any fee or design change.
 Cross-functional dialogue happens when that board, outside counsel, and the IRB each review the design.
 Alternate Positions sets out the main objections to each of our choices, as the dialectics pillar asks, and because monthly gates can stop the pilot, the plan follows the last pillar, progression over perfection.
-Each row also applies the liability advice from class: think about who can be harmed, take measures to reduce the risk, and document them.
+Each row also applies three steps that limit liability: think about who can be harmed, take measures to reduce the risk, and document them.

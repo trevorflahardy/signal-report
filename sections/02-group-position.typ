@@ -31,11 +31,11 @@ The fifth is accountability against adoption; every duty we put on employers mak
 
 === How We Ranked the Ethical Theories
 
-To settle those conflicts we tested the design against the three ethical theories taught in class.
+To settle those conflicts we tested the design against three standard ethical theories.
 A utilitarian reading, which judges a choice by the total good it does, favors Signal because it helps recruiters find interested applicants sooner and lets applicants show where their interest lies.
 A deontological reading, which judges it by rights and duties whatever the outcome, supports its equal treatment and consent: everyone eligible gets the same three signals, nobody surrenders a face scan, and Signal never decides where a signal goes.
 Virtue ethics looks at character: it asks applicants to be honest about where they most want to work, and we owe the same honesty about what Signal cannot do.
-We added two theories from outside the lecture, both about the people a design can leave out.
+We added two more theories, both about the people a design can leave out.
 Rawls asks whether an arrangement works to the benefit of the least advantaged @rawls2001[pp. 42-43], and the capabilities approach asks, "What is each person able to do and to be?" @nussbaum2013[p. 18].
 
 These five theories do not always agree, though.
@@ -90,7 +90,7 @@ Signal also stays free for applicants.
 Complying with the law would still leave gaps.
 Signal could satisfy every law we review under Legal Compliance (table 4) and still disadvantage first-generation students or people outside the university, so it adds four things no law requires: a charter that keeps it free to applicants, coaching, published audits, and set thresholds that force a review.
 
-We also learned in class that code is itself a set of decisions about what its users can and cannot do.
+Code is itself a set of decisions about what its users can and cannot do.
 Where Signal's own code runs, we write the safeguards into it: the employer portal, where recruiters check signals, never displays "unsignaled," and the service that issues signals never gives anyone a fourth in a month (a refund only replaces one already spent).
 Inside employers' hiring software, which Signal does not control, we rely on the participation agreement each employer signs and on checking what share of signaled applications each employer reviews.
 
