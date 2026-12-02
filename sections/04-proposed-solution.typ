@@ -78,6 +78,8 @@ And it publishes employers' review rates and our own verification failure rates 
 
 === Technical Design, Privacy, and Security
 
+==== Anonymous Tokens
+
 Signal's privacy comes from blind signatures.
 The student's app disguises each token, the issuer checks eligibility and signs it, and the app removes the disguise.
 The signature still checks out, but the issuer never saw the token, so it cannot be traced to a student.
@@ -93,6 +95,8 @@ The pilot includes no live integrations with hiring software, no biometric check
 Each month of the plan ends in a go or no-go gate (see table 8 under Timeline).
 The team's three backend engineers build the issuer and redemption service in month 2, and that month's gate requires tokens to issue and redeem correctly in test.
 
+==== Protection from Signal's Own Operator
+
 Cryptography protects students from employers and outsiders.
 Protection from Signal's own operator is a different matter; it rests on design and policy, because USF runs both services.
 The Privacy Pass architecture warns that in this setup, unlinkability requires that issuance and redemption "be separated over time" @rfc9576[sec. 4.1].
@@ -100,6 +104,8 @@ To keep them apart, the app collects all three tokens at the month's first sign-
 The two services also use separate databases and service accounts.
 Each month's public key is published so every app can confirm it got the same key, and the third-party privacy audit checks all of this.
 As a result, in its normal, anonymous mode Signal keeps no record linking a student to where they signaled.
+
+==== What Each Part Stores
 
 The issuer keeps each USF ID only as a keyed hash, a one-way scramble whose key is stored apart from the database, and counts tokens against it across every sign-in route to hold each person to three a month.
 The redemption service records each spent token until that month's key expires (or longer, if the retention schedule requires) and rejects reuse, which means one token yields one live code at a time.
@@ -135,6 +141,8 @@ Identity-linked records are kept only as long as USF's records retention schedul
 The app and portal aim to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA, above the 2.1 level the ADA web rule requires of USF (see table 4).
 Career Services offers a manual verification path for anyone who cannot complete the USF login; it ends in a Signal account tied to the same hashed USF ID, so the limit of three still holds.
 
+==== What Signal Cannot Stop
+
 Signal keeps bots and invented accounts from obtaining signals, because each signal starts with a USF login, a checked graduate account, or a manual check, and it blocks token and code reuse.
 It cannot stop a real student from giving or selling a signal.
 In anonymous mode a seller cannot be identified, which limits enforcement to voiding a code and switching modes.
@@ -153,6 +161,8 @@ That is how the switch stays inside the rights limit in Group Position: it links
 
 === Pilot Scope and Employer Participation Agreement
 
+==== Who Takes Part
+
 The pilot is open to enrolled Bellini College students, undergraduate and graduate, who are 18 or older, and to Bellini graduates from the past 12 months.
 Phase 2, if the pilot earns it (see Continuing Support), extends Signal to all USF students and then to CareerSource Tampa Bay.
 Recent graduates use a Signal account, because USF has closed alumni email accounts one year after a student's final semester since December 2023 @usf-alumni-m365 and USF does not publish whether alumni keep single sign-on.
@@ -169,6 +179,8 @@ Neither has been contacted, though both recruit at USF @delamarter2025 @usf-cse-
 The tCAP program, "developed with industry partners" @maready2026, is our channel to mid-size employers.
 With an April 2027 start, the live pilot runs from early August to mid-September 2027, after the Colorado and California rules take effect (see table 4).
 
+==== What Employers Agree To
+
 Employers sign a one-page participation agreement.
 It lets them review signaled applications first, but it bars them from rejecting, filtering out, scoring down, or skipping an application because it lacks a signal, and at onboarding they confirm that no hiring-system rule screens on the code.
 They also agree to list only open jobs.
@@ -177,6 +189,8 @@ A signal buys the applicant an earlier read and a better chance of one, on top o
 The recruiter's pile stays the same size.
 About 750 signals across 12 employers is roughly 60 each, or 10 a week over six weeks, and an employer that reads fewer than half of them, or fewer of the rest than before, is paused under the rules below.
 The cost falls on applications without a signal, which can lose their place in line.
+
+==== Weekly Reports, Pauses, and Refunds
 
 Every week of the live pilot each employer uploads a spreadsheet of codes, dates, counts, and yes or no answers, with no applicant names.
 It lists every code made for that employer's jobs, and a code still unchecked after a week counts as unreviewed, so ignoring signals shows up as a low rate.
@@ -200,11 +214,13 @@ Eleven problems could stop the pilot, and each has a backup.
 The first six are approvals and sign-ups we do not control.
 No live pilot starts without IRB approval.
 If USF IT has not approved single sign-on and the data release, or the registrar the student-records (FERPA) route, or Career Services its part in the checks, or if counsel has not signed off on our position under the Fair Credit Reporting Act (FCRA) and on employment-agency status (see Legal Compliance for all three), by month 2, we fall back. The fallback is a simulation with virtual applicants and employers (described under Measuring Progress) plus, if the IRB allows it, a usability study. The same fallback applies if fewer than eight employers on two hiring systems sign by month 3.
+
 The next four are about behavior once the pilot is live.
 We pause employers who ignore signals, and if fewer than half of signaled applications are reviewed pilot-wide, we redesign the employer side.
 The manual path opens on the first day in case verification fails some group.
 Students may hold back before fall classes, so outreach starts in month 4. We report students who collect signals, codes made, and an exit-survey estimate of active users against the 250 we plan for. If fewer than 125 students collect signals or fewer than 250 codes are made, we report the pilot as a usability study.
 Transfers past the 2% trigger switch the pilot to account-bound signals.
+
 The last problem is money: funding ends with the grant, and Continuing Support sets out the plan for after it.
 
 Two principles of risk analysis shaped this list.
@@ -275,6 +291,9 @@ It starts with the questions most likely to decide whether Signal can run, the F
 Technology's harms can be limited in five ways: market forces, voluntary standards, policy measures, rules set in advance (ex-ante legislation), and liability after harm (ex-post legal liability).
 Signal follows the rules set in advance, and its charter (the written rules that keep it free to applicants), coaching, published audits, and review triggers add voluntary standards on top of them.
 
+We wrote this analysis as non-lawyers, and nothing in it is legal advice.
+Before launch, outside counsel reviews the FCRA position, employment-agency status, the FERPA route, the records retention schedule, whether advisory board meetings must be public, and the antitrust terms of the participation agreement.
+
 #figure(
   kind: table,
   caption: [Legal Compliance Matrix],
@@ -302,6 +321,8 @@ Signal follows the rules set in advance, and its charter (the written rules that
 )
 #table-note[_Note_: We could not access the court dockets or California's legislative site, so the statuses of _Mobley_'s class-certification motion, _Kistler_ (discussed below the table), the Illinois rules, the antitrust guidelines, the Seventh Circuit BIPA ruling, and SB 947 rest on the law-firm and legal news reports cited. The July 2024 _Mobley_ ruling, Colorado SB 26-189, and the EEOC rescission are also cited at least partly to law-firm reports.]
 
+==== The Fair Credit Reporting Act
+
 The Fair Credit Reporting Act is our largest open question.
 A consumer report is information bearing on "character, general reputation, personal characteristics, or mode of living" that is used for employment @usc-15-1681a[§ 1681a(d)].
 A consumer reporting agency furnishes such reports to third parties "for monetary fees, dues, or on a cooperative nonprofit basis" @usc-15-1681a[§ 1681a(f)].
@@ -318,6 +339,8 @@ We think our position can be defended, but the law is not settled.
 Counsel reviews it before the month-2 gate, and the design limits help, because Signal uses no outside data, score, or ranking.
 If counsel finds that Signal is a reporting agency, employer-facing tags pause.
 
+==== Employment-Agency Status and Age
+
 Employment-agency status and age each need their own answer.
 Title VII treats as an employment agency anyone who regularly undertakes, with or without pay, "to procure for employees opportunities to work for an employer" @usc-42-2000e[§ 2000e(c)], and the ADEA is similar @usc-29-630[§ 630(c)].
 Such an agency may not "classify or refer for employment" anyone on a protected basis @usc-42-2000e-2[§ 2000e-2(b)] or because of age @usc-29-623[§ 623(b)].
@@ -331,6 +354,8 @@ The agreement bars using tags as a proxy for age, and the CareerSource stage of 
 In the Eleventh Circuit, which covers Florida, applicants cannot bring age disparate-impact claims under the ADEA @villarreal-v-rjr, though a California court allowed them in 2026 @mobley-v-workday.
 Disparate-treatment claims remain everywhere.
 
+==== The Strongest Case Against Signal
+
 We also tried to write the strongest case that Signal is unlawful, the way an opposing lawyer would.
 It starts from the FCRA.
 A tag saying a person is eligible bears on employability, and a university service shared by employers operates on a cooperative nonprofit basis, so Signal is a consumer reporting agency.
@@ -340,6 +365,8 @@ Signal also does not perform the delegated screening that kept the agent theory 
 Attaching a signal changes what an employer knows about one application; Signal does not choose among applicants.
 We think the reply holds for the design we propose.
 The case would be much stronger against an ID-and-selfie version, whose biometric check would reject some real people more often than others, and that is one more reason we did not build it.
+
+==== Liability
 
 Contract and tort law apply to Signal in two directions.
 Students accept terms of use and employers sign the participation agreement, each a contract formed by offer, acceptance, and consideration.
@@ -355,6 +382,3 @@ Signal reduces but does not remove the many-parties problem, so the terms and ag
 Rachum-Twaig argues that existing regimes fit AI-based systems poorly @rachumtwaig2020[p. 1141].
 He proposes a monitoring duty @rachumtwaig2020[p. 1169], emergency brakes @rachumtwaig2020[p. 1170], and ongoing support and patching duties @rachumtwaig2020[p. 1171].
 Signal's metrics and review triggers do the monitoring and braking, and the Continuing Support plan covers ongoing support and patching.
-
-We wrote this analysis as non-lawyers, and nothing in it is legal advice.
-Before launch, outside counsel reviews the FCRA position, employment-agency status, the FERPA route, the records retention schedule, whether advisory board meetings must be public, and the antitrust terms of the participation agreement.
