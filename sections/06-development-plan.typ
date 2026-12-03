@@ -49,6 +49,36 @@ The month-2 legal gate then relies on USF's own counsel.
 Without that, or without a waiver of indirect costs, the fallback shrinks to the simulation and, if the IRB allows it, the usability study.
 Neither budget includes an ID-and-selfie check, which would add per-check fees from \$0.33 @didit-pricing to \$1.89 @veriff-plans.
 
+==== Commitments We Need and When <sec-commit>
+
+The plan depends on people who do not work for us, and none of them has committed yet.
+We cannot write their commitments for them.
+What we can do is say what we ask of each, how much of their time it takes, what we need in writing before the grant starts, and what happens without it (@tbl-commit[table]).
+The staff hours are our estimates, and each office corrects them in its letter.
+
+#figure(
+  kind: table,
+  caption: [Commitments the Pilot Needs],
+  table(
+    columns: (0.9fr, 2.0fr, 1.6fr, 1.7fr),
+    table.header([Who], [What we ask], [In writing before the grant starts], [Without it]),
+    [Bellini College], [A faculty principal investigator, about 2 hours a week; a decision by the month-4 gate on sharing ownership after the pilot], [A letter naming the investigator], [No start, because the grant would have no home at USF],
+    [Career Services], [A staff supervisor for the paid verification assistant and the manual path, about 3 hours a week in months 4 to 6; two employer events; a decision by the month-4 gate on owning Signal afterward], [A letter naming the supervisor and saying whether it will consider ownership], [No start; with no owner by month 4, students are told at sign-up that Signal may end with the pilot],
+    [USF IT], [Single sign-on setup, release of the Bellini enrollment flag, and a hosting security review; about 20 staff hours, mostly in months 1 and 2], [A letter naming a contact and agreeing to review the request in month 1], [The grant can start; a missed month-2 gate means the simulation fallback],
+    [Registrar], [FERPA review of the consent route; degree lookups for Career Services], [A letter agreeing to review the request in month 1], [The same as USF IT],
+    [IRB], [Review of the protocol filed in month 1], [Nothing, since the IRB promises no outcome in advance], [No live pilot; the month-3 gate decides],
+    [Employers], [A signed participation agreement, a named recruiter, the rule checks, and under an hour a week on the report], [Letters of intent from at least 4 employers on 2 hiring systems], [The grant can start; fewer than 8 signed by month 3 means the fallback],
+  ),
+) <tbl-commit>
+
+We ask the funder to make the award conditional on the Bellini and Career Services letters.
+The other letters lower the risk without removing it, and the monthly gates catch what they miss.
+
+We also limit what the funder risks before those commitments turn into signatures.
+About \$16,000 of the budget pays for things only a live pilot needs: participant incentives (\$9,500), peer coaches (\$5,000), and graduate verification (\$1,500).
+We spend none of it before the month-3 gate passes.
+If the fallback runs instead, the usability sessions use \$1,100 of it and the rest goes back to the funder.
+
 === Timeline <sec-timeline>
 
 The six months run from an April 2027 start, and each month has a go or no-go gate (@tbl-timeline[table]).
@@ -64,7 +94,7 @@ Analysis, the final report, and the handoff use the rest of month 6.
     [1], [Faculty principal investigator named; architecture and threat model; IRB protocol submitted; USF IT single sign-on and enrollment-data release request; hosting security review; registrar FERPA review filed; Career Services agreement requested; counsel engaged; advisory board formed; employer recruitment starts (target 12); human-subjects research training (CITI)], [All approval requests filed; architecture and threat model reviewed],
     [2], [USF single sign-on working in test; token issuer and redemption service with the spent-token list; recent-graduate check designed with Career Services; participation agreement drafted and reviewed by counsel], [USF IT, registrar, and Career Services approval; tokens issue and redeem correctly in test; counsel signs off on the agreement, the FCRA position, employment-agency status, and the retention schedule],
     [3], [Student app, graduate accounts, and employer portal; code upload and outcome reports; account-bound mode built behind a switch; accessibility built in; analysis plan registered], [IRB approval, and at least 8 employers signed on at least 2 hiring systems (if not, the pilot becomes a simulation plus, if the IRB allows it, a usability study)],
-    [4], [Simulation (10,000 virtual applicants, 100 virtual employers, bot swarms, shared accounts, reused and transferred codes, both modes); penetration test and cryptography review; accessibility and privacy audits; pre-pilot review rates collected from employers; student recruitment through Career Services and tCAP], [No critical vulnerabilities open; single-use tokens and codes hold in the simulation; no WCAG AA blockers; at least 8 employers with a baseline],
+    [4], [Simulation (10,000 virtual applicants, 100 virtual employers, bot swarms, shared accounts, reused and transferred codes, both modes); penetration test and cryptography review; accessibility and privacy audits; pre-pilot review rates collected from employers; student recruitment through Career Services and tCAP], [No critical vulnerabilities open; single-use tokens and codes hold in the simulation; no WCAG AA blockers; at least 8 employers with a baseline; ownership decision from Bellini and Career Services on record],
     [5], [Live pilot begins: students get signals, employers see tags; onboarding survey; peer coaching; first outcome reports; recruiter interviews start; short first-generation poll at month's end], [Two weeks in: no duplicate token requests accepted, at least 75% of employers have filed their first report, and no trigger that pauses the whole pilot],
     [6], [Live pilot runs to the data cutoff at mid-month; exit survey, last recruiter interviews, and second privacy audit; analysis; final report; open-source release; handoff to Career Services, or pause], [Every metric reported against its target; handoff or pause plan signed],
   ),
@@ -76,13 +106,14 @@ Without IRB approval and at least eight employers on two hiring systems by month
 A funder gets something usable even in that case.
 If the live pilot cannot run, the grant still produces audited, open-source software (the token issuer, student app, and employer portal) and a participation agreement and legal analysis reviewed by counsel.
 It also produces the audit reports, the simulation results, and, if the IRB allows it, a usability study.
-The software, the legal analysis, and the simulation do not wait on USF's login, the registrar, or the IRB; the live pilot needs all three and the usability study needs the IRB, so we will ask each office for a letter of support before the grant starts.
+The software, the legal analysis, and the simulation do not wait on USF's login, the registrar, or the IRB; the live pilot needs all three and the usability study needs the IRB, so we ask each office for a letter of support before the grant starts (@tbl-commit[table]).
 
 === Continuing Support <sec-support>
 
 Signal is built to continue after the grant without charging applicants.
 Our plan is for Career Services and Bellini College to run it from their budgets plus grants.
-Neither has committed, so the letters of support will ask about it.
+Neither has committed, so the letters of support ask about it, and we ask both for a decision by the month-4 gate, before any student holds a signal (@tbl-commit[table]).
+A student who signs up then knows whether Signal has an owner after September.
 If they decline, Signal pauses instead of closing at once: issuing stops and the servers go offline while we look for another USF office to run it on the same terms, and if none agrees within one semester, Signal ends. Identity-linked records stay with USF under the retention schedule, and we publish the code and specification either way.
 
 One grant could fit later, with conditions.

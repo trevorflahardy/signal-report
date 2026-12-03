@@ -48,6 +48,8 @@ On the number of signals, we looked at what other markets allow.
 Economics allows two in a hiring cycle and political science allows up to three, while orthopaedic surgery residency allowed 30 and nearly every applicant used them all (the evidence is under #link(<sec-scarce>)[Why Scarce Signals Work] in the #link(<sec-solution>)[Proposed Solution]).
 One a month, as in Dream Job, Greenhouse's feature for flagging a favorite application @greenhouse-dream-job, leaves little room across a whole search.
 We chose three a month, which is close to the academic markets in number, though ours renews every month.
+Over a four-month search that is 12 signals, against two for a whole season in economics, so one of ours carries less weight.
+Monthly expiry keeps a student from saving them up, and the tag shows the month, so the employer knows it holds one of three from that month.
 Three is a judgment call, so the pilot checks whether it is scarce enough to mean something.
 Letting signals differ in strength got the same scrutiny, since the utilitarian count also favors bidding.
 The strongest case against identical signals comes from an interview auction at one professional master's program, where students bid points for interview slots.

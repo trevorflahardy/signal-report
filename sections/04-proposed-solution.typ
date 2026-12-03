@@ -150,6 +150,33 @@ An outsider using a signal produces a mismatch between tag and application, whic
 A Bellini student who is not job hunting can pass signals to another Bellini student with no mismatch at all.
 That makes the mismatch rate a lower bound, and an anonymous exit survey asks about transfers.
 
+==== Measuring Misuse Without Identifying Anyone <sec-misuse>
+
+Anonymity and enforcement pull against each other here, so we measure misuse for the pilot as a whole and never for a single student.
+Five measures do that, and none of them needs to know who holds a token.
+
+The first is the mismatch report.
+For each code the employer answers yes or no to whether the applicant fits the tag, so Signal learns that a code was misused without learning who received it or who used it.
+The second is what the two services already count: tokens issued, codes made, codes checked, and the reuse attempts and wrong-code guesses the redemption service rejects.
+A run of rejected reuse shows someone trying to spend a signal twice, and the count carries no identity.
+The third is a weekly search for signals or codes offered for sale, done by the security engineer, who reads public posts only and joins no private groups.
+The fourth is the month-4 simulation, which shows in advance what each mode can and cannot catch.
+
+The fifth is for the transfer that leaves no mismatch, one Bellini student handing a signal to another.
+Only the students know about it, and people under-report a banned act even in an anonymous survey.
+So the exit survey asks about transfers by randomized response, a survey method built for questions people avoid answering @warner1965.
+We use a forced-answer version.
+A random draw on the respondent's own device, which the survey does not record, tells three respondents in four to answer truthfully and the fourth to answer yes whatever the truth is.
+No single yes says anything about the person who gave it.
+The share of yes answers across the pilot does: subtract one quarter and divide by three quarters, and the result estimates the share who gave or received a signal.
+The method is coarse.
+With about 250 respondents the estimate is good to within roughly eight points either way, enough to tell rare from common and no finer, so we report it with that range and set no threshold on it.
+
+These measures can show that misuse is happening and roughly how much.
+They cannot name anyone, and neither can we.
+The issuer never saw the tokens it signed, so nothing collected in anonymous mode can be unmasked later, by us or under a court order.
+The one measure that costs anonymity is the switch described next, and it reaches only signals collected after students are told.
+
 If mismatch reports pass 2% of redeemed signals in a month, and number at least 10, the pilot switches to account-bound signals, which the student attaches by signing in and which are tied to the email on the application.
 In that mode the portal shows the recruiter the email the signal is bound to, and a code on an application from a different email is marked and voided.
 Signals are collected monthly, so a switch in August would take effect with September's signals, and one in September would only shape the next pilot.
@@ -182,7 +209,7 @@ With an April 2027 start, the live pilot runs from early August to mid-September
 ==== What Employers Agree To
 
 Employers sign a one-page participation agreement.
-It lets them review signaled applications first, but it bars them from rejecting, filtering out, scoring down, or skipping an application because it lacks a signal, and at onboarding they confirm that no hiring-system rule screens on the code.
+It lets them review signaled applications first, but it bars them from rejecting, filtering out, scoring down, or skipping an application because it lacks a signal, and at onboarding they show us that no hiring-system rule screens on the code (see #link(<sec-nofilter>)[Enforcing the No-Filter Promise]).
 They also agree to list only open jobs.
 
 A signal buys the applicant an earlier read and a better chance of one, on top of the employer's usual reading.
@@ -207,6 +234,45 @@ Pausing is the only penalty, and a pause ends when the employer fixes the proble
 A refund (@tbl-flow[table], step 5) issues no new token and needs no identity link, because only the student's app holds the receipt; the employer sees just the code.
 The new code keeps the original signal's month, which the portal shows, so it still counts as one of that month's three. Signal does not record which old code a new one replaced.
 Onboarding also warns students that revealing a top choice could weaken their bargaining position at the offer stage.
+
+==== Enforcing the No-Filter Promise <sec-nofilter>
+
+The promise not to filter is the part of the agreement Signal can see least, because the reading happens inside the employer's own hiring software.
+We enforce it in four layers, starting with what we can prevent and ending with what we can only detect.
+
+First, Signal gives a filter as little as possible to work with.
+The portal shows a tag only for a code the recruiter uploads, and it never lists a job's applicants or marks one as unsignaled.
+The one field a hiring-system rule could key on is the optional "Signal code" question, which most applicants leave blank.
+
+Second, we check the rules on that field.
+At onboarding the employer's hiring-system administrator shows our integrations engineer the automatic rules on each pilot job, meaning its knockout questions and its auto-reject and auto-advance rules, by screen share or export, and we record that none refers to the code question.
+We repeat the check at the midpoint of the live window and after any pause.
+An employer with no applicant tracking system has no such rules, so its recruiters confirm in writing that they do not sort the inbox on the code.
+
+Third, the weekly report carries two numbers that move if someone filters anyway.
+One is the unsignaled review rate against the employer's pre-pilot rate, which already triggers a pause.
+The other is the share of unsignaled applications rejected within one day of arriving, the usual mark of an automatic rule.
+Employers supply it with the pre-pilot review rate, so there is a baseline, and a share more than five points above that baseline sends us back to recheck the employer's rules that week.
+
+Fourth, we check the employer's word against the students'.
+Pilot students also apply to participating employers without a signal, since six signals cannot cover 12 employers.
+The end-of-August poll and the exit survey ask, for each participating employer, whether the student applied with or without a signal and how many days the first answer took.
+That gives a student-reported wait for unsignaled applications at each employer, to set beside the median the employer reports.
+A student-reported median more than five days longer than the employer's, with at least 30 reports, goes to the advisory board, and we recheck that employer's rules.
+Smaller counts go to the board without a threshold.
+The app also has an anonymous form for a student who is told that a signal was expected.
+This layer covers pilot students only.
+Applicants from other schools cannot be surveyed, and the first three layers are what protect them.
+
+Pausing stays the only penalty, but a pause for filtering is visible.
+The student app shows the employer as paused and gives the reason, and because USF operates Signal, the record is likely public (@tbl-legal[table]).
+The pause ends only after the rules recheck passes and the employer files one clean report.
+A second pause for the same reason lasts until the advisory board lifts it.
+Students whose codes sat unchecked at a paused employer get the refund in @tbl-flow[table].
+
+One kind of filtering stays out of reach.
+A recruiter who opens an unsignaled application and rejects it for lacking a signal leaves no trace in any of these numbers.
+We cannot see it, and onboarding tells students so.
 
 === Hardest Problems and Backup Plans
 
@@ -252,7 +318,7 @@ We judge the pilot on 11 measures, each with a target and a failure threshold (s
     [Simulation security tests: requests without a valid login, duplicate token requests, reused tokens and codes], [All rejected], [Any accepted],
   ),
 ) <tbl-metrics>
-#table-note[_Note_: Group comparisons apply only to groups with at least 30 survey respondents; smaller groups are reported as counts and reviewed by the advisory board, five members described under Relevant Ethical Codes. Signal use by group comes from the survey, because Signal does not link signals to people, and employer figures are self-reported but compared with the codes made for its jobs and the codes it checks in the portal. Nothing checks the unsignaled figures, which rest on the employer's word. The comparison of signaled with unsignaled applications uses only codes an employer checked, since codes that were never sent would bias it. Leaving out codes an employer ignored tilts it the other way, so the comparison counts in Signal's favor only if at least half of all codes made were also reviewed. The share of applications that carried a signal tests scarcity, since a share near 100% would mean a signal tells employers little about which jobs a student wants most; a student who finds only a few suitable jobs among 12 employers will score high for that reason alone, so we read it next to total applications. Recruiter time comes from the recruiter interviews and applications sent per student from the exit survey; both are reported without a threshold. Thresholds are tripwires for action, and we make no statistical claim from them.]
+#table-note[_Note_: Group comparisons apply only to groups with at least 30 survey respondents; smaller groups are reported as counts and reviewed by the advisory board, five members described under Relevant Ethical Codes. Signal use by group comes from the survey, because Signal does not link signals to people, and employer figures are self-reported but compared with the codes made for its jobs and the codes it checks in the portal. The unsignaled figures rest on the employer's word, and the only check on them is what pilot students report about their own unsignaled applications (see Enforcing the No-Filter Promise). The comparison of signaled with unsignaled applications uses only codes an employer checked, since codes that were never sent would bias it. Leaving out codes an employer ignored tilts it the other way, so the comparison counts in Signal's favor only if at least half of all codes made were also reviewed. The share of applications that carried a signal tests scarcity, since a share near 100% would mean a signal tells employers little about which jobs a student wants most; a student who finds only a few suitable jobs among 12 employers will score high for that reason alone, so we read it next to total applications. Recruiter time comes from the recruiter interviews and applications sent per student from the exit survey; both are reported without a threshold. Thresholds are tripwires for action, and we make no statistical claim from them.]
 
 Before real students use Signal, a month-4 simulation runs 10,000 virtual applicants and 100 virtual employers through it, with bot swarms, shared accounts, and reused and transferred codes.
 With a test login in place of USF's, it tests Signal's own limits, single-use tokens and codes, load, and whether an insider with server logs could link sign-ins to signals.
