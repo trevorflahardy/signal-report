@@ -10,7 +10,7 @@ Signal has three parts: an issuer that gives each eligible person three signals 
 
 === How Signal Works
 
-Signal adds exactly one piece of information to an application: an eligible Bellini College student or recent graduate chose this job as one of up to three top choices that month among participating employers.
+A signal tells the employer that an eligible Bellini College student or recent graduate chose this job as one of up to three top choices that month among participating employers.
 In its normal mode nothing else about the applicant travels with it. Signal checks the eligibility and the limit; the choice of job is the applicant's own statement.
 
 Each month the student signs in with USF single sign-on, the university login students already use.
@@ -61,7 +61,7 @@ And because signals in the interview auction were "most valuable for less desira
 The other way to put a cost back is to charge for each application, and that approach has been tried.
 Charging senders a computing cost per message was proposed against junk mail @dwork1993[p. 139], but Laurie and Clayton concluded that this "proof-of-work" approach "will not be a solution to the problem of spam," because a cost high enough to stop spammers also blocks legitimate senders @laurie2004[p. 1].
 So Signal limits signals per person.
-A per-person limit has its own requirement: it needs a central authority that vouches for each identity, or one person can pose as many @douceur2002[p. 251].
+A per-person limit needs a central authority that vouches for each identity, or one person can pose as many @douceur2002[p. 251].
 In the pilot the university plays that role.
 
 We are not the first to let applicants flag interest.
@@ -98,7 +98,7 @@ The team's three backend engineers build the issuer and redemption service in mo
 ==== Protection from Signal's Own Operator
 
 Cryptography protects students from employers and outsiders.
-Protection from Signal's own operator is a different matter; it rests on design and policy, because USF runs both services.
+Protection from Signal's own operator rests on design and policy, because USF runs both services.
 The Privacy Pass architecture warns that in this setup, unlinkability requires that issuance and redemption "be separated over time" @rfc9576[sec. 4.1].
 To keep them apart, the app collects all three tokens at the month's first sign-in, they can be spent from the next day on, and the redemption service keeps no internet (IP) addresses and only day-level dates.
 The two services also use separate databases and service accounts.
@@ -113,7 +113,7 @@ Codes are single-use, bound to one job, checked only against the employer's own 
 When the app makes a code it also keeps a private receipt for refunds, and the redemption service stores only a hash of it.
 Key rotation is how unused signals expire.
 
-The keyed hash is de-identified, which is weaker than anonymous: anyone with the key and a list of USF IDs could re-link records.
+The keyed hash is de-identified, and anyone with the key and a list of USF IDs could re-link records.
 Removing an identifier is different from removing it irreversibly, and stored data gets out through leaks and court orders.
 The government generally obtains stored data with a warrant, but the separations described above mean that in anonymous mode no stored record links students to jobs, so there is nothing of that kind to hand over.
 In table 2 we answer four questions about exposure (who sees the information, what details, in what context, and for how long) for each part of Signal.
@@ -147,7 +147,7 @@ Signal keeps bots and invented accounts from obtaining signals, because each sig
 It cannot stop a real student from giving or selling a signal.
 In anonymous mode a seller cannot be identified, which limits enforcement to voiding a code and switching modes.
 An outsider using a signal produces a mismatch between tag and application, which the participation agreement requires the employer to flag in its outcome report.
-A Bellini student who is not job hunting, though, can pass signals to another Bellini student with no mismatch at all.
+A Bellini student who is not job hunting can pass signals to another Bellini student with no mismatch at all.
 That makes the mismatch rate a lower bound, and an anonymous exit survey asks about transfers.
 
 If mismatch reports pass 2% of redeemed signals in a month, and number at least 10, the pilot switches to account-bound signals, which the student attaches by signing in and which are tied to the email on the application.
@@ -221,7 +221,7 @@ The manual path opens on the first day in case verification fails some group.
 Students may hold back before fall classes, so outreach starts in month 4. We report students who collect signals, codes made, and an exit-survey estimate of active users against the 250 we plan for. If fewer than 125 students collect signals or fewer than 250 codes are made, we report the pilot as a usability study.
 Transfers past the 2% trigger switch the pilot to account-bound signals.
 
-The last problem is money: funding ends with the grant, and Continuing Support sets out the plan for after it.
+The last problem is that funding ends with the grant, and Continuing Support sets out the plan for after it.
 
 Two principles of risk analysis shaped this list.
 A risk estimate can go wrong by assuming perfect human behavior, so most backups fire on a missed approval or on a number we collect, without waiting for someone to speak up; the manual path and outreach run from the start. Some of those numbers come from employers, so the report asks about every code, and a missed report is itself a trigger.
@@ -280,7 +280,7 @@ Next to each gap we report the impact ratio, one group's rate divided by the hig
 Federal guidelines use that ratio as a rule of thumb @cfr-29-1607-4, though the Equal Employment Opportunity Commission (EEOC) listed them for rescission @ogletree-eeoc-agenda.
 On 16 October 2026 the EEOC sent a final rule rescinding their interpretive portions for White House review, with an effective date expected in January 2027 @kelly2026.
 The rule was still under review on 19 November 2026 @oira-ugesp.
-We keep the ratio either way; it is a useful warning sign whether or not a federal guideline says so.
+We keep the ratio as a warning sign whether or not a federal guideline endorses it.
 
 === Legal Compliance
 
@@ -352,7 +352,7 @@ Apart from the 18-or-older research minimum, which students confirm on the conse
 But enrollment correlates with age, and an employer that favors tagged applicants could therefore favor younger people.
 The agreement bars using tags as a proxy for age, and the CareerSource stage of phase 2 would bring in job seekers who are not students.
 In the Eleventh Circuit, which covers Florida, applicants cannot bring age disparate-impact claims under the ADEA @villarreal-v-rjr, though a California court allowed them in 2026 @mobley-v-workday.
-Disparate-treatment claims remain everywhere.
+Disparate-treatment claims remain available in every circuit.
 
 ==== The Strongest Case Against Signal
 
@@ -362,7 +362,7 @@ A tag saying a person is eligible bears on employability, and a university servi
 A credential employers rely on also makes USF an agent or employment agency in hiring, which could create a disparate impact for older or disabled applicants.
 Our reply is the FCRA defense above.
 Signal also does not perform the delegated screening that kept the agent theory alive in _Mobley_.
-Attaching a signal changes what an employer knows about one application; Signal does not choose among applicants.
+Attaching a signal changes what an employer knows about one application, and the employer still chooses among applicants.
 We think the reply holds for the design we propose.
 The case would be much stronger against an ID-and-selfie version, whose biometric check would reject some real people more often than others, and that is one more reason we did not build it.
 

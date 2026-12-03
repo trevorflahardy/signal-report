@@ -6,7 +6,7 @@
 
 We ask for \$100,000, and the team is 10 recent graduates of USF's computer science and engineering program.
 Our main budget assumes their labor comes in addition to the award, so none of the \$100,000 pays wages.
-The arithmetic leaves little choice: paying 10 people Florida's \$15.00 minimum wage @fla-const-x-24 full time for 26 weeks would cost \$156,000, more than the whole award.
+Paying 10 people Florida's \$15.00 minimum wage @fla-const-x-24 full time for 26 weeks would cost \$156,000, more than the whole award.
 So the award pays for what the team cannot produce itself.
 
 The 10 roles are one product manager, three backend engineers, one integrations engineer (employer portal, code checks, and outcome reports across hiring systems), one security and operations (DevOps) engineer, two frontend engineers, one data and evaluation researcher, and one user experience (UX) and accessibility researcher.
