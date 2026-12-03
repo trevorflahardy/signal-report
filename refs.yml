@@ -1590,6 +1590,7 @@ claude-factcheck:
 claude-closing:
   type: article
   title: "Closing open items, legal-status recheck, style review, and Typst typesetting for this report"
+  url: "https://claude.ai/code/session_01CFicLEqyfw1dR262pSWJpi"
   parent:
     type: newspaper
     title: "Claude"
@@ -1598,6 +1599,7 @@ claude-closing:
 claude-final-revision:
   type: article
   title: "Final revision of this report against the course material and the rubric, with a recheck of sources and statuses"
+  url: "https://claude.ai/code/session_01CFicLGZubDfaCvo33shece"
   parent:
     type: newspaper
     title: "Claude"
@@ -1606,6 +1608,7 @@ claude-final-revision:
 claude-planning:
   type: article
   title: "Planning tabs and an early draft of Alternate Positions Considered in the team's \"In Class Tasks\" Google Doc"
+  url: "https://claude.ai/chat/539213d7-e084-4b4f-97b9-7fc6baafe640"
   parent:
     type: newspaper
     title: "Claude"
@@ -1614,6 +1617,7 @@ claude-planning:
 claude-research-brief:
   type: article
   title: "Research on technology and the workforce in 2026 and a project brief ranking eight ideas"
+  url: "https://claude.ai/chat/6ca4fb55-9358-4fd4-90af-bf3d8b49aa70"
   parent:
     type: newspaper
     title: "Claude"
@@ -1631,6 +1635,7 @@ gemini-reports:
 claude-drafting:
   type: article
   title: "Source verification, report draft, and review rounds for this report"
+  url: "https://claude.ai/chat/fab64f72-5271-42d8-bd69-2a413b07f857"
   parent:
     type: newspaper
     title: "Claude"
