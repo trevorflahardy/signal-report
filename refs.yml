@@ -439,6 +439,20 @@ dwork1993:
     publisher: "Springer"
     date: 1993
 
+warner1965:
+  type: article
+  author: "Warner, Stanley L."
+  title: "Randomized Response: A Survey Technique for Eliminating Evasive Answer Bias"
+  date: 1965
+  page-range: 63-69
+  serial-number:
+    doi: "10.1080/01621459.1965.10480775"
+  parent:
+    type: periodical
+    title: "Journal of the American Statistical Association"
+    volume: 60
+    issue: 309
+
 galdin2025:
   type: article
   author:
@@ -1554,6 +1568,15 @@ claude-audit:
     type: newspaper
     title: "Claude"
     publisher: "Claude Fable 5.2 and Claude Opus 5.5, Anthropic, Nov. 24-Dec. 1, 2026"
+
+claude-final-edits:
+  type: article
+  title: "Reader-first edits, rubric grading, and changes answering the video feedback"
+  url: "https://github.com/trevorflahardy/signal-report"
+  parent:
+    type: newspaper
+    title: "Claude"
+    publisher: "Claude Fable 5.2, Anthropic, Dec. 2-3, 2026"
 
 claude-factcheck:
   type: article
