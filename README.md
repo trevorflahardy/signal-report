@@ -32,6 +32,6 @@ typst compile --font-path fonts main.typ signal-report.pdf
 - `Close open items and recheck legal statuses`: every TODO is filled in, the AI disclosure appendix is complete, and the legal statuses are rechecked as of 9 November 2026.
 - `Revise prose after red-team review`: sentences that read as machine-written are rewritten. No facts or citations change in this commit.
 
-- `Final revision in the team's voice`: on 19 November 2026 the body prose was rewritten section by section, the November lectures (risk analysis, ACM CARE, RESOLVEDD) were tied in, every Works Cited link was rechecked, and time-sensitive figures and legal statuses were updated to that date. The 9 November text is kept in `_backup-2026-11-09-draft/`.
+- `Final revision in the team's voice`: on 19 November 2026 the body prose was rewritten section by section, the November lectures (risk analysis, ACM CARE, RESOLVEDD) were tied in, every Works Cited link was rechecked, and time-sensitive figures and legal statuses were updated to that date. The 9 November text is in the commits of that date.
 
 Run `git log --stat` for the full list and `git diff HEAD~1 --word-diff` to see what the last commit changed.
