@@ -1576,7 +1576,7 @@ claude-final-edits:
   parent:
     type: newspaper
     title: "Claude"
-    publisher: "Claude Fable 5.2, Anthropic, Dec. 2-3, 2026"
+    publisher: "Claude Fable 5.2 and Claude Opus 5.5, Anthropic, Dec. 2-3, 2026"
 
 claude-factcheck:
   type: article
