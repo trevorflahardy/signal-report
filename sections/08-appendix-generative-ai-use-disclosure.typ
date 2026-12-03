@@ -90,9 +90,9 @@ It added no outside sources.
 Some edits change the design or a position, and the pull request descriptions list them.
 The edits were proposed as separate pull requests so that the group could accept or reject each one, and they are in the report's repository at #link("https://github.com/trevorflahardy/signal-report")[github.com/trevorflahardy/signal-report].
 
-On 2 and 3 December 2026 we used Claude (Anthropic; model Claude Fable 5.2), in Claude Code, for the last edits @claude-final-edits.
+On 2 and 3 December 2026 we used Claude (Anthropic; model Claude Fable 5.2, and Claude Opus 5.5 for one pass on 2 December), in Claude Code, for the last edits @claude-final-edits.
 We gave it the report's Typst source and PDF, the template, instructions, and rubric, and the feedback on our video from the professor and from two peer groups.
-On 2 December it reordered Problem Description and Group Position for a reader new to the project, removed wording that referred to the course or the assignment, split long sections under new subheadings, and revised sentences flagged by stop-slop, an open-source checklist of machine-writing patterns by Hardik Pandya.
+On 2 December it reordered Problem Description and Group Position for a reader new to the project, removed wording that referred to the course or the assignment, split long sections under new subheadings, and revised sentences flagged by stop-slop, an open-source checklist of machine-writing patterns by Hardik Pandya; Claude Opus 5.5 wrote the last of those revisions.
 On 3 December it added links between sections, graded the report against the rubric, and wrote the changes that answer the feedback.
 Those are the sections on enforcing the no-filter promise and on measuring misuse without identifying anyone, the commitments table, and the additions to Impact Analysis on applicants from other colleges, the issuer, and the transfer of recruiter attention.
 Some of these settle design details: the same-day rejection count, the student-side check on employers' figures, the randomized-response question, and the live-pilot budget lines held until the month-3 gate.
