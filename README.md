@@ -10,6 +10,14 @@ typst compile --font-path fonts main.typ signal-report.pdf
 
 `typst watch --font-path fonts main.typ signal-report.pdf` rebuilds the PDF every time a file is saved. The body font is Crimson Pro and the heading font is Source Sans 3, both vendored under `fonts/` (SIL Open Font License), so `--font-path fonts` is required. `.vscode/settings.json` points the Tinymist extension at the same folder.
 
+## CI
+
+GitHub Actions runs on every pull request and every push to `main`, with Typst 0.14.2 (the version pinned in `.github/workflows/build.yml`).
+
+- **Build report / Compile and check** compiles `main.typ` (a missing citation or label fails the compile), fails on any compiler warning other than the expected missing fallback fonts, checks the page count is between 20 and 120, checks `refs.yml` parses with no duplicate keys, checks every file in `sections/` is included from `main.typ`, and fails on `TODO`, `FIXME`, or `XXX` in `sections/`. The built PDF is attached to the run as an artifact: open the run from the PR's Checks tab to download it. Builds of `main` are kept for 90 days, PR builds for 14.
+- **Build report / Committed main.pdf matches source** rebuilds the report and compares its text and page count with the committed `main.pdf`. If it fails, rebuild with `typst compile --font-path fonts main.typ main.pdf` and commit the PDF.
+- **Check reference links** runs lychee over the URLs in `refs.yml` and `sections/` every Monday and on demand from the Actions tab. It never fails; read the run summary for dead links. Sites that block bots (403) or rate-limit (429) count as reachable.
+
 ## Layout
 
 - `main.typ`: the title page fields (from the professor's proposal template), the table of contents, and the section includes, in order.

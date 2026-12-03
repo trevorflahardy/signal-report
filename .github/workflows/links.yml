@@ -1,0 +1,45 @@
+name: Check reference links
+
+# Informational only: never fails, and does not run on pull requests.
+# Many government, court, and law-firm sites block automated clients, so expect some noise.
+on:
+  schedule:
+    - cron: "0 14 * * 1" # Mondays, 14:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: true
+
+jobs:
+  lychee:
+    name: Check URLs in refs.yml and sections
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Run lychee
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          # 403 and 429 are what bot-blocking and rate-limiting sites return for pages that work in
+          # a browser, so they count as reachable. The Google Doc in the appendix is private.
+          args: >-
+            --no-progress
+            --max-concurrency 8
+            --max-retries 2
+            --retry-wait-time 5
+            --timeout 30
+            --user-agent "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+            --accept "100..=103,200..=299,403,429"
+            --exclude "^https://docs\.google\.com/"
+            refs.yml
+            sections/*.typ
+          fail: false
+          jobSummary: true
