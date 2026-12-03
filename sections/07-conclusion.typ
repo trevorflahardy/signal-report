@@ -6,7 +6,7 @@ We ask for \$100,000 and six months for 10 recent graduates to run a free Signal
 A funder's decision comes down to four questions: is the problem worth addressing, is the solution well thought out, does it properly consider the ethical and legal dimensions, and is it technically sound?
 
 The problem is worth addressing.
-Vendor data show applications per job roughly doubling since 2022 while applying became nearly free, and an application that costs nothing to send tells an employer almost nothing about who wants the job.
+Vendor data show applications per job roughly doubling since 2022 while applying became nearly free, and an application that costs nothing to send tells an employer little about whether the applicant wants it.
 
 The solution is well thought out because it is narrow.
 Scarce signals have been tried in other job markets, and the same evidence that supports them shows their limits, so Signal keeps signals few, adds one tag, limits no one's applications, and makes no hiring decision.
@@ -15,7 +15,7 @@ On ethics and law, we treated rights as limits, looked for the most good inside 
 Signal collects no biometrics, never checks who wrote an application, and issues tokens it cannot trace back to a student unless transfers force the account-bound mode students agreed to in advance.
 Where the law is unsettled, as with the FCRA, we say so and budget for counsel instead of assuming the answer.
 
-It is technically sound because almost none of it is new.
+It is technically sound because its main parts already exist and are tested elsewhere.
 Signal rests on published token standards and a login students already have, and it runs in simulation before any real student depends on it.
 
 We have not ruled out two risks: that signals favor students who are already ahead, and that employers ignore them.

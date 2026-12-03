@@ -2,7 +2,7 @@
 
 == Group Position
 
-These facts leave one question: when applying costs almost nothing, how can an employer tell which applicants want the job, without anyone giving up fairness, access, or privacy to prove it?
+When applying costs almost nothing, how can an employer tell which applicants want the job, without anyone giving up fairness, access, or privacy to prove it?
 We treat it mainly as a problem of information.
 A nearly free application says little about interest, and screening more of them, by people or by software, does not put that information back.
 
@@ -19,7 +19,7 @@ For a current student, the university login reports whether that student is enro
 For a recent graduate, the Career Services office checks the degree in the registrar's record.
 The pilot runs at Bellini alone.
 
-Signal addresses the interest problem and nothing else.
+Signal addresses only the interest problem.
 Fraud and ability stay with employers. Signal cannot stop a stolen-identity scheme or measure skill, and employers judge both with their own checks.
 
 === Five Conflicts in the Design
@@ -41,15 +41,15 @@ Virtue ethics looks at character: it asks applicants to be honest about where th
 We added two more theories, both about the people a design can leave out.
 Rawls asks whether an arrangement works to the benefit of the least advantaged @rawls2001[pp. 42-43], and the capabilities approach asks, "What is each person able to do and to be?" @nussbaum2013[p. 18].
 
-These five theories do not always agree, though.
+These five theories do not always agree.
 On the second and third conflicts, the utilitarian and deontological readings give opposite answers, and a design can only be built one way.
 On security against access, a utilitarian count favors the ID-and-selfie version over ours.
 It reaches more people and makes invented and duplicate accounts harder across that wider group, though it would not stop stolen-identity schemes, and its privacy and exclusion costs fall on a minority.
 On equality against expression, the same count favors letting applicants bid, putting more weight on the jobs they want most, since larger bids tell employers more.
 The deontological answer is no to both: a face scan as the price of entry conflicts with privacy, and bidding conflicts with equal standing.
 
-The easy way out would have been to say that we considered every theory and chose what fit our goals best... but that reasoning has a hole in it. It never says which theory wins when two of them collide, so each time we could have sided with whichever one backed the answer we already liked.
-To close that hole we fixed a ranking once and held every later choice to it: rights, then fair access, then the most good.
+Weighing every theory case by case would leave open which one wins when two collide, and each time we could have sided with whichever one backed the answer we already preferred.
+So we fixed a ranking once and held every later choice to it: rights, then fair access, then the most good.
 
 Rights come first: consent, privacy, and equal treatment of everyone eligible, the deontological concerns, are limits that no utilitarian gain can override.
 Fair access, the Rawlsian concern, comes second.
