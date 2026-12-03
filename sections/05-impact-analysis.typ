@@ -1,6 +1,6 @@
 #import "../template.typ": *
 
-== Impact Analysis
+== Impact Analysis <sec-impact>
 
 === Local Impact
 
@@ -12,7 +12,7 @@ USF enrolled 49,875 students in fall 2025, 9.5% of them international @usf-factb
 It counted more than 4,300 first-generation students in 2023, an undercount because students report that status voluntarily @smith2023.
 Bellini College graduates nearly 500 students a year @delamarter2025.
 
-Bellini students and recent graduates are entry-level job seekers in a metro where unemployment ran above the national rate (see the Problem Description).
+Bellini students and recent graduates are entry-level job seekers in a metro where unemployment ran above the national rate (see the #link(<sec-problem>)[Problem Description]).
 A signal gives them a way to show local employers, who otherwise see only volume, which jobs they want most.
 We expect that benefit and will measure it through review rates and response times.
 The pilot leaves out veterans, workers without degrees, and USF students outside Bellini.
@@ -20,7 +20,7 @@ Phase 2 would bring in the rest of USF and then CareerSource Tampa Bay, which al
 
 ==== Industry, Government, and Academia
 
-If the national vendor data in the Problem Description hold in Tampa, local employers face the same high application volume and need a usable signal.
+If the national vendor data in the #link(<sec-problem>)[Problem Description] hold in Tampa, local employers face the same high application volume and need a usable signal.
 Professional and business services employ 284,800 people in the metro, and financial activities employ 142,200, in preliminary September 2026 figures @bls-tampa-eag.
 An employer has three reasons to join: regulation, reputation, and revenue.
 On regulation, Signal supplies notice language for jobs under state AI laws; on reputation, it gives the employer an accurate claim to make; on revenue, it may help recruiters reach interested applicants sooner, which we ask about in the recruiter interviews.
@@ -29,8 +29,8 @@ Joining costs an employer some extra reading and reporting time, which we aim to
 
 On the government side, CareerSource Tampa Bay serves job seekers and employers in Hillsborough and Pinellas counties @careersource-tb.
 It announced that its Brandon-area center would close on 28 August 2026, leaving six centers @dawson2026, which limits in-person capacity for phase 2.
-Phase 2 does not rely on those centers at first: all USF students become eligible before the CareerSource route, which would need its own funding (see Continuing Support).
-Because USF operates Signal, its employer-side records are likely public records (see table 4), and employers are told so before they sign.
+Phase 2 does not rely on those centers at first: all USF students become eligible before the CareerSource route, which would need its own funding (see #link(<sec-support>)[Continuing Support]).
+Because USF operates Signal, its employer-side records are likely public records (see @tbl-legal[table]), and employers are told so before they sign.
 
 Inside the university, Signal depends on USF IT, the registrar, Career Services, Bellini College, and the IRB, and we would ask Student Accessibility Services to help with accessibility testing.
 The approvals and letters of support we need from them are listed under Timeline.
@@ -58,7 +58,7 @@ Signal's design is consistent with both targets.
 Its users are students and recent graduates entering work, the young people that Target 8.5 names.
 Every eligible person gets the same three free signals, in line with Target 10.3's call for equal opportunity.
 
-Signaling has already moved from economics to political science and medicine @aea-signal @apsa-ejobs @alkhouri2025, and a design like Signal's could move again with these features intact, though the portability trap discussed in Alternate Positions applies to any such move.
+Signaling has already moved from economics to political science and medicine @aea-signal @apsa-ejobs @alkhouri2025, and a design like Signal's could move again with these features intact, though the portability trap discussed in #link(<sec-alternates>)[Alternate Positions] applies to any such move.
 The global risk is exclusion.
 Systems built on identity checks shut out people who cannot prove who they are: just under 850 million people had no official proof of identity in 2021 @clark2022, and 2.2 billion remain offline @itu-facts-2025.
 Signal therefore verifies people through institutions they already belong to, offers routes that use no biometrics, and never requires a signal for a normal application.
@@ -74,7 +74,7 @@ Signal shifts some cost to employers, as extra reading and reporting time, which
 A project under budget pressure could also start selling extra signals, as LinkedIn does through Premium @hutchinson2023.
 Signal's charter keeps it free to applicants, and any employer fee buys no visibility or data.
 A social cost-benefit analysis counts harms that money does not measure well, such as losing a job, and a student wrongly blocked by verification bears a cost of that kind.
-That is why table 3 counts those students directly instead of folding them into a dollar figure.
+That is why @tbl-metrics[table] counts those students directly instead of folding them into a dollar figure.
 
 ==== Environmental
 
@@ -96,7 +96,7 @@ Signal carries societal risks as well. It could give insiders an advantage and l
 Coaching that starts with first-generation students and monthly expiry are meant to narrow that gap.
 Signals could also come to feel mandatory, so the portal never labels an application unsignaled.
 And a student who reveals a top choice could lose bargaining power at the offer stage, which onboarding warns about.
-Table 3 tracks the first-generation gap in signal use and any drop in the review rate for unsignaled applications.
+@tbl-metrics tracks the first-generation gap in signal use and any drop in the review rate for unsignaled applications.
 
 ==== Other
 
@@ -112,7 +112,7 @@ We check for filtering by tracking each employer's unsignaled review rate; we ca
 === Relevant Ethical Codes
 
 Most of Signal's design follows the Code of Ethics of the Association for Computing Machinery (ACM), the main professional society for computing, but parts of it conflict with the Code.
-We checked Signal against 14 principles from all three sections of the Code (table 5).
+We checked Signal against 14 principles from all three sections of the Code (@tbl-acm[table]).
 
 #figure(
   kind: table,
@@ -126,7 +126,7 @@ We checked Signal against 14 principles from all three sections of the Code (tab
     [1\.4 Be fair and take action not to discriminate], [The same three signals for every eligible person; a manual verification path], [Signals can favor insiders; any identity check can fail some groups more],
     [1\.6 Respect privacy], [No authorship checks, no biometrics, no record linking students to jobs in anonymous mode], [Keyed hashes, graduate accounts, surveys, and outcome reports are still personal data],
     [2\.1 High quality in processes and products], [Built on Privacy Pass and RFC 9474 and on signaling evidence from other job markets], [A launch with high verification failures would damage trust in a university service],
-    [2\.3 Existing rules], [Table 4 and counsel review], [Unsettled law, such as the FCRA question, means we could be wrong],
+    [2\.3 Existing rules], [@tbl-legal and counsel review], [Unsettled law, such as the FCRA question, means we could be wrong],
     [2\.4 Professional review], [Penetration test, cryptography review, independent statistician, privacy and accessibility audits], [Reviews before launch can miss problems that appear in use],
     [2\.5 Evaluations and risks], [Verification failure rates and impact ratios by group], [A small pilot can miss intersectional effects],
     [2\.6 Competence], [Counsel and faculty mentors cover the team's missing legal expertise], [Legal judgments between reviews are made by non-lawyers],
@@ -135,7 +135,7 @@ We checked Signal against 14 principles from all three sections of the Code (tab
     [3\.6 Care when modifying or retiring systems], [Account-bound mode built and consented in advance; retention schedule; handoff], [The switch would create new records about students],
     [3\.7 Care with systems that become infrastructure], [Published specification and audits; phase 2 eligibility beyond Bellini], [A flawed protocol that becomes a standard could lock in bias],
   ),
-)
+) <tbl-acm>
 #table-note[_Note_: Principle labels are the Code's headings, some shortened.]
 
 Signal still conflicts with the Code in five places.
@@ -158,7 +158,7 @@ The fifth is priority: Principle 1.1 puts the less advantaged first, while Signa
 Extra help comes through coaching instead, because weighting signals by background would require tying sensitive data to each student's signals and would label students. Coaches learn that a student is first-generation only if the student says so.
 
 Principle 2.9 adds that "in cases where misuse or harm are predictable or unavoidable, the best option may be to not implement the system" @acm-code.
-We applied it to the ID-and-selfie version, which we did not build, and we apply it to our own design through the triggers in table 6.
+We applied it to the ID-and-selfie version, which we did not build, and we apply it to our own design through the triggers in @tbl-register[table].
 
 #figure(
   kind: table,
@@ -168,26 +168,26 @@ We applied it to the ID-and-selfie version, which we did not build, and we apply
     table.header([Risk (ACM principle)], [Reduce], [Monitor], [Stop or review trigger]),
     [Verification excludes eligible people (1.4)], [USF login for students; graduate accounts; manual path], [Failures at the issuer and in the manual-path log; groups from the voluntary survey], [Over 10% for any group of 30 or more, or a gap over 5 points: the route is fixed and retested, and until then people it fails are verified in person by Career Services; smaller groups go to the advisory board],
     [Signals cluster at a few employers (1.4)], [Show students where signals are clustering; coaching on where a signal carries weight], [Share of signals going to the 3 most-signaled employers], [Over 75% in a month: advisory board review and, if needed, a cap on signals each job can accept, shown to students before they spend one],
-    [Identity data is kept longer or used for more than eligibility (1.6)], [Keyed hashes and counts; separate approved stores (table 2); USF's retention schedule], [Weekly check of stores and retention dates by the security engineer; third-party privacy audit before launch and at the end], [Any identity-linked record outside its approved store or past its retention date pauses issuance],
+    [Identity data is kept longer or used for more than eligibility (1.6)], [Keyed hashes and counts; separate approved stores (@tbl-stores[table]); USF's retention schedule], [Weekly check of stores and retention dates by the security engineer; third-party privacy audit before launch and at the end], [Any identity-linked record outside its approved store or past its retention date pauses issuance],
     [Applicants avoid legitimate AI help out of fear (1.2)], [Onboarding says Signal does not check authorship and that employers set their own AI rules], [Onboarding and exit surveys], [Over 15% report avoiding assistive tools: onboarding is rewritten and retested],
     [Employers ignore signals (1.3)], [Publish review rates and response times; optional 10-day pledge; refunds for jobs that close unreviewed], [Share of signaled applications a person reviewed, from the outcome reports], [An employer under 50% for two reports in a row, as the participation agreement counts them, is paused; under 50% pilot-wide means redesign],
-    [Employers reject, filter out, or skip applications without a signal (1.4)], [The agreement bans it; the portal never labels an application unsignaled; onboarding check of hiring-system rules], [Unsignaled review rate versus the employer's pre-pilot rate, which can show skipping; a rejection after a read stays invisible], [A drop past the table 3 threshold pauses that employer],
-    [Signals are sold or given away (1.3)], [Terms ban transfers; single-use tokens and codes; monthly expiry], [Mismatch reports (a lower bound) and the anonymous exit survey], [Mismatch reports past the table 3 threshold switch the pilot to account-bound signals],
+    [Employers reject, filter out, or skip applications without a signal (1.4)], [The agreement bans it; the portal never labels an application unsignaled; onboarding check of hiring-system rules], [Unsignaled review rate versus the employer's pre-pilot rate, which can show skipping; a rejection after a read stays invisible], [A drop past the @tbl-metrics[table] threshold pauses that employer],
+    [Signals are sold or given away (1.3)], [Terms ban transfers; single-use tokens and codes; monthly expiry], [Mismatch reports (a lower bound) and the anonymous exit survey], [Mismatch reports past the @tbl-metrics[table] threshold switch the pilot to account-bound signals],
     [First-generation students use fewer signals (1.4)], [Peer coaching that reaches first-generation students first; monthly expiry], [Self-reported signal use by first-generation status, in a short anonymous poll at the end of August and in the exit survey], [A gap over 15 points with 30 or more respondents adds a second coaching round; smaller groups go to the advisory board],
-    [Breach of Signal's servers (2.9)], [Signal's own cloud deployment, with no identity vendor; only the records in table 2 stored], [Penetration tests and security monitoring], [Any breach of personal information pauses issuance and triggers notice under the Florida Information Protection Act],
+    [Breach of Signal's servers (2.9)], [Signal's own cloud deployment, with no identity vendor; only the records in @tbl-stores[table] stored], [Penetration tests and security monitoring], [Any breach of personal information pauses issuance and triggers notice under the Florida Information Protection Act],
     [Pressure to sell extra signals (3.1)], [The charter bans charging applicants for signals], [Advisory board review of every revenue plan], [Any proposal to charge applicants for more signals is rejected],
   ),
-)
+) <tbl-register>
 
 The register is also how we answer the ACM's CARE questions, which walk a project through four stages: consider, analyze, review, and evaluate.
 We considered who is affected in the impact sections above, including the people the pilot leaves out.
-We analyzed which rights and which parts of the Code are in play in table 5.
-We reviewed the alternatives and their mitigations in Alternate Positions, where the ID-and-selfie version and bidding lost.
-The last stage asks how the chosen alternative will be monitored, and table 6 is that answer: every row names what we watch, the point at which we act, and the action, which ranges from a second round of coaching to pausing Signal.
+We analyzed which rights and which parts of the Code are in play in @tbl-acm[table].
+We reviewed the alternatives and their mitigations in #link(<sec-alternates>)[Alternate Positions], where the ID-and-selfie version and bidding lost.
+The last stage asks how the chosen alternative will be monitored, and @tbl-register[table] is that answer: every row names what we watch, the point at which we act, and the action, which ranges from a second round of coaching to pausing Signal.
 
 The register also follows five pillars of responsible AI.
 For the lifecycle pillar, monitoring runs from launch through handoff.
 Governance comes from the charter, which bans charging applicants, and from an advisory board of a student, a disability services representative, an employer, a privacy expert, and a labor representative, which reviews any fee or design change.
 Cross-functional dialogue happens when that board, outside counsel, and the IRB each review the design.
-Alternate Positions sets out the main objections to each of our choices, as the dialectics pillar asks, and because monthly gates can stop the pilot, the plan follows the last pillar, progression over perfection.
+#link(<sec-alternates>)[Alternate Positions] sets out the main objections to each of our choices, as the dialectics pillar asks, and because monthly gates can stop the pilot, the plan follows the last pillar, progression over perfection.
 Each row also applies three steps that limit liability: think about who can be harmed, take measures to reduce the risk, and document them.

@@ -10,7 +10,7 @@ Paying 10 people Florida's \$15.00 minimum wage @fla-const-x-24 full time for 26
 So the award pays for what the team cannot produce itself.
 
 The 10 roles are one product manager, three backend engineers, one integrations engineer (employer portal, code checks, and outcome reports across hiring systems), one security and operations (DevOps) engineer, two frontend engineers, one data and evaluation researcher, and one user experience (UX) and accessibility researcher.
-The team lacks legal expertise, which the budget buys from outside counsel, and USF faculty mentors advise in kind (see table 7).
+The team lacks legal expertise, which the budget buys from outside counsel, and USF faculty mentors advise in kind (see @tbl-budget[table]).
 
 #figure(
   kind: table,
@@ -37,7 +37,7 @@ The team lacks legal expertise, which the budget buys from outside counsel, and 
     [University indirect costs], [\$10,000], [Assumes the funder caps indirect costs at 10% of the award; USF accepts a reduced rate when a solicitation requires one @usf-cchip-021],
     [Total], [\$100,000], [],
   ),
-)
+) <tbl-budget>
 
 We also priced the other case, in which labor must come from the award.
 In that case we pay the 10 graduates as half-time fellows.
@@ -49,9 +49,9 @@ The month-2 legal gate then relies on USF's own counsel.
 Without that, or without a waiver of indirect costs, the fallback shrinks to the simulation and, if the IRB allows it, the usability study.
 Neither budget includes an ID-and-selfie check, which would add per-check fees from \$0.33 @didit-pricing to \$1.89 @veriff-plans.
 
-=== Timeline
+=== Timeline <sec-timeline>
 
-The six months run from an April 2027 start, and each month has a go or no-go gate (table 8).
+The six months run from an April 2027 start, and each month has a go or no-go gate (@tbl-timeline[table]).
 The live pilot runs from the start of month 5 (August) to a data cutoff in the middle of month 6.
 Analysis, the final report, and the handoff use the rest of month 6.
 
@@ -68,7 +68,7 @@ Analysis, the final report, and the handoff use the rest of month 6.
     [5], [Live pilot begins: students get signals, employers see tags; onboarding survey; peer coaching; first outcome reports; recruiter interviews start; short first-generation poll at month's end], [Two weeks in: no duplicate token requests accepted, at least 75% of employers have filed their first report, and no trigger that pauses the whole pilot],
     [6], [Live pilot runs to the data cutoff at mid-month; exit survey, last recruiter interviews, and second privacy audit; analysis; final report; open-source release; handoff to Career Services, or pause], [Every metric reported against its target; handoff or pause plan signed],
   ),
-)
+) <tbl-timeline>
 
 The schedule is built around the slowest steps, the approvals filed in month 1, and none of them is code.
 Without IRB approval and at least eight employers on two hiring systems by month 3, the live pilot moves out of the grant period and into the following academic year, if it can be funded.
@@ -78,7 +78,7 @@ If the live pilot cannot run, the grant still produces audited, open-source soft
 It also produces the audit reports, the simulation results, and, if the IRB allows it, a usability study.
 The software, the legal analysis, and the simulation do not wait on USF's login, the registrar, or the IRB; the live pilot needs all three and the usability study needs the IRB, so we will ask each office for a letter of support before the grant starts.
 
-=== Continuing Support
+=== Continuing Support <sec-support>
 
 Signal is built to continue after the grant without charging applicants.
 Our plan is for Career Services and Bellini College to run it from their budgets plus grants.
@@ -99,7 +99,7 @@ Under that plan Career Services owns the service and, with tCAP, runs coaching a
 If coaching and the by-group reports cannot continue, Signal pauses instead of running without its safeguards.
 Security patches follow library changes, the ongoing support duty Rachum-Twaig proposes @rachumtwaig2020[p. 1171].
 
-Signal opens to all USF students in phase 2 if the pilot meets its table 3 targets for verification, the first-generation gap, signaled applications reviewed, the signaled-versus-unsignaled comparison, and the unsignaled review rate pooled across employers. A CareerSource route would need its own funding.
+Signal opens to all USF students in phase 2 if the pilot meets its @tbl-metrics[table] targets for verification, the first-generation gap, signaled applications reviewed, the signaled-versus-unsignaled comparison, and the unsignaled review rate pooled across employers. A CareerSource route would need its own funding.
 A result between a target and its failure threshold goes to the advisory board, which recommends repeating the pilot, changing it, or stopping.
 If any of those five passes its failure threshold, phase 2 does not open, and we still publish the specification and results for any hiring platform to use. Failures on the other measures are reported and set off the action tables 3 and 6 name, if any.
 

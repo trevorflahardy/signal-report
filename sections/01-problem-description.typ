@@ -1,6 +1,6 @@
 #import "../template.typ": *
 
-= Problem Description
+= Problem Description <sec-problem>
 
 Sending a job application now costs very little.
 In a 2025 survey by Greenhouse, a hiring-software company, 74% of about 1,200 U.S. job seekers said they use artificial intelligence (AI) in their job search @greenhouse-ai-trust.

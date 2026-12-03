@@ -1,6 +1,6 @@
 #import "../template.typ": *
 
-== Group Position
+== Group Position <sec-position>
 
 When applying costs almost nothing, how can an employer tell which applicants want the job, without anyone giving up fairness, access, or privacy to prove it?
 We treat it mainly as a problem of information.
@@ -65,7 +65,7 @@ In both cases the utilitarian gain was real, and we gave it up.
 The two remaining theories govern how we run the pilot.
 Virtue ethics asks for honesty, which means saying plainly what Signal cannot do, and for care, which means watching for the students who could get the least out of it. A student who is the first in the family to attend college may have fewer people to ask where a signal is best spent, so the pilot includes peer coaching on using signals, offered to first-generation students first.
 The capabilities approach asks what a person is able to do, and it bears most on the eligibility check.
-A student wrongly blocked at sign-in loses the ability to signal at all, so we count failed checks and act when they pass a set rate (see table 6 in Impact Analysis).
+A student wrongly blocked at sign-in loses the ability to signal at all, so we count failed checks and act when they pass a set rate (see @tbl-register[table] in #link(<sec-impact>)[Impact Analysis]).
 
 Fair access, second in that ranking, is the duty our own design meets least well.
 By the Rawlsian test, Bellini's computing students are not the least advantaged job seekers in Tampa Bay.
@@ -91,7 +91,7 @@ Signal also stays free for applicants.
 === Beyond Compliance
 
 Complying with the law would still leave gaps.
-Signal could satisfy every law we review under Legal Compliance (table 4) and still disadvantage first-generation students or people outside the university, so it adds four things no law requires: a charter that keeps it free to applicants, coaching, published audits, and set thresholds that force a review.
+Signal could satisfy every law we review under #link(<sec-legal>)[Legal Compliance] (@tbl-legal[table]) and still disadvantage first-generation students or people outside the university, so it adds four things no law requires: a charter that keeps it free to applicants, coaching, published audits, and set thresholds that force a review.
 
 Code is itself a set of decisions about what its users can and cannot do.
 Where Signal's own code runs, we write the safeguards into it: the employer portal, where recruiters check signals, never displays "unsignaled," and the service that issues signals never gives anyone a fourth in a month (a refund only replaces one already spent).
