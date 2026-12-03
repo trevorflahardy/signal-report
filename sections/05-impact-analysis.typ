@@ -15,7 +15,7 @@ Bellini College graduates nearly 500 students a year @delamarter2025.
 Bellini students and recent graduates are entry-level job seekers in a metro where unemployment ran above the national rate (see the Problem Description).
 A signal gives them a way to show local employers, who otherwise see only volume, which jobs they want most.
 We expect that benefit and will measure it through review rates and response times.
-The cost is that the pilot leaves people out: veterans, workers without degrees, and USF students outside Bellini cannot use it.
+The pilot leaves out veterans, workers without degrees, and USF students outside Bellini.
 Phase 2 would bring in the rest of USF and then CareerSource Tampa Bay, which already runs veteran services @careersource-tb.
 
 ==== Industry, Government, and Academia
@@ -44,7 +44,7 @@ It closed them again for Hurricane Milton on 7 October 2024 and expected normal 
 
 A storm is the clearest example of a common-cause failure, one event that takes out several parts of a system at once.
 Tokens already issued would keep working through a closure like these, and employers could still check codes, because Signal runs in a cloud region outside Florida and checking a code does not touch USF systems.
-New sign-ins still depend on USF's login and Career Services staff, though, and a closure would put the pilot's timing at risk.
+New sign-ins still depend on USF's login and Career Services staff, so a closure would put the pilot's timing at risk.
 For that case we adopt a storm rule.
 If USF closes for a declared emergency, the expiring month's key stays valid and employer deadlines slip for the length of the closure, but never past the month-6 data cutoff.
 
@@ -55,7 +55,7 @@ If USF closes for a declared emergency, the expiring month's key stays valid and
 The United Nations' \#Envision2030 page notes that the Sustainable Development Goals rest on "leaving no one behind" @un-envision2030.
 Target 8.5 calls for "full and productive employment and decent work for all women and men, including for young people and persons with disabilities" @un-sdg8, and Target 10.3 asks countries to "ensure equal opportunity and reduce inequalities of outcome" @un-sdg10.
 Signal's design is consistent with both targets.
-Its users are students and recent graduates entering work, and it never penalizes assistive writing tools, which matters to the young people and persons with disabilities that Target 8.5 names.
+Its users are students and recent graduates entering work, the young people that Target 8.5 names.
 Every eligible person gets the same three free signals, in line with Target 10.3's call for equal opportunity.
 
 Signaling has already moved from economics to political science and medicine @aea-signal @apsa-ejobs @alkhouri2025, and a design like Signal's could move again with these features intact, though the portability trap discussed in Alternate Positions applies to any such move.
@@ -67,7 +67,7 @@ Signal therefore verifies people through institutions they already belong to, of
 
 Search time is costly.
 The national median duration of unemployment was 11.9 weeks in October 2026, up from 11.5 weeks in September @bls-a12.
-Signal's main economic benefit would be timing: a signal lets a recruiter reach likely sincere applications sooner, and an applicant may spend more effort on fewer, better-chosen jobs.
+A signal lets a recruiter reach likely sincere applications sooner, and an applicant may spend more effort on fewer, better-chosen jobs, so Signal's main economic benefit would be timing.
 Both effects are expectations; the recruiter interviews and the exit survey ask about them.
 
 Signal shifts some cost to employers, as extra reading and reporting time, which the pre-filled reports keep small.
@@ -88,7 +88,7 @@ Whether Signal saves or costs energy overall, the effect is negligible, and we c
 
 ==== Societal
 
-Trust in automated evaluation is low: only 26% of job candidates in a 2025 Gartner survey trusted AI to evaluate them fairly @gartner-trust.
+Only 26% of job candidates in a 2025 Gartner survey trusted AI to evaluate them fairly @gartner-trust.
 For people entering work, a signal is a different kind of thing from AI evaluation, because it is information the applicant chooses to send.
 Signal also never penalizes assistive writing tools, which matters for people with a disability, whose employment-population ratio, the share of a group with a job, was 22.8% in 2025, against 65.2% for people without one, 11-month averages not strictly comparable with other years @bls-disability.
 

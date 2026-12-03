@@ -20,7 +20,7 @@ ShiftProof, a tool for gig nurses to record shift offers and compare pay anonymo
 Second Look would have measured human review of AI hiring decisions, but only if employers chose to measure their own rubber-stamping.
 We chose Signal over both.
 Our planning notes named two large risks for it, that employers may ignore signals and that Greenhouse and LinkedIn already offer similar features, but neither product is both free to applicants and usable on any hiring system, so there is still something to test.
-The problem reaches every entry-level applicant, including our own classmates, and other job markets already use scarce signals.
+The problem affects entry-level applicants, including our own classmates, and other job markets already use scarce signals.
 It also raises ethical questions we wanted to work on: who benefits from scarcity, who identity checks leave out, and how much personal data a hiring tool should hold.
 
 The second round, on 7 and 8 October, produced eight research reports from Gemini Deep Research, an AI research tool, including comparisons of two verification designs and of ways to deliver Signal.
@@ -59,7 +59,7 @@ On what employers owe applicants, we changed our minds.
 Our first draft required employers to answer every signaled application within 10 business days.
 That duty would have kept employers from joining, so it became an optional pledge.
 We kept anonymous tokens because account-bound signals, tied to the applicant's account so Signal knows where each one went, would create a record linking students to jobs.
-Account-bound signals would expose most transfers, though, so that version stays ready behind a switch.
+Account-bound signals would still expose most transfers, so that version stays ready behind a switch.
 
 === Objections from Outside the Group
 
