@@ -71,9 +71,9 @@
   show heading.where(level: 2): set text(size: 15pt, weight: "semibold")
   show heading.where(level: 2): set block(above: 1.8em, below: 0.75em, sticky: true)
   show heading.where(level: 3): set text(size: 12.5pt, weight: "semibold", style: "italic", fill: accent)
-  show heading.where(level: 3): set block(above: 1.4em, below: 0.6em, sticky: true)
+  show heading.where(level: 3): set block(above: 1.4em, below: 1.15em, sticky: true)
   show heading.where(level: 4): set text(size: 11pt, weight: "semibold")
-  show heading.where(level: 4): set block(above: 1.2em, below: 0.5em, sticky: true)
+  show heading.where(level: 4): set block(above: 1.2em, below: 1.25em, sticky: true)
 
   // Tables: caption above, sans header row on a pale accent tint, light
   // inner rules, heavier top and bottom rules. Header repeats on page breaks.
@@ -103,6 +103,9 @@
 
   show raw: set text(font: "DejaVu Sans Mono", size: 0.9em)
   show link: set text(fill: accent)
+  // Cross-references to tables and figures take the link color; citations
+  // (refs with no element) stay black.
+  show ref: it => if it.element != none { text(fill: accent, it) } else { it }
 
   // Table of contents in the heading face.
   show outline.entry: set text(font: sans, size: 10.5pt)
