@@ -16,11 +16,14 @@ Bellini students and recent graduates are entry-level job seekers in a metro whe
 A signal gives them a way to show local employers, who otherwise see only volume, which jobs they want most.
 We expect that benefit and will measure it through review rates and response times.
 The pilot leaves out veterans, workers without degrees, and USF students outside Bellini.
+It also leaves out graduates of the area's other colleges, who apply to the same employers, and Societal below covers what a tag on someone else's application could cost them.
 Phase 2 would bring in the rest of USF and then CareerSource Tampa Bay, which already runs veteran services @careersource-tb.
 
 ==== Industry, Government, and Academia
 
 If the national vendor data in the #link(<sec-problem>)[Problem Description] hold in Tampa, local employers face the same high application volume and need a usable signal.
+That is an assumption, and we have no Tampa employer's own figures yet.
+The pre-pilot review rates collected in month 4 and the 24 recruiter interviews are the first local evidence, and we report them whether or not they match the national picture.
 Professional and business services employ 284,800 people in the metro, and financial activities employ 142,200, in preliminary September 2026 figures @bls-tampa-eag.
 An employer has three reasons to join: regulation, reputation, and revenue.
 On regulation, Signal supplies notice language for jobs under state AI laws; on reputation, it gives the employer an accurate claim to make; on revenue, it may help recruiters reach interested applicants sooner, which we ask about in the recruiter interviews.
@@ -34,6 +37,7 @@ Because USF operates Signal, its employer-side records are likely public records
 
 Inside the university, Signal depends on USF IT, the registrar, Career Services, Bellini College, and the IRB, and we would ask Student Accessibility Services to help with accessibility testing.
 The approvals and letters of support we need from them are listed under Timeline.
+Career Services carries the most of that work, during the pilot and after it, so the commitments table in the Development Plan puts a number of staff hours on what we ask of each office.
 Every Bellini student already belongs to tCAP, announced in September 2026 @maready2026, and peer coaching can run through it.
 
 ==== Weather
@@ -63,12 +67,26 @@ The global risk is exclusion.
 Systems built on identity checks shut out people who cannot prove who they are: just under 850 million people had no official proof of identity in 2021 @clark2022, and 2.2 billion remain offline @itu-facts-2025.
 Signal therefore verifies people through institutions they already belong to, offers routes that use no biometrics, and never requires a signal for a normal application.
 
+A second global risk is the issuer itself.
+Scarce signals need one trusted body to say who is eligible, and in the pilot that body is a public university bound by FERPA and public records law.
+Elsewhere the natural issuer could be a dominant job platform or a government agency, with its own reasons to charge for signals or to decide who counts as eligible.
+A published specification cannot prevent that.
+It can set out what we think an issuer owes, which is free signals, no biometrics, tokens it cannot trace, and published failure rates, so that anyone who adopts the design can be measured against that list.
+International students are the global group inside our own pilot.
+Signal treats them like every other Bellini student, and the tag says nothing about work authorization, which stays with the employer's own process.
+
 ==== Economic
 
 Search time is costly.
 The national median duration of unemployment was 11.9 weeks in October 2026, up from 11.5 weeks in September @bls-a12.
 A signal lets a recruiter reach likely sincere applications sooner, and an applicant may spend more effort on fewer, better-chosen jobs, so Signal's main economic benefit would be timing.
 Both effects are expectations; the recruiter interviews and the exit survey ask about them.
+
+Part of the gain is only a transfer.
+A recruiter's hours are fixed, so an earlier read for one application is a later read for another, and inside one employer's pile a signal moves attention without adding any.
+A net gain has to come from better matches.
+The model cited under #link(<sec-scarce>)[Why Scarce Signals Work] finds that signaling raises the number of matches @coles2013[p. 99], but that is theory, and a six-week pilot cannot confirm it.
+The applicants most likely to pay for the transfer are the ones who cannot signal at all, and Societal takes them up.
 
 Signal shifts some cost to employers, as extra reading and reporting time, which the pre-filled reports keep small.
 A project under budget pressure could also start selling extra signals, as LinkedIn does through Premium @hutchinson2023.
@@ -96,7 +114,17 @@ Signal carries societal risks as well. It could give insiders an advantage and l
 Coaching that starts with first-generation students and monthly expiry are meant to narrow that gap.
 Signals could also come to feel mandatory, so the portal never labels an application unsignaled.
 And a student who reveals a top choice could lose bargaining power at the offer stage, which onboarding warns about.
+A warning is a thin protection, so coaching also covers negotiating after a signal, and if Signal continues, the first-year study asks students whether an offer came in lower than they expected.
 @tbl-metrics tracks the first-generation gap in signal use and any drop in the review rate for unsignaled applications.
+
+The people with the least say in the pilot are applicants who cannot get a signal, above all graduates of other colleges applying to the same Tampa Bay employers.
+Next to a tagged application, theirs could read as less interested when the only difference is where they studied.
+The tag is worded against that reading, since it says the applicant is an eligible Bellini student who chose this job, and employer onboarding says outright that a missing signal tells a recruiter nothing about interest.
+The checks under #link(<sec-nofilter>)[Enforcing the No-Filter Promise] protect them as much as pilot students, and the unsignaled review rate, where harm to them would show, counts their applications too.
+Scale limits the harm as well: about 60 signaled applications per employer over six weeks move few places in a pile.
+What we cannot do is ask them.
+We have no way to survey applicants outside USF, so this harm is measured only through employers' numbers.
+The lasting fix is reach, because the published specification lets another college run its own issuer, and phase 2 widens ours.
 
 ==== Other
 
@@ -171,8 +199,8 @@ We applied it to the ID-and-selfie version, which we did not build, and we apply
     [Identity data is kept longer or used for more than eligibility (1.6)], [Keyed hashes and counts; separate approved stores (@tbl-stores[table]); USF's retention schedule], [Weekly check of stores and retention dates by the security engineer; third-party privacy audit before launch and at the end], [Any identity-linked record outside its approved store or past its retention date pauses issuance],
     [Applicants avoid legitimate AI help out of fear (1.2)], [Onboarding says Signal does not check authorship and that employers set their own AI rules], [Onboarding and exit surveys], [Over 15% report avoiding assistive tools: onboarding is rewritten and retested],
     [Employers ignore signals (1.3)], [Publish review rates and response times; optional 10-day pledge; refunds for jobs that close unreviewed], [Share of signaled applications a person reviewed, from the outcome reports], [An employer under 50% for two reports in a row, as the participation agreement counts them, is paused; under 50% pilot-wide means redesign],
-    [Employers reject, filter out, or skip applications without a signal (1.4)], [The agreement bans it; the portal never labels an application unsignaled; onboarding check of hiring-system rules], [Unsignaled review rate versus the employer's pre-pilot rate, which can show skipping; a rejection after a read stays invisible], [A drop past the @tbl-metrics[table] threshold pauses that employer],
-    [Signals are sold or given away (1.3)], [Terms ban transfers; single-use tokens and codes; monthly expiry], [Mismatch reports (a lower bound) and the anonymous exit survey], [Mismatch reports past the @tbl-metrics[table] threshold switch the pilot to account-bound signals],
+    [Employers reject, filter out, or skip applications without a signal (1.4)], [The agreement bans it; the portal never labels an application unsignaled; hiring-system rules checked at onboarding, at the midpoint, and after any pause], [Unsignaled review rate versus the employer's pre-pilot rate, which can show skipping; same-day rejections; students' reports of their own unsignaled applications; a rejection after a read stays invisible], [A drop past the @tbl-metrics[table] threshold pauses that employer],
+    [Signals are sold or given away (1.3)], [Terms ban transfers; single-use tokens and codes; monthly expiry], [Mismatch reports (a lower bound), rejected reuse attempts, public sale listings, and a randomized-response question in the anonymous exit survey], [Mismatch reports past the @tbl-metrics[table] threshold switch the pilot to account-bound signals],
     [First-generation students use fewer signals (1.4)], [Peer coaching that reaches first-generation students first; monthly expiry], [Self-reported signal use by first-generation status, in a short anonymous poll at the end of August and in the exit survey], [A gap over 15 points with 30 or more respondents adds a second coaching round; smaller groups go to the advisory board],
     [Breach of Signal's servers (2.9)], [Signal's own cloud deployment, with no identity vendor; only the records in @tbl-stores[table] stored], [Penetration tests and security monitoring], [Any breach of personal information pauses issuance and triggers notice under the Florida Information Protection Act],
     [Pressure to sell extra signals (3.1)], [The charter bans charging applicants for signals], [Advisory board review of every revenue plan], [Any proposal to charge applicants for more signals is rejected],
